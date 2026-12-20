@@ -1,0 +1,3514 @@
+[
+ {
+  "id": "S1",
+  "xz": "(73,144)",
+  "heading": 321,
+  "date": "2018-06 (user photosphere, indoor)",
+  "expected": [
+   {
+    "name": "憲兵聯絡隊",
+    "seen": "not visible"
+   },
+   {
+    "name": "摩斯漢堡",
+    "seen": true,
+    "sign": "(no sign in frame; panorama is inside 摩斯漢堡 高鐵桃園店 per Google title)",
+    "where": "n/a",
+    "mount": "interior",
+    "colors": "n/a",
+    "width_m": null,
+    "floor": "station interior"
+   },
+   {
+    "name": "青埔分駐所",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "HSR station interior, beige panels",
+   "arcade": false
+  },
+  "note": "Google returned a user-contributed indoor photosphere inside the Mos Burger of HSR Taoyuan station (2018), not a street view. No exterior signs could be checked. Shops are inside the station concourse."
+ },
+ {
+  "id": "S2",
+  "xz": "(71,13)",
+  "heading": 144,
+  "date": "2022-07",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": "not visible"
+   },
+   {
+    "name": "星巴克",
+    "seen": "not visible"
+   },
+   {
+    "name": "一風堂",
+    "seen": "not visible"
+   },
+   {
+    "name": "Mister Donut",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "yellow advertising panel in bus-shelter (illegible)",
+    "where": "centre-left",
+    "mount": "panel under shelter",
+    "colors": "yellow bg, dark text",
+    "width_m": 3,
+    "floor": "ground",
+    "pos": "45 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "HSR station: glass curtain wall with white steel columns, flat grey roof canopy",
+   "arcade": false
+  },
+  "note": "View shows HSR Taoyuan station exterior (glass hall) and drop-off shelters. All expected shops are inside the station; no exterior shop signs exist on this facade."
+ },
+ {
+  "id": "S3",
+  "xz": "(-17,1085)",
+  "heading": 62,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "大樹藥局",
+    "seen": true,
+    "sign": "大樹 [藥] 處方領藥 (tree logo at left; 藥 in red square)",
+    "where": "left-centre",
+    "mount": "fascia above shopfront; plus green vertical blade with 藥 on right corner of building (2F height); small red and blue vertical window signs",
+    "colors": "green bg, white text, red 藥 box",
+    "width_m": 11,
+    "floor": "between 1F and 2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "招兵買馬 (LEICHI recruitment billboard with man)",
+    "where": "centre, above",
+    "mount": "wall billboard on 2F glass facade",
+    "colors": "yellow bg, black text",
+    "width_m": 6,
+    "floor": "2F",
+    "pos": "13 m, 5° right"
+   },
+   {
+    "sign": "萬事達 資產管理顧問",
+    "where": "right",
+    "mount": "fascia banner along roof edge of 1-storey shed",
+    "colors": "blue bg, yellow large text + white small text",
+    "width_m": 12,
+    "floor": "1F roof edge",
+    "pos": "25 m, 40° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "dark grey glass curtain wall with grey metal frame; lower part frosted glass",
+   "arcade": false
+  },
+  "note": "Confirmed. Shop set back behind small forecourt with ramp."
+ },
+ {
+  "id": "S4",
+  "xz": "(1636,-1522)",
+  "heading": 274,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "orange/green/red stripe fascia (logo text hidden behind pole/truck)",
+    "where": "centre-right",
+    "mount": "fascia above shopfront",
+    "colors": "white bg with orange-green-red stripes",
+    "width_m": 14,
+    "floor": "1F"
+   },
+   {
+    "name": "Gogoro 電池交換站",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "beige/cream corrugated metal factory shed; 7-Eleven occupies ground-floor corner with tiled pillars",
+   "arcade": false
+  },
+  "note": "7-Eleven is built into a corrugated-metal warehouse. A truck blocks the right half; Gogoro station could not be seen."
+ },
+ {
+  "id": "S5",
+  "xz": "(1441,1254)",
+  "heading": 169,
+  "date": "2022-08",
+  "expected": [
+   {
+    "name": "義式屋古拉爵",
+    "seen": "not visible"
+   },
+   {
+    "name": "誠品書店",
+    "seen": "not visible"
+   },
+   {
+    "name": "兩班家韓式烤肉",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 5,
+   "wall": "beige/sand stone-tile blank wall with few small square windows; teal green railings on low plinth",
+   "arcade": false
+  },
+  "note": "Camera faces a blank side wall of 大江購物中心 (MetroWalk) at close range. No signs at all on this face; shops are interior tenants."
+ },
+ {
+  "id": "S6",
+  "xz": "(1551,1379)",
+  "heading": 259,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "星巴克",
+    "seen": "not visible"
+   },
+   {
+    "name": "漢堡王",
+    "seen": "not visible"
+   },
+   {
+    "name": "Uniqlo",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "SBC MetroWalk (SBC oval logo + large 3D letters)",
+    "where": "centre, top",
+    "mount": "rooftop",
+    "colors": "blue letters (some red/blue gradient), white-blue oval SBC logo",
+    "width_m": 35,
+    "floor": "roof",
+    "pos": "80 m, 0°"
+   },
+   {
+    "sign": "星橋國際影城 (small panel under SBC logo, left of MetroWalk letters)",
+    "where": "centre-left top",
+    "mount": "rooftop panel",
+    "colors": "blue bg white text",
+    "width_m": 6,
+    "floor": "roof",
+    "pos": "80 m, 8° left"
+   },
+   {
+    "sign": "大江國際購物中心",
+    "where": "right top",
+    "mount": "rooftop panel",
+    "colors": "orange bg, white text",
+    "width_m": 10,
+    "floor": "roof",
+    "pos": "80 m, 18° right"
+   }
+  ],
+  "building": {
+   "storeys": 5,
+   "wall": "beige stone tile with red horizontal balcony bands, green glass",
+   "arcade": false
+  },
+  "note": "Mall seen across lawn and trees; tenant signs for Starbucks/Burger King/Uniqlo not discernible from the road (trees hide the lower floors)."
+ },
+ {
+  "id": "S7",
+  "xz": "(1574,1446)",
+  "heading": 78,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "萊爾富",
+    "seen": true,
+    "sign": "Hi-Life (red heart logo) 萊爾富 ; right part: 中壢大江",
+    "where": "centre, full width",
+    "mount": "fascia above shopfront, wraps corner",
+    "colors": "white bg with pink band and blue lower band; red logo/text",
+    "width_m": 15,
+    "floor": "1F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 3,
+   "wall": "older house, white/grey with aluminium windows, red brick band",
+   "arcade": false
+  },
+  "note": "Confirmed, corner store."
+ },
+ {
+  "id": "S8",
+  "xz": "(1487,1485)",
+  "heading": 349,
+  "date": "2022-08",
+  "expected": [
+   {
+    "name": "SEGA WORLD 大江",
+    "seen": "not visible"
+   },
+   {
+    "name": "添好運",
+    "seen": "not visible"
+   },
+   {
+    "name": "涓豆腐",
+    "seen": "not visible"
+   },
+   {
+    "name": "Studio A",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "round emblem with bird sculptures on wall (no text legible)",
+    "where": "centre-right",
+    "mount": "wall, upper floors",
+    "colors": "red/white roundel",
+    "width_m": 3,
+    "floor": "4F",
+    "pos": "70 m, 10° right"
+   }
+  ],
+  "building": {
+   "storeys": 5,
+   "wall": "beige stone tile box with dark red top band; red pitched entrance canopy at right; blue steel lamp towers",
+   "arcade": false
+  },
+  "note": "South end of MetroWalk across an empty car park. No tenant signs on this facade."
+ },
+ {
+  "id": "S9",
+  "xz": "(792,-69)",
+  "heading": 180,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "全國加油站",
+    "seen": true,
+    "sign": "全國加油站",
+    "where": "centre",
+    "mount": "fascia on curved canopy edge; also small NPC sign over office",
+    "colors": "navy blue band, white text",
+    "width_m": 8,
+    "floor": "canopy (~5 m high)"
+   }
+  ],
+  "others": [
+   {
+    "sign": "聯上元城 (construction wrap banner on tower under construction; reading uncertain)",
+    "where": "right",
+    "mount": "banner on scaffold",
+    "colors": "dark bg, pink/green graphic",
+    "width_m": 15,
+    "floor": "upper",
+    "pos": "150 m, 40° right"
+   }
+  ],
+  "building": {
+   "storeys": 1,
+   "wall": "white curved canopy with navy band, small 2-storey office behind",
+   "arcade": false
+  },
+  "note": "Confirmed."
+ },
+ {
+  "id": "S10",
+  "xz": "(628,-212)",
+  "heading": 133,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "stripe fascia on corner (7-ELEVEn wordmark not on the visible face)",
+    "where": "centre-right",
+    "mount": "fascia above shopfront at building corner",
+    "colors": "white with orange-green-red stripes",
+    "width_m": 6,
+    "floor": "1F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 5,
+   "wall": "grey small-tile apartment block; beige plain canopy band on the side face",
+   "arcade": false
+  },
+  "note": "Seen from the side street; shopfront faces the other road."
+ },
+ {
+  "id": "S11",
+  "xz": "(1084,-1059)",
+  "heading": 313,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "stripe fascia + tall pole sign with 7-ELEVEn square",
+    "where": "centre (store), pole right of centre",
+    "mount": "fascia above shopfront; pole sign ~8 m high at roadside",
+    "colors": "white with orange-green-red stripes; pole sign green/white",
+    "width_m": 14,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "新?土地診所 (large characters painted on 2F wall above 7-Eleven; top row partly illegible)",
+    "where": "centre",
+    "mount": "wall lettering 2F",
+    "colors": "white wall, dark grey text",
+    "width_m": 12,
+    "floor": "2F",
+    "pos": "45 m, 0°"
+   },
+   {
+    "sign": "悅新愛樂 ... [電話略] (real-estate billboard)",
+    "where": "left",
+    "mount": "freestanding billboard",
+    "colors": "pink/white bg, red text",
+    "width_m": 8,
+    "floor": "ground-standing",
+    "pos": "50 m, 35° left"
+   },
+   {
+    "sign": "second real-estate billboard, blue/purple (illegible)",
+    "where": "far left",
+    "mount": "freestanding billboard",
+    "colors": "blue/purple",
+    "width_m": 8,
+    "floor": "ground-standing",
+    "pos": "55 m, 42° left"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "white painted concrete",
+   "arcade": false
+  },
+  "note": "Stand-alone store set back behind hedge and car park."
+ },
+ {
+  "id": "S12",
+  "xz": "(852,-733)",
+  "heading": 133,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "stripe fascia",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "white with orange-green-red stripes",
+    "width_m": 5,
+    "floor": "1F"
+   },
+   {
+    "name": "清心福全",
+    "seen": true,
+    "sign": "清心福全",
+    "where": "right",
+    "mount": "fascia above shopfront + vertical blade on pillar",
+    "colors": "dark green bg, white text",
+    "width_m": 4,
+    "floor": "1F"
+   },
+   {
+    "name": "曬屁股",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "租 捷運黃金店面 [電話略] (vacant unit, shutter down)",
+    "where": "centre",
+    "mount": "fascia banner",
+    "colors": "red bg, white/yellow text",
+    "width_m": 4,
+    "floor": "1F",
+    "pos": "28 m, 5° left"
+   },
+   {
+    "sign": "分享趣 早餐 (two identical panels)",
+    "where": "centre-right",
+    "mount": "fascia above shopfront",
+    "colors": "light grey/white bg, brown text with toast logo",
+    "width_m": 3,
+    "floor": "1F",
+    "pos": "28 m, 8° right"
+   },
+   {
+    "sign": "售 (for-sale sign)",
+    "where": "right",
+    "mount": "hanging panel",
+    "colors": "red bg white text",
+    "width_m": 1,
+    "floor": "1F",
+    "pos": "30 m, 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "beige/grey stone podium (2 storeys, arched 2F windows, classical pilasters) under tan tile residential tower",
+   "arcade": false
+  },
+  "note": "曬屁股 not found among the shopfronts in view (units seen: 7-Eleven, a dark-signed unit, vacant for-rent unit, 分享趣早餐, 清心福全). Shops set back behind a paved plaza."
+ },
+ {
+  "id": "S13",
+  "xz": "(758,-631)",
+  "heading": 132,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "台灣創價學會桃園文化會館",
+    "seen": true,
+    "sign": "台灣創價學會桃園文化會館 (individual metal characters; partly hidden by tree, only fragments legible)",
+    "where": "centre-left",
+    "mount": "wall lettering above entrance portico",
+    "colors": "beige stone wall, gold/bronze letters",
+    "width_m": 14,
+    "floor": "2F-3F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "event board '2026 ...' (illegible)",
+    "where": "right",
+    "mount": "freestanding notice board",
+    "colors": "white/blue",
+    "width_m": 3,
+    "floor": "ground",
+    "pos": "25 m, 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 6,
+   "wall": "beige stone cladding, grey granite entrance portico with columns",
+   "arcade": false
+  },
+  "note": "Institutional building, set back with forecourt and trees."
+ },
+ {
+  "id": "S14",
+  "xz": "(745,-1038)",
+  "heading": 222,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "全家便利商店",
+    "seen": true,
+    "sign": "全家 FamilyMart",
+    "where": "centre",
+    "mount": "fascia above entrance; vertical logo on door glass",
+    "colors": "white bg with green/blue band, blue text",
+    "width_m": 3,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "red shop sign partly visible (…手…)",
+    "where": "far left",
+    "mount": "fascia",
+    "colors": "red bg white text",
+    "width_m": 4,
+    "floor": "1F",
+    "pos": "30 m, 40° left"
+   }
+  ],
+  "building": {
+   "storeys": 14,
+   "wall": "beige stone podium with classical cornice and column at the corner; tan tile tower",
+   "arcade": false
+  },
+  "note": "Confirmed; corner unit, trees partly hide the fascia."
+ },
+ {
+  "id": "S15",
+  "xz": "(1378,276)",
+  "heading": 85,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn (square sign on pole at roadside) + stripe fascia on store",
+    "where": "pole: left; store: centre",
+    "mount": "pole/totem sign (~4 m high, on roadside pole) and fascia above shopfront",
+    "colors": "green/white/orange/red",
+    "width_m": 12,
+    "floor": "1F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 1,
+   "wall": "long single-storey beige building with flat roof",
+   "arcade": false
+  },
+  "note": "Store is set back ~35 m behind a large car park."
+ },
+ {
+  "id": "S16",
+  "xz": "(1386,230)",
+  "heading": 50,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "海王子海釣場",
+    "seen": false
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 1,
+   "wall": "green corrugated metal fence / hoarding along the road",
+   "arcade": false
+  },
+  "note": "Only a green corrugated metal fence with weeds is visible; no sign for the fishing pond in this view."
+ },
+ {
+  "id": "S17",
+  "xz": "(1415,646)",
+  "heading": 91,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "勝宏實業",
+    "seen": false
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "factory behind a beige/pink tiled perimeter wall with trees",
+   "arcade": false
+  },
+  "note": "Perimeter wall only; no company sign visible from this viewpoint."
+ },
+ {
+  "id": "S18",
+  "xz": "(1375,41)",
+  "heading": 91,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "大園區農會",
+    "seen": true,
+    "sign": "大園區農會 (horizontal row of characters, right-to-left) + vertical line of smaller characters below (branch name, illegible)",
+    "where": "right, upper",
+    "mount": "wall lettering on projecting wall panel at 2F/roof level",
+    "colors": "grey tile wall, dark metal letters",
+    "width_m": 5,
+    "floor": "2F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "grey mosaic tile, row of arched window bays on 2F, concrete canopy over 1F",
+   "arcade": true
+  },
+  "note": "Older farmers' association branch building behind a fence and trees."
+ },
+ {
+  "id": "S19",
+  "xz": "(-368,12)",
+  "heading": 42,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "青埔社區活動中心",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "青埔派出所 (characters above entrance canopy; police emblem on wall above)",
+    "where": "centre-left",
+    "mount": "wall lettering above entrance",
+    "colors": "white/grey band, dark letters",
+    "width_m": 6,
+    "floor": "1F-2F",
+    "pos": "35 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 4,
+   "wall": "red-brown brick tile with white bands and glass",
+   "arcade": false
+  },
+  "note": "The building in view is the police station (青埔派出所) with patrol cars; the community centre itself is not identifiable (trees to the right)."
+ },
+ {
+  "id": "S20",
+  "xz": "(1701,-726)",
+  "heading": 11,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "輕鬆點平價美食",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "faded billboard on pole (illegible)",
+    "where": "centre-left",
+    "mount": "pole billboard",
+    "colors": "faded pink/white",
+    "width_m": 3,
+    "floor": "2F height",
+    "pos": "25 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 3,
+   "wall": "white/cream painted corner house with curved balcony, blue roller shutter and potted plants on 1F",
+   "arcade": false
+  },
+  "note": "No shop sign on the corner house; looks residential/closed."
+ },
+ {
+  "id": "S21",
+  "xz": "(1657,-619)",
+  "heading": 112,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "台灣桃園農田水利會大員工作站",
+    "seen": true,
+    "sign": "horizontal name plaque above the entrance + round irrigation-association emblem on the wall (plaque text too small to read)",
+    "where": "centre",
+    "mount": "plaque above entrance (1F-2F) and emblem at 3F",
+    "colors": "dark plaque with gold letters; emblem blue/yellow",
+    "width_m": 4,
+    "floor": "1F lintel"
+   },
+   {
+    "name": "達美樂披薩",
+    "seen": true,
+    "sign": "Domino's logo (red/blue domino tile) on dark fascia",
+    "where": "right edge",
+    "mount": "fascia above shopfront",
+    "colors": "dark navy/black bg, white text, red-blue logo",
+    "width_m": 5,
+    "floor": "1F"
+   },
+   {
+    "name": "大園手工報紙蛋餅",
+    "seen": true,
+    "sign": "蛋餅 (large two-character sign; rest of name not shown on this face)",
+    "where": "left",
+    "mount": "rooftop/standing sign above a tin-roof stall; plus yellow hanging banner",
+    "colors": "white/yellow bg, red text",
+    "width_m": 2.5,
+    "floor": "above 1F roof"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 3,
+   "wall": "水利會: grey-white tile office with pitched roof and white louvre panel; Domino's: 2-storey red brick with beige metal upper; 蛋餅: single-storey tin-roof stall with red/white striped awning",
+   "arcade": false
+  },
+  "note": "All three present. 蛋餅 stall is a shack with striped awning left of the 水利會 gate."
+ },
+ {
+  "id": "S22",
+  "xz": "(593,-246)",
+  "heading": 133,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "女王生鮮蔬果",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "彥霖室內設計 [電話略] (repeated on both faces of the corner)",
+    "where": "centre-left",
+    "mount": "fascia above shopfront, wraps corner, over dark canopy",
+    "colors": "dark grey/black bg, white text",
+    "width_m": 9,
+    "floor": "between 1F and 2F",
+    "pos": "14 m, 10° left"
+   }
+  ],
+  "building": {
+   "storeys": 10,
+   "wall": "grey tile and dark glass, marble-pattern panel at 1F",
+   "arcade": false
+  },
+  "note": "Expected greengrocer replaced by 彥霖室內設計 (interior design office) at this corner."
+ },
+ {
+  "id": "S23",
+  "xz": "(-1011,936)",
+  "heading": 44,
+  "date": "2019-08 (user photosphere)",
+  "expected": [
+   {
+    "name": "豆薈趣手創咖啡",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "park / trees, no building frontage in view",
+   "arcade": false
+  },
+  "note": "Only a user photosphere from 2019 is available here; it shows a tree-lined park edge. Shop not checkable."
+ },
+ {
+  "id": "S24",
+  "xz": "(-594,1308)",
+  "heading": 0,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "雲連工程",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "卡拉卡拉 早餐 (vertical blade, breakfast shop)",
+    "where": "right, upper",
+    "mount": "vertical blade",
+    "colors": "white bg, green and red text",
+    "width_m": 1,
+    "floor": "2F",
+    "pos": "14 m, 30° right"
+   }
+  ],
+  "building": {
+   "storeys": 5,
+   "wall": "beige tile townhouses with arched 2F windows, grey fabric canopy over 1F",
+   "arcade": false
+  },
+  "note": "No sign for 雲連工程; ground floor looks like a garage/residence with shutter. Only a breakfast-shop blade sign on the neighbour."
+ },
+ {
+  "id": "S25",
+  "xz": "(581,723)",
+  "heading": 223,
+  "date": "2017-09 (user photosphere)",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": "not visible"
+   },
+   {
+    "name": "COMEBUY",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "low dark-grey modern building with glass front (2017)",
+   "arcade": false
+  },
+  "note": "Only a 2017 user photosphere available; it predates current shops. Cannot verify."
+ },
+ {
+  "id": "S26",
+  "xz": "(-63,625)",
+  "heading": 263,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "青埔藥師藥局",
+    "seen": true,
+    "sign": "青埔長青藥師藥局 健保特約藥局 (green cross logo at left, H logo at right)",
+    "where": "centre to right",
+    "mount": "fascia above shopfront (long), plus small vertical 藥 blade higher on the corner",
+    "colors": "green bg, yellow main text, white small text",
+    "width_m": 15,
+    "floor": "between 1F and 2F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 7,
+   "wall": "pinkish-beige tile apartment block, white grilles",
+   "arcade": false
+  },
+  "note": "Present; actual name on sign is 青埔長青藥師藥局."
+ },
+ {
+  "id": "S27",
+  "xz": "(-63,987)",
+  "heading": 87,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "甲一飯包",
+    "seen": "not visible"
+   },
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn stripe fascia",
+    "where": "far left",
+    "mount": "fascia above shopfront",
+    "colors": "white with orange-green-red stripes",
+    "width_m": 8,
+    "floor": "1F"
+   },
+   {
+    "name": "全家便利商店",
+    "seen": true,
+    "sign": "green/blue FamilyMart band (text not legible at this distance)",
+    "where": "far right",
+    "mount": "fascia above shopfront",
+    "colors": "white with green/blue band",
+    "width_m": 8,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "empty rooftop billboard frame and blue billboard (illegible)",
+    "where": "left-centre, top",
+    "mount": "rooftop",
+    "colors": "blue",
+    "width_m": 5,
+    "floor": "roof of 3-storey house",
+    "pos": "25 m, 25° left"
+   }
+  ],
+  "building": {
+   "storeys": 3,
+   "wall": "mixed: old 3-storey houses with grilles (left), white single-storey gabled shed with dark roof (centre), trees",
+   "arcade": true
+  },
+  "note": "甲一飯包 sign not legible (a green vertical sign edge-on on the white shed may be it). FamilyMart identification is by colour band only."
+ },
+ {
+  "id": "S28",
+  "xz": "(-53,727)",
+  "heading": 265,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "中壢新品牌牛肉麵食",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "家樂生活百貨",
+    "where": "left-centre",
+    "mount": "fascia above shopfront",
+    "colors": "pink/red bg, white text",
+    "width_m": 7,
+    "floor": "between 1F and 2F",
+    "pos": "17 m, 20° left"
+   },
+   {
+    "sign": "徵 (large recruiting poster)",
+    "where": "left",
+    "mount": "banner beside shopfront",
+    "colors": "red bg white text",
+    "width_m": 2,
+    "floor": "1F",
+    "pos": "17 m, 28° left"
+   },
+   {
+    "sign": "商業空間招租 (x2, vacant units)",
+    "where": "centre-right",
+    "mount": "fascia above shopfront",
+    "colors": "dark grey bg, white text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "20 m, 15° right"
+   },
+   {
+    "sign": "tall red/white vertical blade (edge-on, illegible)",
+    "where": "centre",
+    "mount": "vertical blade",
+    "colors": "red/white",
+    "width_m": 1,
+    "floor": "2F-5F",
+    "pos": "12 m, 0°"
+   }
+  ],
+  "building": {
+   "storeys": 7,
+   "wall": "grey/brown tile apartment blocks with balconies",
+   "arcade": false
+  },
+  "note": "No beef-noodle shop sign. Units are 家樂生活百貨 (general store) and two vacant 'for rent' commercial units."
+ },
+ {
+  "id": "S29",
+  "xz": "(-57,898)",
+  "heading": 96,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "張媽媽自助餐",
+    "seen": true,
+    "sign": "…自助… (red fascia mostly hidden by street trees; only 自助 legible)",
+    "where": "centre-left",
+    "mount": "fascia above shopfront",
+    "colors": "red bg, white text",
+    "width_m": 10,
+    "floor": "1F roof edge"
+   }
+  ],
+  "others": [
+   {
+    "sign": "世界美語專用 … 外車禁止進入 (car-park banner)",
+    "where": "right",
+    "mount": "banner on fence",
+    "colors": "blue bg, yellow/red text",
+    "width_m": 8,
+    "floor": "ground",
+    "pos": "25 m, 40° right"
+   }
+  ],
+  "building": {
+   "storeys": 1,
+   "wall": "single-storey brick/tile shop",
+   "arcade": false
+  },
+  "note": "Buffet shop present (name partly hidden by trees)."
+ },
+ {
+  "id": "S30",
+  "xz": "(-65,807)",
+  "heading": 1,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "鍋亨涮涮鍋",
+    "seen": "not visible"
+   },
+   {
+    "name": "大園區農會青埔辦事處",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "square blue sign with white emblem and text (illegible, possibly the 農會 office)",
+    "where": "centre, upper",
+    "mount": "wall panel",
+    "colors": "blue bg, white emblem/text",
+    "width_m": 2,
+    "floor": "2F",
+    "pos": "10 m, 5° left"
+   },
+   {
+    "sign": "red sign band behind tree (illegible)",
+    "where": "centre",
+    "mount": "fascia",
+    "colors": "red",
+    "width_m": 3,
+    "floor": "1F",
+    "pos": "10 m, 5° left"
+   }
+  ],
+  "building": {
+   "storeys": 8,
+   "wall": "beige stone podium with classical brackets, grey canopy",
+   "arcade": false
+  },
+  "note": "Street trees hide the shopfronts; neither name could be read."
+ },
+ {
+  "id": "S31",
+  "xz": "(-17,435)",
+  "heading": 242,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "小太陽簡餐",
+    "seen": false
+   },
+   {
+    "name": "茶自點",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "夏恩英語 (x2 identical panels)",
+    "where": "right",
+    "mount": "fascia above maroon awnings",
+    "colors": "green bg, yellow text, logo at left",
+    "width_m": 3,
+    "floor": "between 1F and 2F",
+    "pos": "30 m, 25° right"
+   },
+   {
+    "sign": "限高 2.1M (car-park entrance)",
+    "where": "centre",
+    "mount": "canopy fascia",
+    "colors": "dark grey bg white text",
+    "width_m": 8,
+    "floor": "1F",
+    "pos": "30 m, 0°"
+   }
+  ],
+  "building": {
+   "storeys": 14,
+   "wall": "cream/white stone classical tower with balustrades, maroon fabric awnings at 1F; blue-netted tower under construction behind",
+   "arcade": false
+  },
+  "note": "The two visible units both carry 夏恩英語 (English cram school). Expected eateries not found in view."
+ },
+ {
+  "id": "S32",
+  "xz": "(894,848)",
+  "heading": 262,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "靚生鮮超市",
+    "seen": false
+   },
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn stripe fascia + tall pole sign (green square 7-ELEVEn)",
+    "where": "right (store), pole right-centre",
+    "mount": "fascia above shopfront; pole sign ~7 m high",
+    "colors": "white with orange-green-red stripes; pole sign green/white",
+    "width_m": 9,
+    "floor": "1F"
+   },
+   {
+    "name": "川三呷",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "青青美食街",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "red bg, yellow text with white outline",
+    "width_m": 9,
+    "floor": "1F roof edge",
+    "pos": "25 m, 12° left"
+   },
+   {
+    "sign": "small signs under it: 出入口 / 飯捲不飢便當店 / 粥湯好 / 家泰雞排",
+    "where": "centre",
+    "mount": "window/door panels",
+    "colors": "yellow and red panels",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "25 m, 12° left"
+   },
+   {
+    "sign": "red vertical banner at far right (illegible)",
+    "where": "far right",
+    "mount": "vertical banner",
+    "colors": "red bg white text",
+    "width_m": 1,
+    "floor": "1F",
+    "pos": "20 m, 42° right"
+   }
+  ],
+  "building": {
+   "storeys": 1,
+   "wall": "single-storey building with orange-red corrugated pitched roof; red/white striped awnings on the left wing",
+   "arcade": false
+  },
+  "note": "靚生鮮超市 replaced by a food court 青青美食街. 川三呷 may be one of the stalls inside but no sign seen."
+ },
+ {
+  "id": "S33",
+  "xz": "(-33,403)",
+  "heading": 242,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "元生牛肉麵會館",
+    "seen": true,
+    "sign": "元生 牛肉麵館",
+    "where": "left",
+    "mount": "fascia above maroon awning; plus small red vertical 牛肉麵 sign on pillar",
+    "colors": "white bg, red text",
+    "width_m": 4,
+    "floor": "between 1F and 2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "卓立物理治療所 籌備處",
+    "where": "centre-left",
+    "mount": "fascia above shopfront",
+    "colors": "navy bg, white text",
+    "width_m": 8,
+    "floor": "1F-2F",
+    "pos": "20 m, 15° left"
+   },
+   {
+    "sign": "艾利鉑診所 (horizontal panel at 3F + vertical blade + another at 2F)",
+    "where": "centre-left, upper",
+    "mount": "wall panels and vertical blade",
+    "colors": "white/light blue bg, blue text",
+    "width_m": 6,
+    "floor": "2F-4F",
+    "pos": "20 m, 15° left"
+   },
+   {
+    "sign": "ameCity 家樂城地產",
+    "where": "centre",
+    "mount": "fascia above shopfront; repeated on 3F panel",
+    "colors": "white bg, red logo/text",
+    "width_m": 8,
+    "floor": "1F-2F and 3F",
+    "pos": "20 m, 0°"
+   },
+   {
+    "sign": "381-…(phone number)",
+    "where": "centre",
+    "mount": "wall panel",
+    "colors": "red bg, white text",
+    "width_m": 6,
+    "floor": "2F-3F",
+    "pos": "20 m, 0°"
+   },
+   {
+    "sign": "桃園高鐵地產",
+    "where": "centre-right, top",
+    "mount": "wall lettering",
+    "colors": "beige wall, brown letters",
+    "width_m": 8,
+    "floor": "4F",
+    "pos": "22 m, 12° right"
+   },
+   {
+    "sign": "[電話略] (green panel)",
+    "where": "centre-right",
+    "mount": "wall panel",
+    "colors": "green bg, white/red text",
+    "width_m": 8,
+    "floor": "3F",
+    "pos": "22 m, 12° right"
+   },
+   {
+    "sign": "華威水晶寶石",
+    "where": "centre-right",
+    "mount": "fascia above shopfront",
+    "colors": "white/silver bg, dark text",
+    "width_m": 8,
+    "floor": "1F-2F",
+    "pos": "22 m, 12° right"
+   },
+   {
+    "sign": "全家 FamilyMart",
+    "where": "right",
+    "mount": "fascia above shopfront",
+    "colors": "white with green/blue band",
+    "width_m": 8,
+    "floor": "1F",
+    "pos": "28 m, 35° right"
+   },
+   {
+    "sign": "3M (red logo panel) and 永禾會 … (reading uncertain)",
+    "where": "right",
+    "mount": "wall panels",
+    "colors": "white bg red text",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "28 m, 32° right"
+   },
+   {
+    "sign": "large real-estate billboards (宜誠…, [電話略])",
+    "where": "right, upper",
+    "mount": "wall billboards",
+    "colors": "green and blue/grey",
+    "width_m": 10,
+    "floor": "3F-4F",
+    "pos": "30 m, 38° right"
+   }
+  ],
+  "building": {
+   "storeys": 5,
+   "wall": "row of 4-5 storey shophouses, beige/tan tile, heavy signage on every floor",
+   "arcade": false
+  },
+  "note": "Present; sign reads 元生牛肉麵館. Dense sign wall next door."
+ },
+ {
+  "id": "S34",
+  "xz": "(-58,680)",
+  "heading": 265,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "刀切麵食工坊",
+    "seen": true,
+    "sign": "刀切麵食工坊 (small white characters on a long red band)",
+    "where": "centre",
+    "mount": "fascia above shopfront; red vertical banners beside door",
+    "colors": "red bg, white text",
+    "width_m": 8,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "…霸王… (dark sign, partly legible)",
+    "where": "far left",
+    "mount": "fascia",
+    "colors": "dark bg, light text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "18 m, 40° left"
+   },
+   {
+    "sign": "orange/red sign with '+1' (illegible)",
+    "where": "left",
+    "mount": "fascia",
+    "colors": "orange-red bg white text",
+    "width_m": 4,
+    "floor": "1F",
+    "pos": "15 m, 25° left"
+   },
+   {
+    "sign": "Daily fruit shop",
+    "where": "right",
+    "mount": "fascia above shopfront",
+    "colors": "dark grey bg, white text",
+    "width_m": 8,
+    "floor": "1F",
+    "pos": "16 m, 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 14,
+   "wall": "dark grey/brown stone-tile residential tower podium",
+   "arcade": false
+  },
+  "note": "Present (text small, read with moderate confidence)."
+ },
+ {
+  "id": "S35",
+  "xz": "(960,-486)",
+  "heading": 44,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn (small totem at the corner); shopfront itself hidden by trees",
+    "where": "right of centre",
+    "mount": "pole/totem (~3.5 m high) at pavement corner",
+    "colors": "green/white/orange/red",
+    "width_m": 1.2,
+    "floor": "ground-standing"
+   }
+  ],
+  "others": [
+   {
+    "sign": "pale shop fascia with illustration (illegible)",
+    "where": "centre",
+    "mount": "fascia",
+    "colors": "light bg",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "18 m, 5° left"
+   }
+  ],
+  "building": {
+   "storeys": 14,
+   "wall": "beige stone classical podium with columns under residential tower",
+   "arcade": false
+  },
+  "note": "7-Eleven confirmed by its totem; storefront hidden by street trees and a truck."
+ },
+ {
+  "id": "S36",
+  "xz": "(213,385)",
+  "heading": 222,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "維思登牙醫診所",
+    "seen": true,
+    "sign": "維思登 牙醫診所 (+ second lime panel with script logo on 3F)",
+    "where": "right of centre",
+    "mount": "fascia panel above shopfront at 2F level; giant tooth/implant sculpture on pavement at right",
+    "colors": "lime green bg, dark green text",
+    "width_m": 5,
+    "floor": "2F"
+   },
+   {
+    "name": "第一商業銀行",
+    "seen": true,
+    "sign": "第一銀行 First Bank (logo at left)",
+    "where": "centre-left",
+    "mount": "fascia panel above shopfront (two panels on adjacent bays)",
+    "colors": "dark green bg, white text and logo",
+    "width_m": 5,
+    "floor": "2F level (above 1F glazing)"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 14,
+   "wall": "beige stone classical podium with fluted columns, residential tower above",
+   "arcade": false
+  },
+  "note": "Both confirmed."
+ },
+ {
+  "id": "S37",
+  "xz": "(1145,197)",
+  "heading": 87,
+  "date": "2017-09 (user photosphere)",
+  "expected": [
+   {
+    "name": "隱house",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "farmland road with scattered low houses (2017)",
+   "arcade": false
+  },
+  "note": "Only a 2017 user photosphere on a farm lane; cannot verify."
+ },
+ {
+  "id": "S38",
+  "xz": "(-21,187)",
+  "heading": 221,
+  "date": "2017-09 (user photosphere)",
+  "expected": [
+   {
+    "name": "台灣高鐵探索館",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "low grey pavilion with a stair tower, across a lawn; MRT viaduct behind",
+   "arcade": false
+  },
+  "note": "2017 user photosphere; building visible ~60 m away but no legible sign. Google labels it 台灣高鐵探索館(暫停開放) = temporarily closed."
+ },
+ {
+  "id": "S39",
+  "xz": "(759,294)",
+  "heading": 115,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "國寶苑",
+    "seen": true,
+    "sign": "國寶… (vertical engraved characters on stone monolith at the entrance)",
+    "where": "right of centre",
+    "mount": "pole or totem (stone monolith ~2.5 m high)",
+    "colors": "dark red-brown stone, engraved light characters",
+    "width_m": 1,
+    "floor": "ground-standing"
+   }
+  ],
+  "others": [
+   {
+    "sign": "住商不動產 (two fascia bands, 1F and 2F) + 航空城青埔加盟店 (03)[電話略] panels + four purple/green WELCOME 住商不動產 flags",
+    "where": "centre-left",
+    "mount": "fascia above shopfront, window panels, flags on forecourt",
+    "colors": "green bg, white text; flags purple/green",
+    "width_m": 4,
+    "floor": "1F and 2F",
+    "pos": "25 m, 10° left"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "beige stone classical residential tower, dark curved entrance canopy",
+   "arcade": false
+  },
+  "note": "Residential complex; name only on entrance monolith. Real-estate office 住商不動產 occupies the podium shop."
+ },
+ {
+  "id": "S40",
+  "xz": "(1419,1425)",
+  "heading": 86,
+  "date": "2022-08",
+  "expected": [
+   {
+    "name": "Zara",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 6,
+   "wall": "beige concrete mall rear/loading side with dark red top band, teal railings",
+   "arcade": false
+  },
+  "note": "Rear service side of MetroWalk; no signs."
+ },
+ {
+  "id": "S41",
+  "xz": "(-664,1449)",
+  "heading": 182,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "全聯",
+    "seen": true,
+    "sign": "FX MART [logo] 全聯 ; logo square on corner tower; PX Pay yellow banner; red entrance awning",
+    "where": "centre to right",
+    "mount": "fascia band along roof edge + logo panel on tower",
+    "colors": "navy blue bg, white text, red/white/blue logo",
+    "width_m": 22,
+    "floor": "1F (tall single storey, ~6 m)"
+   }
+  ],
+  "others": [
+   {
+    "sign": "blue projecting sign with white coffee-cup icon (cropped, top right corner)",
+    "where": "far right, top",
+    "mount": "projecting/pole sign",
+    "colors": "navy bg, white icon",
+    "width_m": 2,
+    "floor": "2F height",
+    "pos": "10 m, 45° right"
+   }
+  ],
+  "building": {
+   "storeys": 1,
+   "wall": "white big-box store with grey hipped roof towers, glass front",
+   "arcade": false
+  },
+  "note": "Confirmed, with front car park."
+ },
+ {
+  "id": "S42",
+  "xz": "(-1097,1376)",
+  "heading": 132,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn stripe fascia (left) + pole sign with 7-ELEVEn square and P parking sign (right)",
+    "where": "left (store) / right (pole)",
+    "mount": "fascia above shopfront; pole sign ~6 m high",
+    "colors": "white with orange-green-red stripes; pole sign green/white",
+    "width_m": 8,
+    "floor": "1F"
+   },
+   {
+    "name": "正麥啤酒餐廳",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "small sign on roof parapet at right (illegible, may be the restaurant)",
+    "where": "right",
+    "mount": "parapet sign",
+    "colors": "white bg dark text",
+    "width_m": 3,
+    "floor": "2F",
+    "pos": "25 m, 30° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "low modern building: grey horizontal louvres upper, timber-slat fence and wooden doors at ground, green roof planting",
+   "arcade": false
+  },
+  "note": "Trees hide most of the frontage. Restaurant name not legible."
+ },
+ {
+  "id": "S43",
+  "xz": "(-1001,1422)",
+  "heading": 0,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "路易莎咖啡",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 3,
+   "wall": "grey modern low-rise with dark recesses behind a landscaped plaza",
+   "arcade": false
+  },
+  "note": "Dense street trees and a parked car hide the shopfront; no sign legible."
+ },
+ {
+  "id": "S44",
+  "xz": "(-775,1449)",
+  "heading": 180,
+  "date": "2019-08 (user photosphere)",
+  "expected": [
+   {
+    "name": "宜城僑峰社區",
+    "seen": true,
+    "sign": "metal characters above the arched main entrance (4 characters, consistent with the community name; not fully legible)",
+    "where": "right, upper",
+    "mount": "wall lettering above entrance portal",
+    "colors": "beige stone, bronze letters",
+    "width_m": 5,
+    "floor": "2F-3F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "租 [電話略] (for-rent banner on podium shop)",
+    "where": "left-centre",
+    "mount": "fascia banner",
+    "colors": "red bg, white text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "30 m, 20° left"
+   },
+   {
+    "sign": "red shop sign (illegible)",
+    "where": "left",
+    "mount": "fascia",
+    "colors": "red bg yellow text",
+    "width_m": 3,
+    "floor": "1F",
+    "pos": "32 m, 30° left"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "beige/grey stone classical podium with balustrade, arched grand entrance, tower above",
+   "arcade": false
+  },
+  "note": "2019 user photosphere; residential complex confirmed, podium shop was vacant (for rent) in 2019."
+ },
+ {
+  "id": "S45",
+  "xz": "(-93,41)",
+  "heading": 336,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "Polo Ralph Lauren",
+    "seen": "not visible"
+   },
+   {
+    "name": "KENZO",
+    "seen": "not visible"
+   },
+   {
+    "name": "Valentino",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "view blocked by MRT viaduct pier and a belt of trees; YouBike dock on the pavement",
+   "arcade": false
+  },
+  "note": "Gloria Outlets is hidden behind trees and the viaduct pillar from this roadside spot. Brand shops face the internal mall streets, not the road."
+ },
+ {
+  "id": "S46",
+  "xz": "(-167,-94)",
+  "heading": 132,
+  "date": "2016-04 (Google indoor/walkway view, floor selector 1F-3F)",
+  "expected": [
+   {
+    "name": "COACH",
+    "seen": "not visible"
+   },
+   {
+    "name": "Siam Siam 泰式料理",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "INFORMATION (with blue 'i' roundel) ; small 'GLORIA OUTLETS' decal on glass door",
+    "where": "right",
+    "mount": "fascia above glass doors",
+    "colors": "grey-brown bg, white text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "6 m, 35° right"
+   }
+  ],
+  "building": {
+   "storeys": 3,
+   "wall": "Gloria Outlets covered walkway: timber-slat ceiling, curved glass shopfront, red-brown brick paving, grey columns",
+   "arcade": true
+  },
+  "note": "View is inside the outlet's covered walkway (2016). Only the information counter is legible; expected brands not in frame."
+ },
+ {
+  "id": "S47",
+  "xz": "(-140,-124)",
+  "heading": 132,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "Calvin Klein",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 4,
+   "wall": "Gloria Outlets back-of-house: tan/ochre plaster lower wall, grey panels and cream upper block, white service doors with pink stripe",
+   "arcade": false
+  },
+  "note": "Service side of the outlet; no signage on this face."
+ },
+ {
+  "id": "S48",
+  "xz": "(-38,-236)",
+  "heading": 133,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "à la sha",
+    "seen": "not visible"
+   },
+   {
+    "name": "三花棉業",
+    "seen": "not visible"
+   },
+   {
+    "name": "嘉裕 Carnival",
+    "seen": "not visible"
+   },
+   {
+    "name": "華漾",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "concrete retaining wall with a dense row of trees; building behind not visible",
+   "arcade": false
+  },
+  "note": "Nothing visible but a retaining wall and trees."
+ },
+ {
+  "id": "S49",
+  "xz": "(1388,-49)",
+  "heading": 1,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "萊爾富",
+    "seen": true,
+    "sign": "Hi-Life style fascia: white band with pink/red stripe and logo in the centre (text not legible at ~45 m)",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "white bg, pink/red band",
+    "width_m": 22,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "red billboards at the junction (illegible)",
+    "where": "left",
+    "mount": "freestanding billboards",
+    "colors": "red bg, white/yellow text",
+    "width_m": 4,
+    "floor": "ground-standing",
+    "pos": "60 m, 30° left"
+   }
+  ],
+  "building": {
+   "storeys": 1,
+   "wall": "long single-storey convenience store with flat roof in front of a black 4-storey building; front car park",
+   "arcade": false
+  },
+  "note": "Convenience store present; identified as Hi-Life by fascia colours only (moderate confidence)."
+ },
+ {
+  "id": "S50",
+  "xz": "(-98,-1236)",
+  "heading": 67,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "台灣中油",
+    "seen": false
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "derelict grey concrete 2-storey building behind a continuous grey metal sheet hoarding",
+   "arcade": false
+  },
+  "note": "Site is fenced with metal hoarding; no CPC canopy or sign visible. Petrol station appears closed/absent."
+ },
+ {
+  "id": "S51",
+  "xz": "(-968,1235)",
+  "heading": 132,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "中壢青埔郵局",
+    "seen": true,
+    "sign": "[郵 logo] 郵… POST (green fascia; green and red post boxes on the pavement)",
+    "where": "centre-right",
+    "mount": "fascia above shopfront",
+    "colors": "green bg with white panel, green/red logo, white text",
+    "width_m": 10,
+    "floor": "1F"
+   },
+   {
+    "name": "中壢青埔郵局i郵箱",
+    "seen": "not visible"
+   },
+   {
+    "name": "有巢氏房屋",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "CENTURY 21 (real-estate office next to the post office)",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "dark/black bg, gold text",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "26 m, 12° left"
+   },
+   {
+    "sign": "租售 0928-…22 (banner on shuttered unit)",
+    "where": "left",
+    "mount": "fascia banner",
+    "colors": "yellow bg, red text",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "28 m, 25° left"
+   },
+   {
+    "sign": "自售 黃金店面 (standing sign)",
+    "where": "left",
+    "mount": "freestanding vertical sign on pavement",
+    "colors": "red bg, yellow/white text",
+    "width_m": 1,
+    "floor": "ground-standing",
+    "pos": "22 m, 35° left"
+   },
+   {
+    "sign": "red construction hoarding (和築行館?, reading uncertain)",
+    "where": "right",
+    "mount": "hoarding",
+    "colors": "dark red",
+    "width_m": 15,
+    "floor": "ground",
+    "pos": "35 m, 35° right"
+   }
+  ],
+  "building": {
+   "storeys": 14,
+   "wall": "dark grey tile residential tower with recessed glazed podium shops; street trees in front",
+   "arcade": false
+  },
+  "note": "Post office confirmed. No 有巢氏房屋 sign: the real-estate unit beside it is CENTURY 21; neighbouring unit is for rent/sale."
+ },
+ {
+  "id": "S52",
+  "xz": "(-102,-388)",
+  "heading": 133,
+  "date": "2022-12 (user photosphere)",
+  "expected": [
+   {
+    "name": "瓦城泰國料理",
+    "seen": "not visible"
+   },
+   {
+    "name": "韓虎嘯",
+    "seen": "not visible"
+   },
+   {
+    "name": "Xfun",
+    "seen": "not visible"
+   },
+   {
+    "name": "Mister Donut",
+    "seen": "not visible"
+   },
+   {
+    "name": "新光影城",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 12,
+   "wall": "view from 置地廣場 plaza: dark tile paving, dark glass/metal block at left, grey residential towers beyond",
+   "arcade": false
+  },
+  "note": "User photosphere on the plaza of 置地廣場桃園 (2022). No tenant signs in frame; all expected names are interior mall tenants."
+ },
+ {
+  "id": "S53",
+  "xz": "(297,-293)",
+  "heading": 338,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "饅頭家族主題樂園",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "company logo high on a beige tower (illegible)",
+    "where": "right, top",
+    "mount": "wall sign at top of building",
+    "colors": "beige wall, red/blue logo",
+    "width_m": 4,
+    "floor": "top floor",
+    "pos": "120 m, 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "low beige building behind a fence, lawn and row of trees",
+   "arcade": false
+  },
+  "note": "Target is behind a fenced green strip; no sign readable."
+ },
+ {
+  "id": "S54",
+  "xz": "(691,-935)",
+  "heading": 42,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "蝦皮店到店",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "orange-red shop fascia and red banners behind trees (text illegible; colour is consistent with a Shopee pick-up shop)",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "orange-red bg, white text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "18 m, 25° left"
+   }
+  ],
+  "building": {
+   "storeys": 14,
+   "wall": "beige stone/tile residential tower with ornate balconies, podium shops behind a tree-planted setback",
+   "arcade": false
+  },
+  "note": "An orange-red shopfront is partly visible behind trees but its text cannot be read."
+ },
+ {
+  "id": "S55",
+  "xz": "(758,-146)",
+  "heading": 279,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "全國電子",
+    "seen": "not visible"
+   },
+   {
+    "name": "樂檸漢堡",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "lime-green shop fascia at podium of tower (illegible; colour matches 樂檸漢堡 branding)",
+    "where": "right",
+    "mount": "fascia above shopfront",
+    "colors": "lime green bg",
+    "width_m": 8,
+    "floor": "1F",
+    "pos": "55 m, 30° right"
+   },
+   {
+    "sign": "white low building with red band/sign (illegible; could be 全國電子)",
+    "where": "left-centre",
+    "mount": "fascia",
+    "colors": "white bg, red",
+    "width_m": 8,
+    "floor": "1F",
+    "pos": "45 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 20,
+   "wall": "grey residential tower with dark podium; landscaped plaza in front",
+   "arcade": false
+  },
+  "note": "Trees block most of the view; only colours of the fascias are discernible."
+ },
+ {
+  "id": "S56",
+  "xz": "(420,-382)",
+  "heading": 42,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "喜大人琪霖",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "white panel with red/pink text at 2F (illegible; possibly the postpartum-care centre sign)",
+    "where": "left-centre",
+    "mount": "wall panel",
+    "colors": "white bg, red text",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "18 m, 20° left"
+   }
+  ],
+  "building": {
+   "storeys": 6,
+   "wall": "beige/tan stone office-style block with decorative frieze, dark window bands, stepped entrance at left",
+   "arcade": false
+  },
+  "note": "A sign exists at 2F but is partly behind a tree and too small to read."
+ },
+ {
+  "id": "S57",
+  "xz": "(715,898)",
+  "heading": 264,
+  "date": "2009-09",
+  "expected": [
+   {
+    "name": "襲園美術館",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "2009 image: empty lot behind grey sheet fencing",
+   "arcade": false
+  },
+  "note": "Only a 2009 Street View exists on this street (empty lot). Cannot verify the present building."
+ },
+ {
+  "id": "S58",
+  "xz": "(-1188,1240)",
+  "heading": 172,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "喜樂時代影城",
+    "seen": "not visible"
+   },
+   {
+    "name": "家樂福",
+    "seen": true,
+    "sign": "Carrefour 家樂福 (banner panel)",
+    "where": "centre",
+    "mount": "wall banner panel at 2F",
+    "colors": "white bg, blue text, red/blue logo",
+    "width_m": 5,
+    "floor": "2F"
+   },
+   {
+    "name": "開飯川食堂",
+    "seen": "not visible"
+   },
+   {
+    "name": "環球桃園 A19",
+    "seen": true,
+    "sign": "Global Mall (red G logo + wordmark) x2 on fascia; large G logo + 'Global M…' high on the tower",
+    "where": "left-centre and centre (fascia); top right (tower)",
+    "mount": "fascia above entrance (1F-2F) and wall sign near top of tower",
+    "colors": "white bg, dark grey text, red G logo",
+    "width_m": 6,
+    "floor": "1F-2F; tower sign ~6F+"
+   }
+  ],
+  "others": [
+   {
+    "sign": "Korean restaurant banner (돼지국밥-style Hangul, reading uncertain)",
+    "where": "right of centre",
+    "mount": "wall banner panel",
+    "colors": "white bg, dark text, red seal",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "45 m, 15° right"
+   },
+   {
+    "sign": "yellow restaurant banner (illegible)",
+    "where": "right",
+    "mount": "wall banner panel",
+    "colors": "yellow bg red text",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "45 m, 22° right"
+   },
+   {
+    "sign": "帕朵拉 義式餐館 Pa Duola",
+    "where": "right",
+    "mount": "wall banner panel",
+    "colors": "white bg, black text",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "45 m, 30° right"
+   },
+   {
+    "sign": "大隆… (red panel, partly cropped)",
+    "where": "far right",
+    "mount": "wall banner panel",
+    "colors": "red bg, white text",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "45 m, 38° right"
+   },
+   {
+    "sign": "red banner at far left (illegible)",
+    "where": "far left",
+    "mount": "wall banner panel",
+    "colors": "red/white",
+    "width_m": 4,
+    "floor": "2F",
+    "pos": "45 m, 40° left"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "grey/beige granite-tile mall podium (2 tall storeys of glass + tenant banner band) under towers",
+   "arcade": false
+  },
+  "note": "Global Mall A19 and Carrefour confirmed. Cinema and 開飯川食堂 have no sign in this view."
+ },
+ {
+  "id": "S59",
+  "xz": "(-873,639)",
+  "heading": 222,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "蝦皮店到店",
+    "seen": "not visible"
+   },
+   {
+    "name": "勒芙131",
+    "seen": true,
+    "sign": "勒芙 … (tree logo + name + small text; read with low confidence)",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "white bg with red top stripe and blue bottom stripe, dark text",
+    "width_m": 7,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "yellow banners on scaffolding of tower under construction (illegible)",
+    "where": "right, upper",
+    "mount": "banner on scaffold",
+    "colors": "yellow",
+    "width_m": 3,
+    "floor": "upper",
+    "pos": "40 m, 35° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "left: beige stone 2-storey podium with arched upper window; centre: grey tile apartment block; a box truck blocks the right half",
+   "arcade": false
+  },
+  "note": "A parked truck hides the right half of the frontage, so 蝦皮店到店 could not be checked."
+ },
+ {
+  "id": "S60",
+  "xz": "(491,-802)",
+  "heading": 312,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "大園尖山考古展示館",
+    "seen": "not visible"
+   },
+   {
+    "name": "橫山水一方",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "cluster of black metal-clad pavilions with mono-pitch roofs on concrete bases (橫山書法藝術館 complex), across lawn",
+   "arcade": false
+  },
+  "note": "Black pavilion buildings ~60 m away across a lawn; no signs legible from the road."
+ },
+ {
+  "id": "S61",
+  "xz": "(-864,1121)",
+  "heading": 132,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "全家便利商店",
+    "seen": true,
+    "sign": "全家 FamilyMart",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "white bg with green/blue band",
+    "width_m": 9,
+    "floor": "1F"
+   },
+   {
+    "name": "青禾微醫診所",
+    "seen": true,
+    "sign": "青禾 醫 診所 (03)287 5939 ; above it 青禾醫學美容 lettering at 3F and CHOUNIQUE band at 2F",
+    "where": "centre-left",
+    "mount": "fascia above shopfront + wall lettering",
+    "colors": "dark charcoal bg, white text",
+    "width_m": 9,
+    "floor": "1F-2F"
+   },
+   {
+    "name": "當代青埔牙醫診所",
+    "seen": true,
+    "sign": "當代青埔牙醫診所 (white panel with dentists' portraits, 2F) + purple fascia 當代青埔牙醫診所 (1F) + 當代青埔數位美齒中心 (purple band, 3F)",
+    "where": "centre-right",
+    "mount": "wall panel 2F, fascia 1F, band 3F",
+    "colors": "white bg dark text; purple bg white text",
+    "width_m": 8,
+    "floor": "1F-3F"
+   },
+   {
+    "name": "全球藥局",
+    "seen": true,
+    "sign": "藥 (huge single character) with side panels 專業服務 / 健康樂活在全球 ; fascia 全球連鎖大藥局 ; red 藥 window sign",
+    "where": "centre",
+    "mount": "wall panel 2F + fascia above shopfront",
+    "colors": "blue bg, yellow 藥; fascia white/green with green text",
+    "width_m": 7,
+    "floor": "1F-2F"
+   },
+   {
+    "name": "星巴克",
+    "seen": true,
+    "sign": "Starbucks round siren logo on dark wall",
+    "where": "right",
+    "mount": "wall-mounted round logo",
+    "colors": "dark charcoal wall, green/white roundel",
+    "width_m": 1.2,
+    "floor": "1F-2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "aesthetic-clinic billboard with woman's portrait (… 新時代)",
+    "where": "centre, upper",
+    "mount": "wall billboard",
+    "colors": "white/pink",
+    "width_m": 6,
+    "floor": "3F",
+    "pos": "22 m, 5° left"
+   },
+   {
+    "sign": "pink beauty posters across clinic shopfront; P parking sign on pole",
+    "where": "centre-left",
+    "mount": "window posters",
+    "colors": "pink",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "20 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 4,
+   "wall": "grey tile/dark glass commercial block with steel roof pergola; Starbucks is a separate low dark-clad pavilion to the right",
+   "arcade": false
+  },
+  "note": "All five confirmed. Signage is dense and multi-storey on the central block."
+ },
+ {
+  "id": "S62",
+  "xz": "(-871,1170)",
+  "heading": 223,
+  "date": "2020-10 (user photosphere)",
+  "expected": [
+   {
+    "name": "悅翔A19牙醫診所",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 2,
+   "wall": "white tile 2-storey block with dark windows, residential tower behind; car park in foreground",
+   "arcade": false
+  },
+  "note": "User photosphere taken in the Starbucks car park (2020); no dental clinic sign in view."
+ },
+ {
+  "id": "S63",
+  "xz": "(-129,-324)",
+  "heading": 243,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "全家便利商店",
+    "seen": "not visible"
+   },
+   {
+    "name": "玉菊園港式燒臘",
+    "seen": "not visible"
+   },
+   {
+    "name": "清原",
+    "seen": "not visible"
+   },
+   {
+    "name": "麥味登",
+    "seen": true,
+    "sign": "MWD MyWarmDay (fascia) + large round MWD decal on the window",
+    "where": "right",
+    "mount": "fascia above shopfront + window decal",
+    "colors": "dark green bg, white logo; decal white/grey",
+    "width_m": 6,
+    "floor": "1F"
+   },
+   {
+    "name": "滋滋好食精緻麵飯館",
+    "seen": "not visible"
+   },
+   {
+    "name": "UFU烏芙甜品",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "ic&ci TASTE OF ROMANCE",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "pale lavender/white bg, grey text",
+    "width_m": 7,
+    "floor": "1F",
+    "pos": "17 m, 0°"
+   },
+   {
+    "sign": "shop with Japanese katakana (…マッサージ, massage) on cream sign",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "cream bg, gold/brown text",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "18 m, 22° left"
+   },
+   {
+    "sign": "三木食堂-like white sign (reading uncertain)",
+    "where": "far left",
+    "mount": "fascia above shopfront",
+    "colors": "white bg dark text",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "22 m, 38° left"
+   }
+  ],
+  "building": {
+   "storeys": 20,
+   "wall": "glass-and-grey-panel tower; 2-storey glazed podium shops with pale grey pilasters; street trees",
+   "arcade": false
+  },
+  "note": "Only 麥味登 (MWD) positively read. Units in view are 麥味登, ic&ci, a massage shop; the other expected names are not on the fascias visible here (may be further along or changed)."
+ },
+ {
+  "id": "S64",
+  "xz": "(-286,-72)",
+  "heading": 221,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "微微糖",
+    "seen": "not visible"
+   },
+   {
+    "name": "這位太太",
+    "seen": true,
+    "sign": "…位太太 (brush calligraphy, with red circle logo at right; left end cropped by tree)",
+    "where": "left",
+    "mount": "fascia above shopfront (under colonnade lintel)",
+    "colors": "white bg, black text, red/orange roundel",
+    "width_m": 5,
+    "floor": "1F"
+   },
+   {
+    "name": "歐包烘焙坊",
+    "seen": true,
+    "sign": "歐包烘焙 (small logo box at left; right third of panel is pink with illustration)",
+    "where": "centre-left",
+    "mount": "fascia above shopfront",
+    "colors": "cream bg, dark brown text; pink end panel",
+    "width_m": 6,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "A18茶坊 (ink-landscape background)",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "white/grey ink-painting bg, black calligraphy",
+    "width_m": 7,
+    "floor": "1F",
+    "pos": "16 m, 5° right"
+   },
+   {
+    "sign": "新潤A18 (with round logo) x2 - residential complex name",
+    "where": "far left and right",
+    "mount": "fascia above bays",
+    "colors": "dark charcoal bg, white text, copper logo",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "18 m, 30° left and 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "dark grey tower with light grey granite piers at podium; shops recessed behind a colonnade with slatted transoms",
+   "arcade": true
+  },
+  "note": "這位太太 and 歐包烘焙 confirmed. 微微糖 not among the fascias in view (units seen: 這位太太, 歐包烘焙, A18茶坊)."
+ },
+ {
+  "id": "S65",
+  "xz": "(-186,-200)",
+  "heading": 160,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "麻吉叔創意冰舖",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 3,
+   "wall": "planted concrete retaining wall along the pavement; Gloria Outlets grey/beige blocks above and behind",
+   "arcade": false
+  },
+  "note": "Camera faces the retaining wall below the outlet; no shop or sign at street level here."
+ },
+ {
+  "id": "S66",
+  "xz": "(-120,-188)",
+  "heading": 312,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "日日蔗Hisatoukibi形象概念店",
+    "seen": true,
+    "sign": "round emblem logo (no readable text at this scale) on the upper container; small text panel on the door",
+    "where": "centre",
+    "mount": "wall-mounted round logo on 2F container",
+    "colors": "white container, grey/silver emblem",
+    "width_m": 1,
+    "floor": "2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "red notice on shutter of neighbouring teal house (illegible)",
+    "where": "right",
+    "mount": "poster on shutter",
+    "colors": "red",
+    "width_m": 1,
+    "floor": "1F",
+    "pos": "12 m, 35° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "two stacked white shipping containers with glass front, timber deck, white gravel yard with white chairs and parasols; old 3-4 storey grey/blue-grey houses behind",
+   "arcade": false
+  },
+  "note": "White container café present; identified by form and emblem, name text not legible."
+ },
+ {
+  "id": "S67",
+  "xz": "(-131,-251)",
+  "heading": 63,
+  "date": "2019-09 (user photosphere, indoor)",
+  "expected": [
+   {
+    "name": "可不可熟成紅茶",
+    "seen": "not visible"
+   },
+   {
+    "name": "金三峽牛角",
+    "seen": "not visible"
+   },
+   {
+    "name": "小木屋鬆餅",
+    "seen": "not visible"
+   },
+   {
+    "name": "紐約平方精品眼鏡",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "interior of a 2F studio room (wood floor, mirror wall, roller blinds)",
+   "arcade": false
+  },
+  "note": "Google returned an indoor user photosphere (2019); no shopfronts visible. Not checkable."
+ },
+ {
+  "id": "S68",
+  "xz": "(-116,-298)",
+  "heading": 243,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "漫渡拾光手作茶飲",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "drinks-shop frontage: three cup pictures above a navy band with small white text (illegible), pink/striped counter",
+    "where": "centre",
+    "mount": "fascia above shopfront + picture panel",
+    "colors": "navy band, white text; pink/terracotta counter",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "17 m, 5° right"
+   },
+   {
+    "sign": "…管理中心 (gold letters)",
+    "where": "left",
+    "mount": "fascia lettering",
+    "colors": "light bg, gold text",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "20 m, 35° left"
+   },
+   {
+    "sign": "HELLO… (small window sign)",
+    "where": "centre-left",
+    "mount": "window",
+    "colors": "dark",
+    "width_m": 2,
+    "floor": "1F",
+    "pos": "17 m, 10° left"
+   },
+   {
+    "sign": "pale lavender fascia (illegible)",
+    "where": "right",
+    "mount": "fascia above shopfront",
+    "colors": "lavender/white",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "18 m, 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 20,
+   "wall": "glass and grey-panel tower with 2-storey glazed podium shops, pale grey pilasters",
+   "arcade": false
+  },
+  "note": "A tea/drinks shop is at the expected spot but its name could not be read behind the trees."
+ },
+ {
+  "id": "S69",
+  "xz": "(-1166,686)",
+  "heading": 238,
+  "date": "2022-07",
+  "expected": [
+   {
+    "name": "台福飽飽鍋",
+    "seen": "not visible"
+   },
+   {
+    "name": "85度C",
+    "seen": "not visible"
+   },
+   {
+    "name": "弄客棧",
+    "seen": "not visible"
+   },
+   {
+    "name": "全家便利商店",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 4,
+   "wall": "tan brick-tile townhouse with rough stone-block ground floor and a brown roller shutter garage",
+   "arcade": false
+  },
+  "note": "Street View snapped into a back lane (領航北路二段78巷) facing a garage door 3 m away; the shop frontage is on the other side. Not checkable from here."
+ },
+ {
+  "id": "S70",
+  "xz": "(907,-513)",
+  "heading": 134,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "青埔萬藥局",
+    "seen": true,
+    "sign": "…藥局 (oval projecting sign, partly hidden by Google overlay; only 藥局 legible)",
+    "where": "left, upper",
+    "mount": "projecting oval sign at 2F",
+    "colors": "white bg, blue ring and text",
+    "width_m": 1.5,
+    "floor": "2F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 5,
+   "wall": "beige small-tile townhouse with concrete balcony planters, white-grille windows, shutter closed at 1F, green fabric canopy over side door",
+   "arcade": false
+  },
+  "note": "Pharmacy sign present but shop was shuttered at capture time; name only partly read."
+ },
+ {
+  "id": "S71",
+  "xz": "(975,-437)",
+  "heading": 133,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "青園藥局",
+    "seen": true,
+    "sign": "green-cross/H logo + …藥局 (green and white fascia; characters small)",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "green/white bg, green text",
+    "width_m": 6,
+    "floor": "1F"
+   },
+   {
+    "name": "青園診所",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "white fascia with grey lettering over the central entrance (two lines, illegible — looks like a company name)",
+    "where": "centre",
+    "mount": "fascia above entrance",
+    "colors": "white bg, grey text",
+    "width_m": 9,
+    "floor": "1F-2F",
+    "pos": "20 m, 0°"
+   },
+   {
+    "sign": "tall black monolith/totem on forecourt (text illegible)",
+    "where": "centre-left",
+    "mount": "pole or totem",
+    "colors": "black",
+    "width_m": 0.8,
+    "floor": "ground-standing, ~4 m high",
+    "pos": "12 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 12,
+   "wall": "beige stone classical podium with cornice, curved balconies above; street trees",
+   "arcade": false
+  },
+  "note": "Pharmacy confirmed by green pharmacy fascia; clinic sign not legible."
+ },
+ {
+  "id": "S72",
+  "xz": "(-887,351)",
+  "heading": 221,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "元爵味黃燜雞米飯",
+    "seen": "not visible"
+   },
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn (square sign on pole/wall, far left) + stripe fascia on side wall; CITY PRIMA coffee poster on the wall",
+    "where": "far left",
+    "mount": "projecting/pole sign at 2F height; fascia above 1F",
+    "colors": "white/green/orange/red",
+    "width_m": 2,
+    "floor": "1F-2F"
+   },
+   {
+    "name": "白鬍子牛排",
+    "seen": "not visible"
+   },
+   {
+    "name": "鮮Q茶飲",
+    "seen": "not visible"
+   },
+   {
+    "name": "J&C",
+    "seen": "not visible"
+   },
+   {
+    "name": "墨爾漢堡",
+    "seen": false
+   },
+   {
+    "name": "添喜羊肉",
+    "seen": "not visible"
+   },
+   {
+    "name": "攪攪風味小火鍋",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "ZO Burger Café & Brunch (burger logo) + round projecting burger sign",
+    "where": "centre",
+    "mount": "fascia above shopfront; round projecting sign on neighbour's corner",
+    "colors": "navy bg, yellow/white text",
+    "width_m": 7,
+    "floor": "1F",
+    "pos": "28 m, 5° right"
+   },
+   {
+    "sign": "blue sign with red/white text left of ZO Burger (illegible, …便當 style)",
+    "where": "centre",
+    "mount": "fascia",
+    "colors": "blue bg, red/white text",
+    "width_m": 3,
+    "floor": "1F",
+    "pos": "28 m, 3° left"
+   },
+   {
+    "sign": "方華 補習班",
+    "where": "right",
+    "mount": "fascia panel",
+    "colors": "dark navy bg, white text",
+    "width_m": 6,
+    "floor": "2F",
+    "pos": "30 m, 28° right"
+   },
+   {
+    "sign": "北一文理美語數學補習班 (long banner + side panel)",
+    "where": "right, upper",
+    "mount": "fascia banner along 3F and wrap on side wall",
+    "colors": "teal/blue bg, white text",
+    "width_m": 12,
+    "floor": "3F",
+    "pos": "30 m, 28° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "left: 2-storey beige tile building (7-Eleven side wall, blank white upper panel); centre: 2-storey beige shop; right: 4-storey grey tile corner building with cram schools",
+   "arcade": false
+  },
+  "note": "Burger shop in view is signed 'ZO Burger', not 墨爾漢堡. Most of the expected eateries are on a frontage not visible from this angle."
+ },
+ {
+  "id": "S73",
+  "xz": "(-933,740)",
+  "heading": 112,
+  "date": "2015-10 (business interior photosphere)",
+  "expected": [
+   {
+    "name": "永慶房屋",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": null,
+   "wall": "interior wood-panelled wall (淳普茶萃堂-肖時英文化館 business tour)",
+   "arcade": false
+  },
+  "note": "Google returned an indoor business photosphere; no street view. Not checkable."
+ },
+ {
+  "id": "S74",
+  "xz": "(-912,592)",
+  "heading": 222,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "良言港台美食坊",
+    "seen": true,
+    "sign": "良言… (rest of line too small) + vertical green/white blade at the corner",
+    "where": "left-centre",
+    "mount": "fascia on roof edge of single-storey shop; vertical blade",
+    "colors": "green bg, red/white text",
+    "width_m": 8,
+    "floor": "1F roof edge"
+   },
+   {
+    "name": "丰月厚燒",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "red vertical banner on houses at far left (illegible)",
+    "where": "far left",
+    "mount": "vertical banner",
+    "colors": "red",
+    "width_m": 1,
+    "floor": "1F-2F",
+    "pos": "60 m, 35° left"
+   }
+  ],
+  "building": {
+   "storeys": 1,
+   "wall": "single-storey red-brick shop with green sign (left); 3-storey beige concrete building with shutters and no signs (right); blue-netted tower under construction behind",
+   "arcade": false
+  },
+  "note": "Shops are across the junction (~35 m), farther than the 4 m in the input. 丰月厚燒 has no visible sign."
+ },
+ {
+  "id": "S75",
+  "xz": "(-975,486)",
+  "heading": 312,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "全家便利商店",
+    "seen": true,
+    "sign": "FamilyMart (vertical decal on the door glass; fascia hidden by trees)",
+    "where": "far left",
+    "mount": "window/door decal",
+    "colors": "white bg, green/blue text",
+    "width_m": 1,
+    "floor": "1F"
+   },
+   {
+    "name": "愛按摩",
+    "seen": "not visible"
+   },
+   {
+    "name": "日橙",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "two dark grey stone totems on forecourt with small panels (illegible)",
+    "where": "centre-left and centre",
+    "mount": "pole or totem",
+    "colors": "dark grey, green panel",
+    "width_m": 0.8,
+    "floor": "ground-standing, ~2.5 m",
+    "pos": "10 m, 15° left"
+   },
+   {
+    "sign": "small teal shop sign at 1F (illegible)",
+    "where": "centre",
+    "mount": "fascia",
+    "colors": "teal",
+    "width_m": 2,
+    "floor": "1F",
+    "pos": "18 m, 5° left"
+   }
+  ],
+  "building": {
+   "storeys": 20,
+   "wall": "dark grey stone-clad tower podium with tall piers; dense street trees",
+   "arcade": false
+  },
+  "note": "Trees hide nearly all fascias; only FamilyMart could be confirmed."
+ },
+ {
+  "id": "S76",
+  "xz": "(-1438,751)",
+  "heading": 79,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "駅站吧",
+    "seen": false
+   }
+  ],
+  "others": [
+   {
+    "sign": "óben",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "white/cream bg, dark text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "30 m, 20° left"
+   },
+   {
+    "sign": "Mad…tz (red sign, two letters replaced by icons)",
+    "where": "right",
+    "mount": "fascia above shopfront",
+    "colors": "red bg, white text",
+    "width_m": 7,
+    "floor": "1F",
+    "pos": "30 m, 22° right"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "beige tile tower with art-deco grey stone entrance flanked by blue leaf reliefs; circular paving pattern on plaza",
+   "arcade": false
+  },
+  "note": "No 駅站吧 sign; podium shops are 'óben' and a red-signed 'Mad..tz' (both shuttered at capture)."
+ },
+ {
+  "id": "S77",
+  "xz": "(-1168,625)",
+  "heading": 328,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "必勝客",
+    "seen": true,
+    "sign": "Pizza Hut (red roof logo + white script) over a red awning; pizza photos in window",
+    "where": "right",
+    "mount": "fascia above shopfront",
+    "colors": "black bg, white text, red logo",
+    "width_m": 5,
+    "floor": "1F-2F"
+   },
+   {
+    "name": "酒超市",
+    "seen": true,
+    "sign": "Liquor… (bottle icon + Latin text; second line small)",
+    "where": "centre-left",
+    "mount": "fascia above shopfront",
+    "colors": "dark charcoal bg, white text",
+    "width_m": 6,
+    "floor": "1F-2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "red banner with yellow text over the residential lobby (illegible)",
+    "where": "left",
+    "mount": "banner",
+    "colors": "red bg, yellow text",
+    "width_m": 7,
+    "floor": "1F-2F",
+    "pos": "20 m, 35° left"
+   },
+   {
+    "sign": "pale pink shop sign under the liquor fascia (illegible)",
+    "where": "centre-left",
+    "mount": "fascia",
+    "colors": "pink/white",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "18 m, 15° left"
+   }
+  ],
+  "building": {
+   "storeys": 20,
+   "wall": "light grey/white granite tower podium, dark glazed shopfronts",
+   "arcade": false
+  },
+  "note": "Both confirmed (酒超市 signed in English as a liquor store)."
+ },
+ {
+  "id": "S78",
+  "xz": "(-1245,706)",
+  "heading": 135,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEn stripe fascia; 2F windows decorated with Sumikko Gurashi characters",
+    "where": "left",
+    "mount": "fascia above shopfront",
+    "colors": "white with orange-green-red stripes",
+    "width_m": 14,
+    "floor": "1F"
+   },
+   {
+    "name": "超有肉涮涮屋",
+    "seen": "not visible"
+   },
+   {
+    "name": "二堂頭",
+    "seen": "not visible"
+   },
+   {
+    "name": "渺渺café",
+    "seen": "not visible"
+   },
+   {
+    "name": "韓楓館",
+    "seen": "not visible"
+   },
+   {
+    "name": "里歐歐式早餐",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "red fascia at far right (cropped, illegible)",
+    "where": "far right",
+    "mount": "fascia above shopfront",
+    "colors": "red bg, white text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "28 m, 40° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "2-storey modern commercial block, white frame with dark glazing, green lattice gate between units",
+   "arcade": false
+  },
+  "note": "A large street tree hides the units right of 7-Eleven; other names unverified."
+ },
+ {
+  "id": "S79",
+  "xz": "(727,839)",
+  "heading": 176,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "四海遊龍",
+    "seen": true,
+    "sign": "四海遊龍 (globe logo at left) flanked by plain orange panels; plus projecting sign 四海遊龍 at 2F-3F",
+    "where": "centre",
+    "mount": "fascia above shopfront (full width) + projecting sign on corner",
+    "colors": "black/navy centre panel with white calligraphy; orange side panels",
+    "width_m": 16,
+    "floor": "between 1F and 2F"
+   },
+   {
+    "name": "萬波",
+    "seen": true,
+    "sign": "…波 (only the last character visible at the left edge)",
+    "where": "far left",
+    "mount": "fascia above shopfront",
+    "colors": "white bg, black calligraphy",
+    "width_m": 5,
+    "floor": "between 1F and 2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "tall maroon vertical blade on the building corner (illegible)",
+    "where": "right, upper",
+    "mount": "vertical blade",
+    "colors": "maroon bg, white text",
+    "width_m": 1,
+    "floor": "4F-6F",
+    "pos": "12 m, 20° right"
+   }
+  ],
+  "building": {
+   "storeys": 7,
+   "wall": "beige tile apartment block, ground floor open-fronted eatery with arcade",
+   "arcade": true
+  },
+  "note": "Both present; 萬波 is cropped at the edge of the view."
+ },
+ {
+  "id": "S80",
+  "xz": "(-1072,107)",
+  "heading": 105,
+  "date": "2019-08 (user photosphere)",
+  "expected": [
+   {
+    "name": "越啡越南美食咖啡館",
+    "seen": "not visible"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 10,
+   "wall": "beige residential block behind trees, low fence and hedge",
+   "arcade": false
+  },
+  "note": "2019 user photosphere; trees hide the ground floor and no sign is readable."
+ },
+ {
+  "id": "S81",
+  "xz": "(370,528)",
+  "heading": 223,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "彰化商業銀行",
+    "seen": true,
+    "sign": "彰化銀行 (two panels: one at 2F level, one above the door)",
+    "where": "right",
+    "mount": "fascia panels above shopfront",
+    "colors": "yellow bg, dark red/brown text",
+    "width_m": 6,
+    "floor": "1F-2F"
+   },
+   {
+    "name": "臺灣新光商業銀行",
+    "seen": true,
+    "sign": "新光銀行 (logo at left)",
+    "where": "left",
+    "mount": "fascia panel above shopfront",
+    "colors": "red bg, white text",
+    "width_m": 6,
+    "floor": "2F level"
+   }
+  ],
+  "others": [
+   {
+    "sign": "租 本金店面 … (for-rent banner on shuttered unit)",
+    "where": "left-centre",
+    "mount": "fascia banner",
+    "colors": "white bg, red/blue text",
+    "width_m": 4,
+    "floor": "1F",
+    "pos": "30 m, 18° left"
+   },
+   {
+    "sign": "plain blue panel (blank / LED off)",
+    "where": "left-centre",
+    "mount": "fascia panel",
+    "colors": "blue",
+    "width_m": 4,
+    "floor": "2F level",
+    "pos": "30 m, 15° left"
+   },
+   {
+    "sign": "dark LED display board above the central gateway + gold emblem and characters above",
+    "where": "centre",
+    "mount": "wall panel",
+    "colors": "dark grey",
+    "width_m": 6,
+    "floor": "2F",
+    "pos": "32 m, 0°"
+   },
+   {
+    "sign": "red vertical totem on the forecourt (illegible)",
+    "where": "right",
+    "mount": "pole or totem",
+    "colors": "red",
+    "width_m": 0.6,
+    "floor": "ground-standing, ~3.5 m",
+    "pos": "20 m, 28° right"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "beige/grey stone classical podium with large central gateway to an inner court, tower above",
+   "arcade": false
+  },
+  "note": "Both banks confirmed, flanking the central gateway."
+ },
+ {
+  "id": "S82",
+  "xz": "(756,57)",
+  "heading": 98,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "全家便利商店",
+    "seen": true,
+    "sign": "全家 FamilyMart (right bay) and green/blue striped FamilyMart band (centre bay)",
+    "where": "centre and right",
+    "mount": "fascia above shopfront",
+    "colors": "white bg with green/blue stripes, blue text",
+    "width_m": 8,
+    "floor": "1F"
+   },
+   {
+    "name": "青園食堂",
+    "seen": "not visible"
+   },
+   {
+    "name": "永慶房屋",
+    "seen": true,
+    "sign": "永慶不動產 (vertical, with round logo on top)",
+    "where": "far left",
+    "mount": "vertical blade on pier",
+    "colors": "yellow bg, red text",
+    "width_m": 0.8,
+    "floor": "1F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "高進…館 (gold lettering, shutter down; middle characters hidden by tree)",
+    "where": "left-centre",
+    "mount": "fascia above shopfront",
+    "colors": "black bg, gold text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "19 m, 25° left"
+   },
+   {
+    "sign": "國際商務城 NEW CITY CENTER (x2, building name band)",
+    "where": "centre and right, upper",
+    "mount": "fascia band at 2F",
+    "colors": "dark grey bg, white text, teal triangle graphics",
+    "width_m": 7,
+    "floor": "2F",
+    "pos": "19 m, 0° and 30° right"
+   }
+  ],
+  "building": {
+   "storeys": 12,
+   "wall": "dark grey polished granite podium with square piers and bronze wall lamps, tower above",
+   "arcade": false
+  },
+  "note": "FamilyMart confirmed; 永慶 present as 永慶不動產. 青園食堂 not seen."
+ },
+ {
+  "id": "S83",
+  "xz": "(-603,772)",
+  "heading": 312,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "三信商業銀行",
+    "seen": true,
+    "sign": "CTA 三信商業銀行 COTA Commercial Bank (x2 panels) ; ATM lobby below",
+    "where": "left-centre and centre",
+    "mount": "fascia panels above shopfront",
+    "colors": "green bg, white text",
+    "width_m": 6,
+    "floor": "between 1F and 2F"
+   }
+  ],
+  "others": [
+   {
+    "sign": "…世界 (red sign) and purple sign beside it (illegible)",
+    "where": "far left",
+    "mount": "fascia panels",
+    "colors": "red bg white text; purple",
+    "width_m": 5,
+    "floor": "between 1F and 2F",
+    "pos": "25 m, 38° left"
+   },
+   {
+    "sign": "red banner 五…(illegible)",
+    "where": "far left",
+    "mount": "banner",
+    "colors": "red bg yellow text",
+    "width_m": 5,
+    "floor": "1F",
+    "pos": "25 m, 38° left"
+   },
+   {
+    "sign": "teal/grey totem on forecourt (illegible)",
+    "where": "right",
+    "mount": "pole or totem",
+    "colors": "teal/grey",
+    "width_m": 0.8,
+    "floor": "ground-standing",
+    "pos": "18 m, 40° right"
+   }
+  ],
+  "building": {
+   "storeys": 15,
+   "wall": "cream/beige stone classical podium with balustrade and brackets, tower above",
+   "arcade": false
+  },
+  "note": "Confirmed."
+ },
+ {
+  "id": "S84",
+  "xz": "(-1180,800)",
+  "heading": 74,
+  "date": "2019-08 (user photosphere)",
+  "expected": [
+   {
+    "name": "萊爾富",
+    "seen": "not visible"
+   },
+   {
+    "name": "8鍋臭臭鍋",
+    "seen": true,
+    "sign": "8鍋 臭臭鍋 (two panels, with bowl logo)",
+    "where": "right",
+    "mount": "fascia above shopfront on canopy edge",
+    "colors": "yellow and red panels, red/white text",
+    "width_m": 9,
+    "floor": "1F"
+   },
+   {
+    "name": "川都香牛肉麵",
+    "seen": "not visible"
+   },
+   {
+    "name": "青瑭藥局",
+    "seen": "not visible"
+   },
+   {
+    "name": "活悅診所",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "永福帝堡 (construction-site hoarding lettering, 2019)",
+    "where": "left",
+    "mount": "hoarding wall",
+    "colors": "white/grey hoarding, grey text",
+    "width_m": 15,
+    "floor": "ground",
+    "pos": "15 m, 40° left"
+   }
+  ],
+  "building": {
+   "storeys": 5,
+   "wall": "red brick-tile and grey 5-storey corner block with green fabric awning (right); white hoarding (left)",
+   "arcade": true
+  },
+  "note": "Only a 2019 user photosphere; 8鍋 confirmed as of 2019, the others are out of frame or post-date the image."
+ },
+ {
+  "id": "S85",
+  "xz": "(-1054,-56)",
+  "heading": 274,
+  "date": "2019-08 (user photosphere)",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": false
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 3,
+   "wall": "blue-trimmed 3-storey houses with grey corrugated cladding and green polycarbonate carport canopies",
+   "arcade": false
+  },
+  "note": "2019 user photosphere shows private houses and no 7-Eleven here. Image is old, so a newer store cannot be ruled out, but nothing confirms it."
+ },
+ {
+  "id": "S86",
+  "xz": "(299,-432)",
+  "heading": 225,
+  "date": "2025-05",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEN (individual green letters on the wall above the shopfront)",
+    "where": "left",
+    "mount": "wall lettering above shopfront",
+    "colors": "beige wall, green letters",
+    "width_m": 4,
+    "floor": "1F"
+   },
+   {
+    "name": "AIR SPACE",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "dark brand sign over a shop at the end of the walkway (illegible)",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "black bg, white text",
+    "width_m": 4,
+    "floor": "1F",
+    "pos": "60 m, 0°"
+   },
+   {
+    "sign": "bird-shaped logo (Mizuno-style) high on the stone-tile tower; black brand sign below",
+    "where": "right",
+    "mount": "wall logo on tower; fascia",
+    "colors": "beige wall, dark logo",
+    "width_m": 2,
+    "floor": "2F",
+    "pos": "45 m, 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 2,
+   "wall": "outlet-mall pedestrian street (第七大道): 1-2 storey beige blocks with stone-tile piers, palm trees in large round planters, red brick paving",
+   "arcade": false
+  },
+  "note": "7-Eleven confirmed on the left block of the outlet walkway. AIR SPACE not legible at this distance."
+ },
+ {
+  "id": "S87",
+  "xz": "(-29,-811)",
+  "heading": 96,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "7-ELEVEN (full wordmark with stripes)",
+    "where": "centre",
+    "mount": "fascia above shopfront; green pillar/totem in front",
+    "colors": "white bg, orange-green-red stripes, green letters, red 7",
+    "width_m": 8,
+    "floor": "1F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 1,
+   "wall": "small single-storey pavilion with dark mono-pitch roof, next to a grey corrugated warehouse",
+   "arcade": false
+  },
+  "note": "Confirmed, stand-alone store with small car park."
+ },
+ {
+  "id": "S88",
+  "xz": "(290,-1098)",
+  "heading": 222,
+  "date": "2026-03",
+  "expected": [
+   {
+    "name": "7-Eleven",
+    "seen": true,
+    "sign": "stripe fascia across two bays, 7 logo on the right bay; small vertical 7-ELEVEn sign at far right pier",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "white with orange-green-red stripes",
+    "width_m": 16,
+    "floor": "1F"
+   }
+  ],
+  "others": [],
+  "building": {
+   "storeys": 14,
+   "wall": "dark grey granite podium piers, white/grey tile tower with balconies",
+   "arcade": false
+  },
+  "note": "Confirmed."
+ },
+ {
+  "id": "S89",
+  "xz": "(-1061,589)",
+  "heading": 148,
+  "date": "2024-08",
+  "expected": [
+   {
+    "name": "胖老爹美式炸雞",
+    "seen": "not visible"
+   },
+   {
+    "name": "三伍魷魚羹",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "LU ONE HAIR SALON",
+    "where": "centre",
+    "mount": "fascia above shopfront",
+    "colors": "dark charcoal bg, white text",
+    "width_m": 7,
+    "floor": "1F-2F",
+    "pos": "30 m, 5° right"
+   },
+   {
+    "sign": "red fascia with white text (illegible; could be one of the expected eateries)",
+    "where": "centre-left",
+    "mount": "fascia above shopfront",
+    "colors": "red bg, white text",
+    "width_m": 6,
+    "floor": "1F",
+    "pos": "30 m, 12° left"
+   },
+   {
+    "sign": "small white sign at far left unit and dark sign at far right (illegible)",
+    "where": "left / right",
+    "mount": "fascia",
+    "colors": "white; dark",
+    "width_m": 4,
+    "floor": "1F",
+    "pos": "32 m, 30° left / 25° right"
+   }
+  ],
+  "building": {
+   "storeys": 20,
+   "wall": "beige/cream tile tower with dark podium shopfronts behind a paved plaza with trees",
+   "arcade": false
+  },
+  "note": "Shops are ~30 m back behind a plaza and trees; only the hair salon is legible."
+ },
+ {
+  "id": "S90",
+  "xz": "(-1344,594)",
+  "heading": 89,
+  "date": "2026-04",
+  "expected": [
+   {
+    "name": "青山溡光",
+    "seen": "not visible"
+   }
+  ],
+  "others": [
+   {
+    "sign": "small bronze plaque beside the lobby entrance (illegible)",
+    "where": "centre",
+    "mount": "wall plaque",
+    "colors": "bronze/brown",
+    "width_m": 1.5,
+    "floor": "1F",
+    "pos": "40 m, 5° right"
+   },
+   {
+    "sign": "teal construction banner and red hoarding on neighbouring site (text cropped)",
+    "where": "left",
+    "mount": "hoarding",
+    "colors": "teal and red",
+    "width_m": 10,
+    "floor": "ground",
+    "pos": "12 m, 40° left"
+   }
+  ],
+  "building": {
+   "storeys": 25,
+   "wall": "cream/grey stone-tile residential towers with a grey stone gate lodge and driveway",
+   "arcade": false
+  },
+  "note": "Residential complex entrance; no readable name sign from the road."
+ }
+]

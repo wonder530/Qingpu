@@ -1,0 +1,1406 @@
+[
+ {
+  "n": 1,
+  "road": "高鐵南路二段",
+  "xz": "(-612,809)",
+  "heading": 222,
+  "date": "2026-04",
+  "pano_label": "372 高鐵南路一段",
+  "median": "grass island on camera's LEFT, ~5 m wide, kerbed, no trees, lamp posts with yellow/black base; beyond it the opposite carriageway",
+  "slow_sep": "yes on RIGHT: kerbed hedge strip ~3 m, then a wide planted island (~10-12 m, trees + hedge) carrying the Airport-MRT viaduct pillars; a side/slow roadway lies beyond the viaduct. None seen on left.",
+  "lanes": "2 lanes + paved shoulder on camera carriageway (camera in fast lanes)",
+  "sidewalk": "not adjacent to fast lanes; on far left side a tree-lined sidewalk in front of white site hoarding",
+  "left": "across opposite carriageway: tree row, white hoarding wall, 2 dark-grey residential towers ~14-16 storeys with balconies; further ahead-left a large white box-like museum building (map label 桃園市兒童美術館), ~4 storeys high, white panels",
+  "right": "MRT viaduct (concrete box girder on single rectangular pillars, ~12 m clear) in planted island; behind it pink-beige tiled residential tower ~12 storeys over a shop podium with green fascia sign (text unclear)",
+  "signs": [],
+  "other": "elevated Airport MRT viaduct runs parallel on the right the whole way; no-entry / speed signs on the hedge strip"
+ },
+ {
+  "n": 2,
+  "road": "高鐵南路二段",
+  "xz": "(-842,1062)",
+  "heading": 222,
+  "date": "2026-04",
+  "median": "grass island on LEFT ~6 m wide, kerbed, no trees; a 1-storey beige-tile utility/equipment building with roller door stands on it; opposite carriageway beyond",
+  "slow_sep": "RIGHT: grass island ~4-5 m with viaduct pillars (rectangular, ~2x3 m), tree row behind it, then another roadway",
+  "lanes": "2 lanes widening to 3 at the junction (left-turn arrow, straight, right-turn arrow)",
+  "sidewalk": "none along fast lanes",
+  "left": "junction with 文發路 (green street sign); across: dark grey/black glass residential-office towers 20+ storeys with 2-storey podium; street trees",
+  "right": "viaduct; behind it 2 pink/terracotta-tile residential towers ~15 and ~12 storeys",
+  "signs": [
+   {
+    "text": "文發路 (street-name sign)",
+    "side": "left",
+    "dist_m": 40,
+    "mount": "traffic-signal mast arm",
+    "colors": "green/white"
+   }
+  ],
+  "other": "signalised crossroads ~40 m ahead with zebra crossings, yellow/black striped island noses"
+ },
+ {
+  "n": 3,
+  "road": "高鐵南路二段",
+  "xz": "(-997,1234)",
+  "heading": 222,
+  "date": "2026-04",
+  "median": "grass island on LEFT ~6-8 m wide, kerbed, no trees",
+  "slow_sep": "RIGHT: grass verge with a row of young trees + lamp posts, viaduct directly behind/above",
+  "lanes": "3 lanes on camera carriageway",
+  "sidewalk": "none visible beside fast lanes",
+  "left": "across opposite carriageway: 2 dark glass towers 20+ storeys (grey/black curtain wall with vertical fins) on a 3-4 storey dark podium; a low grey wall/hoarding in front",
+  "right": "tree row; viaduct; ~150 m ahead the Airport MRT A19 桃園體育園區站 station box straddles the viaduct (grey concrete + blue glazed band)",
+  "signs": [],
+  "other": "MRT station A19 elevated ahead-right"
+ },
+ {
+  "n": 4,
+  "road": "高鐵南路二段",
+  "xz": "(-1117,1340)",
+  "heading": 222,
+  "date": "2026-04",
+  "note": "The given coordinate snapped to a 2019 photosphere on the elevated MRT platform (A19). Re-viewed from the road ~15 m SE (25.00152,121.20322).",
+  "median": "grass island on LEFT ~6 m wide with clumps of low shrubs and lamp posts; opposite carriageway beyond",
+  "slow_sep": "RIGHT: the roadway runs directly beside/under the edge of the MRT station deck; under the deck is a paved strip with 2 x ~3 m round-cornered pillars, then a second (slow/drop-off) roadway and hedges",
+  "lanes": "2 lanes on camera carriageway",
+  "sidewalk": "none beside fast lanes; paving under the station deck",
+  "left": "across: tree-lined verge, low hoarding; residential towers further back",
+  "right": "A19 station overhead (concrete soffit ~8 m above road); beyond it glimpsed a red glass-canopied station entrance stair and landscaped plaza",
+  "signs": [],
+  "other": "station deck overhang covers the right lane edge"
+ },
+ {
+  "n": 5,
+  "road": "高鐵南路二段",
+  "xz": "(-1223,1461)",
+  "heading": 195,
+  "date": "2026-04",
+  "median": "at a large junction (map shows 文康二路 / 民權路四段 / 縣道113): painted hatch islands and small kerbed grass refuges, no continuous median",
+  "slow_sep": "none visible in junction",
+  "lanes": "~4 lanes across approach incl. turn lanes",
+  "sidewalk": "grey paving around stadium side with white railings, street trees",
+  "left": "MRT viaduct curves overhead to the left on tall pillars; trees behind",
+  "right": "樂天桃園棒球場 (baseball stadium): beige concrete frame ~5 levels with white tensile peaked roof canopy and floodlight masts, red banners/billboards on facade, row of flagpoles along the frontage",
+  "signs": [
+   {
+    "text": "large red billboard (text unclear) on building under construction",
+    "side": "ahead",
+    "dist_m": 150,
+    "mount": "wall banner on scaffolded tower",
+    "colors": "red/white"
+   },
+   {
+    "text": "red stadium banners (team branding, unclear)",
+    "side": "right",
+    "dist_m": 80,
+    "mount": "facade banners",
+    "colors": "red"
+   }
+  ],
+  "other": "ahead ~150 m: tower under construction ~15 storeys wrapped in dark netting; overhead green direction signs"
+ },
+ {
+  "n": 6,
+  "road": "青埔路一段",
+  "xz": "(-421,-16)",
+  "heading": 132,
+  "date": "2026-04",
+  "median": "planted island ~4-5 m wide on LEFT: clipped hedge both edges, mature trees every ~8 m, and a low grey arched stainless-steel fence between short concrete posts along the centre",
+  "slow_sep": "none",
+  "lanes": "2 lanes + a marked parallel-parking lane on the right kerb",
+  "sidewalk": "right: narrow planting strip with bollards and palms, grass verge; no proper paved sidewalk seen",
+  "left": "across the opposite lanes: hedge, park-like planting, a low red-roofed building (unclear)",
+  "right": "golf driving range: green nets on ~25-30 m steel poles, palm trees along the fence; ~200 m ahead beige residential towers 20+ storeys",
+  "signs": [],
+  "other": "cars parked continuously along right kerb"
+ },
+ {
+  "n": 7,
+  "road": "青埔路一段",
+  "xz": "(-380,1)",
+  "heading": 312,
+  "date": "2026-04",
+  "pano_label": "69 青埔路一段",
+  "median": "planted island ~4 m on LEFT: hedge + trees + same arched metal fence on concrete posts",
+  "slow_sep": "none",
+  "lanes": "2 lanes; red no-parking kerb on right",
+  "sidewalk": "right: grey concrete/paver sidewalk ~3 m, large street trees, hedge planters",
+  "left": "across: hedge and trees, golf range / open ground",
+  "right": "青埔派出所 police station: 3 storeys, red-brown brick tile with white central bay, curved blue-glass windows, ROC flag on roof, forecourt with police cars; dark-grey residential tower ~20 storeys behind",
+  "signs": [
+   {
+    "text": "桃園市政府警察局中壢分局 / 青埔派出所",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "gold letters on white facade band above entrance",
+    "colors": "gold on white"
+   },
+   {
+    "text": "green rooftop sign on a wide ~10-storey grey building straight ahead (text unclear)",
+    "side": "ahead",
+    "dist_m": 250,
+    "mount": "rooftop",
+    "colors": "green"
+   }
+  ],
+  "other": "yellow box junction ~60 m ahead"
+ },
+ {
+  "n": 8,
+  "road": "青埔路一段",
+  "xz": "(-238,151)",
+  "heading": 133,
+  "date": "2026-04",
+  "median": "planted island ~4 m on LEFT: hedge + trees + arched metal fence",
+  "slow_sep": "none",
+  "lanes": "2 lanes + perpendicular motorcycle parking bays (numbered) along the right kerb",
+  "sidewalk": "right: narrow, behind the scooter bays; palms",
+  "left": "across: surface car/scooter parking lots, trees, a blue bus",
+  "right": "construction site: green sheet hoarding with ad banners, a 3-storey steel frame with scaffolding, palm trees; beige residential towers ~20 storeys behind",
+  "signs": [
+   {
+    "text": "漫泊(?)… 63坪 337萬起 [電話略] (real-estate banner)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "banner on site hoarding",
+    "colors": "white with red/blue text"
+   }
+  ],
+  "other": "concrete viaduct (HSR/MRT) crosses the road ~120 m ahead; tower cranes and towers under construction beyond; many taxis"
+ },
+ {
+  "n": 9,
+  "road": "青埔路一段",
+  "xz": "(-148,233)",
+  "heading": 130,
+  "date": "2026-04",
+  "median": "grass island ~3-4 m on LEFT, kerbed, no trees here; lamp post with red/white base",
+  "slow_sep": "none",
+  "lanes": "4 approach lanes (left-turn, 2 straight, right-turn); opposite side 3 lanes",
+  "sidewalk": "right: red kerb, grass-block paving apron and lawn; no shops",
+  "left": "across: 高鐵桃園站 station building, 3-4 storeys, light grey/white panels with dark glass bands; HSR viaduct behind",
+  "right": "park lawn with clipped hedges; behind it 3 residential towers under construction wrapped in blue netting (~20+ storeys, tower crane), a finished beige tower ~25 storeys, MRT viaduct to the far right",
+  "signs": [],
+  "other": "junction ahead ~80 m"
+ },
+ {
+  "n": 10,
+  "road": "青埔路一段",
+  "xz": "(-121,235)",
+  "heading": 313,
+  "date": "2024-08",
+  "pano_label": "113丙縣道",
+  "median": "grass island ~3-4 m on LEFT, kerbed, no trees",
+  "slow_sep": "none",
+  "lanes": "4 approach lanes (2 left-turn, straight, straight/right)",
+  "sidewalk": "right: raised stone-edged hedge planter ~0.6 m high, paved walk behind, large trees, globe lamp posts",
+  "left": "across: lawn/park with a utility cabinet, surface parking; residential towers in distance",
+  "right": "HSR station building (white/grey 4 storeys, HSR logo sign on parapet), covered parking / walkway canopy in front",
+  "signs": [
+   {
+    "text": "row of colourful billboards under the viaduct at the junction (text unclear)",
+    "side": "left-ahead",
+    "dist_m": 110,
+    "mount": "freestanding hoardings",
+    "colors": "multi"
+   },
+   {
+    "text": "HSR logo",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "roof parapet",
+    "colors": "orange/white"
+   }
+  ],
+  "other": "HSR concrete viaduct crosses road ~100 m ahead, ~10 m clearance"
+ },
+ {
+  "n": 11,
+  "road": "青埔路二段",
+  "xz": "(6,447)",
+  "heading": 333,
+  "date": "2024-08",
+  "pano_label": "113丙縣道",
+  "median": "island ~5-6 m on LEFT: grass, hedge, tree row, concrete planter boxes at the nose",
+  "slow_sep": "none (a painted line separates a kerbside lane with 機慢車 style marking)",
+  "lanes": "2 lanes; red kerb on right",
+  "sidewalk": "right: grey paver sidewalk ~3 m, palm trees, low concrete bollard blocks",
+  "left": "across at junction: 7-storey red-brick-tile building with white balcony bands and a gold rooftop sign (unclear), ground-floor shops with green and red fascia signs; next to it a beige 6-storey stone-clad building",
+  "right": "very large gravel surface car park full of cars; beyond it low 2-3 storey older houses (pink / beige) and in the distance (~300 m NE) the blue IKEA box",
+  "signs": [
+   {
+    "text": "IKEA",
+    "side": "right",
+    "dist_m": 300,
+    "mount": "on blue building wall",
+    "colors": "yellow on blue"
+   },
+   {
+    "text": "green fascia + red fascia shop signs (unclear)",
+    "side": "left",
+    "dist_m": 50,
+    "mount": "fascia above shopfront",
+    "colors": "green, red"
+   }
+  ],
+  "other": "green overhead direction sign ~150 m ahead"
+ },
+ {
+  "n": 12,
+  "road": "青埔路二段",
+  "xz": "(57,577)",
+  "heading": 151,
+  "date": "2024-08",
+  "pano_label": "112 113丙縣道",
+  "median": "at junction; median nose with yellow/black striped kerb, hedge + arched fence resumes beyond",
+  "slow_sep": "none",
+  "lanes": "2-3 lanes per direction through junction",
+  "sidewalk": "right: red-brown brick pavers ~4 m, red kerb, palms, green-painted bicycle crossing strips at the junction",
+  "left": "dark-blue glass curtain-wall office towers 15-20 storeys (one still under construction with yellow banner), a low brown-concrete sales pavilion on the corner, street trees",
+  "right": "white curved 1-storey sales pavilion with a large landscape mural billboard (~6x8 m) on its end wall; behind it a grey 4-5 storey institutional building (school-like, grey concrete with windows in rows)",
+  "signs": [
+   {
+    "text": "mural billboard (river landscape, blue/green) with white characters 大…(unclear)",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "wall-mounted on pavilion",
+    "colors": "blue/green"
+   }
+  ],
+  "other": "ahead ~250 m: dark residential towers ~20 storeys; orange flexible bollards on corner"
+ },
+ {
+  "n": 13,
+  "road": "青埔路二段",
+  "xz": "(204,719)",
+  "heading": 132,
+  "date": "2026-04",
+  "pano_label": "124 青埔路二段",
+  "median": "planted island ~4 m on LEFT: dense hedge + trees + arched metal fence on concrete posts",
+  "slow_sep": "none",
+  "lanes": "1-2 lanes + parallel parking lane on right (double white line splits turn lanes at junction)",
+  "sidewalk": "right: grey pavers, planted strip with palms and shrubs",
+  "left": "across: white/grey 8-storey building with blue-purple balcony panels and ground-floor shops; blue metal site fence (empty lot); beige towers ~15 storeys",
+  "right": "yellow 2-storey real-estate sales centre; behind/right brown-terracotta tiled residential towers 25+ storeys with dark window bands",
+  "signs": [
+   {
+    "text": "天璽",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "rooftop fascia on yellow sales centre",
+    "colors": "black on yellow"
+   },
+   {
+    "text": "RIVER ONE",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "wall sign on sales centre",
+    "colors": "dark on gold"
+   },
+   {
+    "text": "宜誠",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "large freestanding billboard",
+    "colors": "white on green"
+   }
+  ],
+  "other": "signalised junction ~70 m ahead; tower under construction (blue netting, ~20 storeys) straight ahead ~200 m"
+ },
+ {
+  "n": 14,
+  "road": "青埔路二段",
+  "xz": "(303,816)",
+  "heading": 137,
+  "date": "2026-04",
+  "pano_label": "290 青埔路二段",
+  "median": "raised stone planter wall ~0.6 m high and ~3 m wide on LEFT with arched stainless fence panels between stone posts, trees",
+  "slow_sep": "none",
+  "lanes": "1 wide lane (~5 m) on camera side; red kerb",
+  "sidewalk": "right: very wide (~8 m) grey granite pavers, two rows of street trees with timber stakes, rectangular hedge planters, stone bench blocks; green bus shelter ~30 m ahead",
+  "left": "across: dark construction hoarding with signs, tower under construction ~15+ storeys in blue netting; beige towers ~20 storeys further left",
+  "right": "grey granite-clad residential tower with 2-storey glazed lobby podium; brown-red tiled towers ~25 storeys behind",
+  "signs": [
+   {
+    "text": "天墅",
+    "side": "left",
+    "dist_m": 25,
+    "mount": "site hoarding panels",
+    "colors": "white on black"
+   },
+   {
+    "text": "新大 SIN DA 建設",
+    "side": "left",
+    "dist_m": 20,
+    "mount": "site hoarding",
+    "colors": "white on black"
+   }
+  ],
+  "other": "green highway direction sign ahead ~120 m"
+ },
+ {
+  "n": 15,
+  "road": "青埔路二段",
+  "xz": "(393,901)",
+  "heading": 317,
+  "date": "2026-04",
+  "pano_label": "289 青埔路二段",
+  "median": "same raised planter + arched metal fence + trees, ~3 m, on LEFT",
+  "slow_sep": "none",
+  "lanes": "1 wide lane on camera side; red kerb",
+  "sidewalk": "right: grey concrete walk ~2.5 m behind a grass strip with trees; green-painted bike crossing at the side street",
+  "left": "across: light-grey wall/fence, bus shelter, white residential tower ~20 storeys",
+  "right": "vacant grass lot fenced with timber posts; white 3-4 storey panel-clad building beyond; tower under construction in blue netting ~15+ storeys with white hoarding at the next corner",
+  "signs": [],
+  "other": "side-street junction immediately ahead on right"
+ },
+ {
+  "n": 16,
+  "road": "高鐵站前路",
+  "xz": "(434,-276)",
+  "heading": 38,
+  "date": "2026-04",
+  "pano_label": "430 高鐵站前路",
+  "median": "on LEFT a very wide landscaped island/lawn (~8-10 m+): grass, round clipped-hedge mound with red flower bed, palms and broadleaf trees; a grey-metal-panel + teal-glass 2-storey pavilion stands on the lawn at the corner (unclear whether the opposite carriageway lies beyond it)",
+  "slow_sep": "none seen",
+  "lanes": "3 lanes widening to 4 at the junction ahead",
+  "sidewalk": "right: grey pavers ~4 m, continuous street trees, hedge strip",
+  "left": "lawn + low teal-glass/grey-panel pavilion (2 storeys)",
+  "right": "two slab blocks ~14 storeys, dark grey frame with light-grey/white horizontal balcony bands, ground floor shops with dark fascias; next block has a 2-storey dark glass podium",
+  "signs": [
+   {
+    "text": "overhead green direction signs: 大園市區 / 蘆竹 (left panel), 高速公路 / 桃園機場 (right panel)",
+    "side": "over road",
+    "dist_m": 50,
+    "mount": "cantilever gantry on pole in median",
+    "colors": "green/white"
+   },
+   {
+    "text": "blue vertical sign 高鐵桃園站… (unclear)",
+    "side": "left median",
+    "dist_m": 45,
+    "mount": "pole",
+    "colors": "blue/white"
+   }
+  ],
+  "other": "signalised junction ~150 m ahead"
+ },
+ {
+  "n": 17,
+  "road": "高鐵站前路",
+  "xz": "(347,-92)",
+  "heading": 23,
+  "date": "2024-08",
+  "pano_label": "458 高鐵站前路",
+  "median": "grass island ~3-4 m on LEFT, kerbed, no trees, lamp posts with yellow/black base",
+  "slow_sep": "none",
+  "lanes": "2 lanes + kerbside parking lane (concrete mixer trucks parked)",
+  "sidewalk": "right: narrow hedge strip + street trees, sidewalk behind",
+  "left": "across the opposite 2 lanes: large open lawn/park with scattered trees (no buildings within 100 m)",
+  "right": "large paved surface car park behind the trees; then a light grey 10-12 storey building with many AC units, and a tower under construction ~20 storeys in blue netting with red tower crane",
+  "signs": [],
+  "other": "road curves gently left ahead; viaduct visible far ahead"
+ },
+ {
+  "n": 18,
+  "road": "高鐵站前路",
+  "xz": "(190,81)",
+  "heading": 223,
+  "date": "2024-08",
+  "median": "planted island ~4-5 m on LEFT: clipped hedge + row of trees",
+  "slow_sep": "none",
+  "lanes": "3 lanes",
+  "sidewalk": "right: hedge planter, grey paver walk ~3 m, large street trees, bicycle/scooter parking racks",
+  "left": "across: opposite lanes, then a park lawn edged with yellow-flowering hedge; towers 300 m+ away",
+  "right": "HSR station surface car park (full of cars) behind hedge and tree row",
+  "signs": [],
+  "other": "taxis; junction ~150 m ahead"
+ },
+ {
+  "n": 19,
+  "road": "高鐵站前路",
+  "xz": "(190,104)",
+  "heading": 42,
+  "date": "2026-04",
+  "median": "planted island ~4 m on LEFT: clipped hedge, trees every ~8 m",
+  "slow_sep": "none",
+  "lanes": "3 lanes",
+  "sidewalk": "right: grass + hedge verge, red kerb; no paved walk visible at this point",
+  "left": "across: opposite lanes, tree row, surface car park",
+  "right": "site hoarding ~2.5 m high painted with a white/teal mountain mural (vacant/construction lot behind); ~150 m ahead the IKEA store: blue metal-clad box ~25 m high with glass curtain-wall corner and grey concrete base",
+  "signs": [
+   {
+    "text": "IKEA",
+    "side": "right",
+    "dist_m": 150,
+    "mount": "large letters on blue wall, upper part",
+    "colors": "yellow on blue"
+   },
+   {
+    "text": "red vertical banner on IKEA corner (unclear)",
+    "side": "right",
+    "dist_m": 200,
+    "mount": "wall banner",
+    "colors": "red"
+   }
+  ],
+  "other": "grey ~15-storey tower visible straight ahead ~400 m"
+ },
+ {
+  "n": 20,
+  "road": "高鐵站前路",
+  "xz": "(-37,331)",
+  "heading": 231,
+  "date": "2024-08",
+  "median": "inside the big junction with 青埔路 (縣道113丙); kerbed corner islands with yellow/black noses, no median in the box",
+  "slow_sep": "none",
+  "lanes": "3-4 per approach",
+  "sidewalk": "corner paving grey/red pavers, orange flexible bollards",
+  "left": "public pay car park under trees (blue P sign '公有停車場 300m'); behind it a mixed row of 5-7 storey commercial buildings (beige/pink tile) covered with shop signs; a blue-glass ~10-storey office further back",
+  "right": "park lawn with hedges; MRT viaduct behind; beige residential tower ~25 storeys with stepped crown; HSR station to far right",
+  "signs": [
+   {
+    "text": "cluster of shop signs incl. 7-ELEVEN-style and 3M (red) signs, large rooftop billboards (text unclear at this distance)",
+    "side": "left-ahead",
+    "dist_m": 90,
+    "mount": "fascia + rooftop billboards",
+    "colors": "multi (red, green, white)"
+   },
+   {
+    "text": "P 公有停車場 300m",
+    "side": "left",
+    "dist_m": 15,
+    "mount": "signal mast arm",
+    "colors": "blue/white"
+   }
+  ],
+  "other": "yellow taxi in frame; wide zebra crossings"
+ },
+ {
+  "n": 21,
+  "road": "高鐵站前西路一段",
+  "xz": "(4,193)",
+  "heading": 311,
+  "date": "2026-04",
+  "pano_label": "2 高鐵站前西路一段",
+  "median": "none - double yellow painted line",
+  "slow_sep": "none",
+  "lanes": "1 lane each way plus kerbside bus/drop-off bay on right",
+  "sidewalk": "both sides grey/brownish pavers ~3-4 m; left side has steel bollards and traffic cones at station drop-off",
+  "left": "高鐵桃園站 station building: 4 levels, red-brown brick-tile bands alternating with green-tinted strip windows, metal louvre bay at the end, rooftop plant; drop-off loop with clipped hedges",
+  "right": "hedge, cherry/ornamental trees, small grey utility building, then covered taxi-queue canopies (dark steel) and rows of yellow taxis; IKEA sign visible in distance",
+  "signs": [
+   {
+    "text": "tour bus livery 桃客旅行社 (not a fixed sign)",
+    "side": "right",
+    "dist_m": 10,
+    "mount": "vehicle",
+    "colors": "white/red/yellow"
+   }
+  ],
+  "other": "HSR viaduct crosses ~150 m ahead"
+ },
+ {
+  "n": 22,
+  "road": "高鐵站前西路一段",
+  "xz": "(67,242)",
+  "heading": 311,
+  "date": "2026-04",
+  "median": "at junction with 高鐵站前路; kerbed islands with yellow/black striped kerbs at corners, no median on 站前西路 itself here",
+  "slow_sep": "none",
+  "lanes": "2 per direction through junction",
+  "sidewalk": "red-brick paved corner on left, grey pavers on right",
+  "left": "large open-air motorcycle parking lot (hundreds of scooters); HSR station (grey panels + green glass, 3-4 storeys) further ahead-left; blue-netted towers under construction in far distance",
+  "right": "tree-lined taxi holding area (rows of yellow taxis); to the right along 高鐵站前路 a concrete retaining wall/ramp ~3 m high",
+  "signs": [],
+  "other": "many pedestrians at crossing; signal mast arms"
+ },
+ {
+  "n": 23,
+  "road": "高鐵站前西路一段",
+  "xz": "(235,405)",
+  "heading": 132,
+  "date": "2024-08",
+  "pano_label": "57 青園路 (junction)",
+  "median": "at junction with 青園路; beyond it a narrow grass/hedge median ~2 m",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "right: yellow-buff brick pavers ~4 m with red no-parking kerb, round clipped street trees, hedge planters",
+  "left": "surface car park under trees",
+  "right": "beige stone-clad residential tower ~20 storeys in neo-classical style with 2-storey podium (bank branch at corner); next to it a tower under construction ~20 storeys in scaffold netting with tower crane; blue-glass tower behind",
+  "signs": [
+   {
+    "text": "第一銀行 (First Bank, green circular logo)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "fascia sign on podium 2F level",
+    "colors": "white with green logo"
+   },
+   {
+    "text": "orange vertical sign on a grey ~10-storey office (unclear)",
+    "side": "ahead",
+    "dist_m": 200,
+    "mount": "vertical wall sign",
+    "colors": "orange"
+   }
+  ],
+  "other": "green bike-crossing paint; street sign 青園路"
+ },
+ {
+  "n": 24,
+  "road": "高鐵站前西路一段",
+  "xz": "(337,498)",
+  "heading": 133,
+  "date": "2026-04",
+  "pano_label": "286 高鐵站前西路一段",
+  "median": "narrow planter ~1.5 m with low clipped hedge, no trees, yellow edge line",
+  "slow_sep": "none",
+  "lanes": "1 driving lane + kerbside parking lane each side (2 lane-widths)",
+  "sidewalk": "right: red-brick band + grey pavers, ~5 m, street trees, bollards, hedge planters; small paved plaza between two podiums with a red totem and heart-shaped steel sculpture",
+  "left": "across: site hoarding ~2.5 m painted with colourful mural, street trees; curvy white tower and others in distance",
+  "right": "pair of neo-classical beige-granite 2-3 storey podiums (pilasters, cornices) under dark residential towers 25-30 storeys with crowned tops; continuous shopfronts",
+  "signs": [
+   {
+    "text": "彰化銀行",
+    "side": "right",
+    "dist_m": 15,
+    "mount": "fascia above shopfront at 2F sill level",
+    "colors": "red text on yellow"
+   },
+   {
+    "text": "blue shop fascia below it (text unclear, heart logo)",
+    "side": "right",
+    "dist_m": 15,
+    "mount": "fascia above shopfront",
+    "colors": "white on blue"
+   },
+   {
+    "text": "blue fascia sign on second podium (天心…? unclear)",
+    "side": "right",
+    "dist_m": 45,
+    "mount": "fascia at 2F",
+    "colors": "white on blue"
+   },
+   {
+    "text": "red fascia shop sign (unclear)",
+    "side": "right",
+    "dist_m": 55,
+    "mount": "fascia above shopfront",
+    "colors": "white on red"
+   },
+   {
+    "text": "red freestanding totem in plaza (unclear)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "totem",
+    "colors": "red/white"
+   }
+  ],
+  "other": "double-arm street lights in median"
+ },
+ {
+  "n": 25,
+  "road": "高鐵站前西路一段",
+  "xz": "(304,456)",
+  "heading": 312,
+  "date": "2026-04",
+  "median": "narrow planter ~1.5 m, low hedge, no trees",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: red kerb, narrow concrete walk ~2 m with street trees and a red fire hydrant; left: red-brick pavers",
+  "left": "across: surface car park with yellow barrier rails, trees; beige ~12-storey building further on",
+  "right": "white corrugated-metal site hoarding ~3 m high (construction site), trees in front",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 26,
+  "road": "高鐵站前東路一段",
+  "xz": "(296,109)",
+  "heading": 132,
+  "date": "2026-04",
+  "median": "narrow island ~2 m, grass/low hedge, kerbed; lamp posts with banners",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: red-brick pavers ~4 m, red kerb, street trees in pits",
+  "left": "IKEA store south face: blue metal cladding above grey concrete base, large glass curtain-wall section, an ivy green-wall panel; further on grey ~15-storey towers with red banners",
+  "right": "site hoarding ~3 m: section with colourful cartoon mural then plain white metal sheet; vacant lot behind",
+  "signs": [
+   {
+    "text": "IKEA (on other faces; this face mostly glass)",
+    "side": "left",
+    "dist_m": 30,
+    "mount": "wall",
+    "colors": "blue/yellow"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 27,
+  "road": "高鐵站前東路一段",
+  "xz": "(388,184)",
+  "heading": 312,
+  "date": "2026-04",
+  "pano_label": "97 高鐵站前東路一段",
+  "median": "narrow planter ~1.5 m with low hedge",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: grey pavers ~5 m with flower planters, grass strips and street trees; left: red-brick pavers",
+  "left": "white corrugated-metal hoarding ~3 m with taller steel fence posts above (vacant lot / former driving range), row of trees",
+  "right": "residential tower ~15 storeys, grey frame with light-blue glass balcony fronts; ground-floor shops (green fascia, blue fascia) ; IKEA further ahead",
+  "signs": [
+   {
+    "text": "green shop fascia (unclear)",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "fascia above shopfront",
+    "colors": "green/white"
+   },
+   {
+    "text": "blue/white shop fascia (unclear)",
+    "side": "right",
+    "dist_m": 30,
+    "mount": "fascia above shopfront",
+    "colors": "blue/white"
+   },
+   {
+    "text": "red square signs on blue IKEA wall ahead (unclear)",
+    "side": "right",
+    "dist_m": 150,
+    "mount": "wall",
+    "colors": "red on blue"
+   }
+  ],
+  "other": "green Chunghwa Post van parked"
+ },
+ {
+  "n": 28,
+  "road": "高鐵站前東路一段",
+  "xz": "(251,59)",
+  "heading": 312,
+  "date": "2026-04",
+  "median": "road ends here at T-junction with 高鐵站前路 (yellow box junction); orange/black striped barrier across the far side",
+  "slow_sep": "n/a",
+  "lanes": "2 per direction at stop line",
+  "sidewalk": "grey paver plaza on right corner in front of IKEA; bicycle crossing markings; orange bollards on corners",
+  "left": "across 高鐵站前路: hedge and trees, HSR car parks",
+  "right": "IKEA: blue metal cladding, grey concrete base with vertical fins and glass, yellow entrance accent, red/blue vertical banners, ~25 m high; ahead-right a 4-level concrete HSR parking structure behind trees",
+  "signs": [
+   {
+    "text": "IKEA banners (red, blue)",
+    "side": "right",
+    "dist_m": 30,
+    "mount": "vertical banners on facade and lamp posts",
+    "colors": "red, blue"
+   }
+  ],
+  "other": "T-junction"
+ },
+ {
+  "n": 29,
+  "road": "高鐵站前東路一段",
+  "xz": "(534,325)",
+  "heading": 132,
+  "date": "2026-04",
+  "median": "narrow planter ~2 m, low hedge",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: grey concrete walk ~3 m, red kerb, street trees",
+  "left": "across: dense tree belt / park strip; ahead-left dark brown-grey residential towers ~25 storeys with gridded balconies",
+  "right": "site hoarding ~3 m with illustrated-map mural (blue/white/green) - construction site behind; towers in distance",
+  "signs": [],
+  "other": "junction ~120 m ahead"
+ },
+ {
+  "n": 30,
+  "road": "高鐵站前東路一段",
+  "xz": "(491,278)",
+  "heading": 312,
+  "date": "2026-04",
+  "median": "narrow planter ~2 m, low hedge",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: red-brick pavers ~3 m, red kerb, yellow-green shrubs, street trees",
+  "left": "across: white hoarding, low steel-frame 1-2 storey structure, open lot",
+  "right": "artificial green-foliage hoarding ~3 m with white 3D letters (construction site of a developer), trees",
+  "signs": [
+   {
+    "text": "…大建設 (developer name, first characters unclear)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "white letters on green-wall hoarding",
+    "colors": "white on green"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 31,
+  "road": "青昇路",
+  "xz": "(110,-664)",
+  "heading": 307,
+  "date": "2026-04",
+  "median": "inside a very wide junction (bare asphalt ~40 m across, dashed guide lines); a hedge median starts on the far side",
+  "slow_sep": "none",
+  "lanes": "unclear in junction (approx 2-3 per direction)",
+  "sidewalk": "not visible from mid-junction",
+  "left": "older low-rise: 2-storey grey commercial shed-like building, 3-5 storey houses; further left (SW, ~150 m) two blue-glass office blocks 8-10 storeys and a dark grey block",
+  "right": "beige 5-storey apartment building with roof structures; a traditional temple with orange-red tiled roofs and red gate ~100 m to the NE behind a hedge",
+  "signs": [],
+  "other": "ahead ~120 m: grey-brown residential slab ~12 storeys; heavy trucks crossing"
+ },
+ {
+  "n": 32,
+  "road": "青昇路",
+  "xz": "(248,-540)",
+  "heading": 313,
+  "date": "2026-04",
+  "median": "kerbed island ~2 m with yellow/black striped nose, hedge beyond the junction",
+  "slow_sep": "none",
+  "lanes": "2 per direction (bicycle symbol marking in kerb lane on cross street)",
+  "sidewalk": "right: grey pavers ~4 m, red kerb; green bike-crossing paint at junction",
+  "left": "across: beige windowless ~8-storey block with red logo sign near top (cinema/mall-type, unclear), blue-glass building ~10 storeys under construction with red tower crane; tree row and white fence in front",
+  "right": "vacant grass lot behind white mesh fence with a real-estate banner; low houses far behind; park trees (map: 橫山書法藝術公園) ahead-right",
+  "signs": [
+   {
+    "text": "…本區房地 [電話略] [姓名略] (real-estate banner)",
+    "side": "right",
+    "dist_m": 8,
+    "mount": "banner on mesh fence",
+    "colors": "white with red/blue text"
+   },
+   {
+    "text": "red logo sign on beige block (unclear)",
+    "side": "left",
+    "dist_m": 120,
+    "mount": "wall sign near parapet",
+    "colors": "red"
+   }
+  ],
+  "other": "no-left-turn sign on signal pole; signalised junction"
+ },
+ {
+  "n": 33,
+  "road": "青昇路",
+  "xz": "(462,-326)",
+  "heading": 133,
+  "date": "2026-04",
+  "median": "inside large junction with 高鐵站前路; hedge median ~2 m resumes ahead",
+  "slow_sep": "none",
+  "lanes": "3 per approach",
+  "sidewalk": "right corner: red/grey pavers, lawn",
+  "left": "MRT/expressway viaduct runs along the far-left side over a grass strip; ahead-left a dark grey ~12-storey block with white vertical lettering, and a dark metal-clad 5-7 storey commercial building with a red logo sign and blue shop signs at ground",
+  "right": "corner lawn with the grey-panel/teal-glass 2-storey pavilion and palms; behind it residential tower 25+ storeys, dark grey with white horizontal bands, on a shop podium",
+  "signs": [
+   {
+    "text": "宜誠世界… 03-287… (vertical white letters on dark facade)",
+    "side": "left",
+    "dist_m": 120,
+    "mount": "vertical wall lettering, upper floors",
+    "colors": "white on dark grey"
+   },
+   {
+    "text": "red logo/sign on metal-clad building (restaurant-type, unclear)",
+    "side": "left",
+    "dist_m": 90,
+    "mount": "wall sign",
+    "colors": "red"
+   },
+   {
+    "text": "萬永…(?) vertical sign",
+    "side": "left",
+    "dist_m": 80,
+    "mount": "vertical blade/wall",
+    "colors": "dark"
+   }
+  ],
+  "other": "pedestrian in yellow crossing; wide zebra crossings"
+ },
+ {
+  "n": 34,
+  "road": "青昇路",
+  "xz": "(583,-229)",
+  "heading": 310,
+  "date": "2026-04",
+  "pano_label": "青峰路二段 (junction)",
+  "median": "narrow planter ~1.5 m with low hedge, yellow/black nose at the crossing",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way + kerbside parking on right",
+  "sidewalk": "left: red/grey pavers ~5 m with street trees; right: plain, timber-post barrier along vacant lot",
+  "left": "grey stone-clad shop podium (white fascia signs) under 14-20 storey residential slabs with white horizontal bands; steel parking canopy and construction yard on the cross street",
+  "right": "vacant lot with a very large freestanding billboard, a cream 5-storey building wrapped in scaffolding, dark tower ~20 storeys; on the cross street a grey 5-storey office with dark-green fascia signs",
+  "signs": [
+   {
+    "text": "合陽逸境 (real-estate billboard, ~8x8 m)",
+    "side": "right",
+    "dist_m": 40,
+    "mount": "freestanding scaffold billboard",
+    "colors": "gold/white on dark blue"
+   },
+   {
+    "text": "…Home Studio (white fascia)",
+    "side": "left",
+    "dist_m": 25,
+    "mount": "fascia above shopfront",
+    "colors": "black on white"
+   },
+   {
+    "text": "dark green fascia signs on 5-storey office (unclear)",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "fascia",
+    "colors": "white on dark green"
+   }
+  ],
+  "other": "overhead green direction sign; ahead ~250 m a grey/white banded ~12-storey block"
+ },
+ {
+  "n": 35,
+  "road": "青昇路",
+  "xz": "(766,-70)",
+  "heading": 91,
+  "date": "2026-04",
+  "pano_label": "台31線 (junction with 領航南路)",
+  "median": "at junction with 台31 領航南路; on 台31 the median is a hedge island ~3 m with yellow/black striped kerbs",
+  "slow_sep": "none seen",
+  "lanes": "3 per approach",
+  "sidewalk": "right corner red-brick pavers",
+  "left": "park / tree belt, traffic signals",
+  "right": "NPC 全國加油站 petrol station: white canopy with blue band on round white columns, small kiosk; behind it red-brown tiled residential towers 20+ storeys; across 台31 a blue-glass ~10-storey office and a dark tower under construction with billboard",
+  "signs": [
+   {
+    "text": "NPC (blue/red logo) on canopy fascia",
+    "side": "right",
+    "dist_m": 40,
+    "mount": "canopy fascia",
+    "colors": "blue/red on white"
+   },
+   {
+    "text": "全國加油站 + price panels",
+    "side": "right",
+    "dist_m": 30,
+    "mount": "tall totem ~10 m",
+    "colors": "blue/white with coloured price rows"
+   },
+   {
+    "text": "汽油 2.3 (red promo board on roof)",
+    "side": "right",
+    "dist_m": 45,
+    "mount": "rooftop board",
+    "colors": "white on red"
+   },
+   {
+    "text": "聯上光… 02-2883… (billboard on tower under construction)",
+    "side": "right-far",
+    "dist_m": 150,
+    "mount": "wall billboard",
+    "colors": "black with rainbow arc"
+   }
+  ],
+  "other": "big signalised crossroads"
+ },
+ {
+  "n": 36,
+  "road": "中正東路三段",
+  "xz": "(1615,-540)",
+  "heading": 211,
+  "date": "2026-04",
+  "pano_label": "70 110甲縣道",
+  "median": "grass island ~2.5 m, kerbed, no trees; utility/sign poles on it",
+  "slow_sep": "no island; a double white line separates a ~2.5 m slow/scooter lane (camera is in it) from the fast lane",
+  "lanes": "1 fast lane + 1 slow lane per direction",
+  "sidewalk": "right: narrow concrete strip ~1.5 m cluttered with potted plants, red kerb",
+  "left": "across: tin-roof sheds, parked trucks, 2-storey old houses, trees",
+  "right": "old 3-storey townhouses: red-brown tile + grey terrazzo balcony bands with slot openings; overgrown vacant plot with trees between them",
+  "signs": [
+   {
+    "text": "overhead green direction sign: 中壢 / 高速公路 FREEWAY / 桃園機場 (partly unclear)",
+    "side": "over road",
+    "dist_m": 40,
+    "mount": "gantry",
+    "colors": "green/white"
+   }
+  ],
+  "other": "overhead power lines; signalised junction ~80 m ahead"
+ },
+ {
+  "n": 37,
+  "road": "中正東路三段",
+  "xz": "(1447,-252)",
+  "heading": 32,
+  "date": "2024-08",
+  "pano_label": "207 110甲縣道",
+  "median": "grass island ~2.5 m, kerbed, no trees; sign-gantry post",
+  "slow_sep": "none (white edge line + shoulder, bus stop bay marking)",
+  "lanes": "2 lanes + shoulder per direction",
+  "sidewalk": "none on right - gravel/grass verge with utility poles",
+  "left": "across: 2-storey tin-clad workshop (pale green walls, blue roller door), grey 3-storey building, sheds",
+  "right": "pale-green corrugated metal fence ~2 m with small paper ads, trees, grey sheet-metal factory/warehouse 1-2 storeys; bus stop pole",
+  "signs": [
+   {
+    "text": "small ad placards on fence (高價收購 …, phone numbers)",
+    "side": "right",
+    "dist_m": 8,
+    "mount": "stuck on fence",
+    "colors": "white/blue"
+   }
+  ],
+  "other": "dense overhead power lines on wooden/concrete poles along right side"
+ },
+ {
+  "n": 38,
+  "road": "中正東路三段",
+  "xz": "(1374,64)",
+  "heading": 1,
+  "date": "2026-04",
+  "pano_label": "279 110甲縣道",
+  "median": "none at this spot (yellow box junction); planted/grass median resumes ~80 m ahead",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "right: narrow concrete, red kerb, utility poles",
+  "left": "long 1-storey white sheet-metal car-repair/garage shed with open bays (~50 m frontage)",
+  "right": "大園區農會 branch: 3-storey grey pebble-wash building with arched windows; then an overgrown vacant lot and a grey 4-storey building; grey block wall",
+  "signs": [
+   {
+    "text": "大園區農會 (with farmers' association logo)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "tall freestanding pole sign ~7 m, vertical",
+    "colors": "white on green"
+   },
+   {
+    "text": "…區農會… (characters on building gable, unclear)",
+    "side": "right",
+    "dist_m": 30,
+    "mount": "wall lettering",
+    "colors": "dark on grey"
+   }
+  ],
+  "other": "bus ahead; many roadside pole signs in distance"
+ },
+ {
+  "n": 39,
+  "road": "中正東路三段",
+  "xz": "(1361,502)",
+  "heading": 182,
+  "date": "2026-04",
+  "pano_label": "446 110甲縣道",
+  "median": "painted yellow diagonal hatching at this gap; a narrow hedge island ~1.5 m begins ~60 m ahead",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "none - shop forecourts used for parking",
+  "left": "old 2-3 storey shophouses, pink/red tile, roller shutters, corrugated canopies",
+  "right": "old 3-storey shophouse (grey tile, green window frames, red steel awning) with cars parked on forecourt; trees further on",
+  "signs": [],
+  "other": "~250 m ahead a grey residential tower ~12-15 storeys; signalised junction ~80 m ahead"
+ },
+ {
+  "n": 40,
+  "road": "中正東路三段",
+  "xz": "(1457,879)",
+  "heading": 343,
+  "date": "2026-04",
+  "pano_label": "808 中正東路三段",
+  "median": "grass island ~2.5 m, kerbed, lamp posts, no trees",
+  "slow_sep": "none (white edge line, ~2 m shoulder)",
+  "lanes": "2 lanes + shoulder per direction",
+  "sidewalk": "none - shopfronts open directly onto shoulder",
+  "left": "across: concrete wall, parked trucks, low sheds and a green-roofed building; tower ~15 storeys in distance",
+  "right": "row of old 2-3 storey shophouses with a glass betel-nut booth and awnings; hedge further on",
+  "signs": [
+   {
+    "text": "鼎立人力派遣 [電話略]",
+    "side": "right",
+    "dist_m": 12,
+    "mount": "vertical blade sign on steel frame, ~6 m up",
+    "colors": "white on blue, red phone number"
+   },
+   {
+    "text": "甜心檳榔",
+    "side": "right",
+    "dist_m": 10,
+    "mount": "vertical banner sign beside booth",
+    "colors": "white on red/pink"
+   },
+   {
+    "text": "甜… (large black sign with gold characters, partly cut off)",
+    "side": "right",
+    "dist_m": 5,
+    "mount": "fascia/blade",
+    "colors": "gold on black"
+   },
+   {
+    "text": "LED warning sign panels on pole",
+    "side": "right",
+    "dist_m": 12,
+    "mount": "pole",
+    "colors": "red LEDs"
+   }
+  ],
+  "other": "overhead power lines; convex mirror on left"
+ },
+ {
+  "n": 41,
+  "road": "洽溪路",
+  "xz": "(-1212,936)",
+  "heading": 263,
+  "date": "2026-04",
+  "median": "planter ~2.5 m: grass with low hedge, kerbed; lamp posts",
+  "slow_sep": "none",
+  "lanes": "2 lanes + marked parallel-parking lane on right",
+  "sidewalk": "right: light grey concrete ~3 m, small street trees, hedge strip",
+  "left": "across: tree belt / riverside park, cars parked along kerb",
+  "right": "green corrugated fence and white mesh fence around vacant lots (bougainvillea over fence), red/white ad hoardings; behind: dark grey tower 20+ storeys with curved white balconies, pink-beige tower ~15 storeys with classical top, grey towers ~15 storeys",
+  "signs": [
+   {
+    "text": "red/white real-estate ad boards on hoarding (text unclear)",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "hoarding panels",
+    "colors": "red/white"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 42,
+  "road": "洽溪路",
+  "xz": "(-1006,855)",
+  "heading": 227,
+  "date": "2026-04",
+  "pano_label": "95 洽溪路",
+  "median": "planter ~2 m: grass + sparse low shrubs, kerbed",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: grass verge with grey utility cabinets, concrete walk ~2.5 m, lawn behind",
+  "left": "across: park with trees, scooters; no buildings near",
+  "right": "white church set back ~30 m (2 storeys, gable with cross and round logo, arched glass entrance); beside it a low modern pavilion with dark flat steel roof and glass walls; dark grey towers ~15-20 storeys behind",
+  "signs": [
+   {
+    "text": "cross + circular emblem on church gable",
+    "side": "right",
+    "dist_m": 35,
+    "mount": "on facade",
+    "colors": "white building, dark emblem"
+   }
+  ],
+  "other": "~300 m ahead the large white 兒童美術館 building; junction ~100 m ahead"
+ },
+ {
+  "n": 43,
+  "road": "洽溪路",
+  "xz": "(-762,628)",
+  "heading": 42,
+  "date": "2024-08",
+  "pano_label": "342 洽溪路",
+  "median": "planter ~2 m with continuous low clipped hedge",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: hedge strip + light grey concrete walk ~3 m, young staked trees, red kerb",
+  "left": "across: residential tower 15+ storeys, white with wood-tone vertical bands and dark podium shops; fenced vacant lot; more beige towers ~15 storeys",
+  "right": "large open pay car park (gravel/asphalt) with blue ticket kiosk; beyond it cream/beige 3-4 storey terraced townhouses and a brick 5-storey building",
+  "signs": [
+   {
+    "text": "Times (parking brand) on kiosk",
+    "side": "right",
+    "dist_m": 40,
+    "mount": "sign on booth",
+    "colors": "black on yellow"
+   }
+  ],
+  "other": "grey tower ~20 storeys ahead ~300 m"
+ },
+ {
+  "n": 44,
+  "road": "洽溪路",
+  "xz": "(-538,384)",
+  "heading": 43,
+  "date": "2024-08",
+  "pano_label": "320 洽溪路",
+  "median": "planter ~2 m with low hedge (some red-leaf shrubs)",
+  "slow_sep": "none",
+  "lanes": "2 lanes + kerbside parking/loading bay on right (double white turn-lane line)",
+  "sidewalk": "right: wide light-grey concrete promenade ~4-5 m with maroon/pink rail fence along the 洽溪 creek, dense trees behind",
+  "left": "across: tree-lined wide sidewalk and a grey-tile residential tower ~15 storeys with glass balconies; more grey towers",
+  "right": "creek-side greenery (no buildings)",
+  "signs": [],
+  "other": "signalised junction ~120 m ahead"
+ },
+ {
+  "n": 45,
+  "road": "洽溪路",
+  "xz": "(-359,192)",
+  "heading": 43,
+  "date": "2024-08",
+  "median": "at junction with 青埔路; median nose with yellow/black kerb and keep-right sign, low hedge ~2 m beyond",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "right: hedge strip, grey walk ~3 m, red kerb",
+  "left": "golf driving range field with tall net poles; towers in distance",
+  "right": "white modern 2-storey long pavilion (white concrete frame, large glazing, perforated screen panels) with paved car park in front - map label nearby: 台灣高鐵探索館",
+  "signs": [],
+  "other": "signal mast, blue bicycle-route sign"
+ },
+ {
+  "n": 46,
+  "road": "華泰名品城大道",
+  "xz": "(203,-513)",
+  "heading": 43,
+  "date": "2024-08",
+  "median": "narrow grass strip ~1.5-2 m, kerbed, lamp posts with pink banners",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: hedge and trees directly at kerb, no paved walk seen",
+  "left": "across: continuous white steel site hoarding ~3 m; behind it a large building under construction ~10 storeys in scaffolding/blue netting",
+  "right": "landscaped bank and gated service driveway (folding gate); Gloria Outlets (華泰名品城) on a ~4 m grey concrete retaining wall: beige / ochre / terracotta box volumes 2-3 storeys and a beige tower element ~25 m with logo near the top; beige parking-ramp wall",
+  "signs": [
+   {
+    "text": "Gloria Outlets logo (red)",
+    "side": "right",
+    "dist_m": 90,
+    "mount": "high on tower element",
+    "colors": "red on beige"
+   }
+  ],
+  "other": "junction with 青昇路 ~100 m ahead"
+ },
+ {
+  "n": 47,
+  "road": "華泰名品城大道",
+  "xz": "(29,-320)",
+  "heading": 223,
+  "date": "2026-04",
+  "median": "narrow raised concrete strip ~1 m (no planting) with double-arm lamp posts carrying banners and orange delineator posts",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "left: lawn bank, no walk; right (across): lawn with white bollards, paved walk, black railing",
+  "left": "landscaped berm with massed clipped yellow-green hedge; gated service entrance; grey concrete retaining wall ~4 m with beige/ochre outlet-mall boxes above",
+  "right": "across: 新光影城 building, 4-5 storeys, cream panels with dark window band, very long pastel floral mural (~60 m) across the facade, a ~8-storey core tower behind; tree row",
+  "signs": [
+   {
+    "text": "新光影城 | Dolby Cinema",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "wall sign near parapet, top-left of facade",
+    "colors": "dark text + blue logo on cream"
+   }
+  ],
+  "other": "enclosed pedestrian skybridge with colourful ad wrap crosses the road ~120 m ahead (links mall phases)"
+ },
+ {
+  "n": 48,
+  "road": "華泰名品城大道",
+  "xz": "(-109,-171)",
+  "heading": 222,
+  "date": "2026-04",
+  "median": "narrow raised concrete/gravel strip ~1 m with double-arm lamp posts",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: grey pavers ~3 m, red kerb, two-tier clipped hedge, trees, grey mushroom-shaped lamps",
+  "left": "across: hedge bank, lower service road behind retaining wall + black fence; Gloria Outlets blocks 3-4 storeys, beige stucco with brown louvre upper panels, entrance canopy",
+  "right": "behind hedge: low white/grey buildings (older housing)",
+  "signs": [],
+  "other": "dark glass towers ~300 m ahead"
+ },
+ {
+  "n": 49,
+  "road": "華泰名品城大道",
+  "xz": "(-140,-125)",
+  "heading": 42,
+  "date": "2026-04",
+  "median": "narrow raised concrete strip ~1 m with sign posts",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: brick-red paver forecourt with rectangular hedge planters, mushroom lamps",
+  "left": "across: hedge, trees, grey ~15-storey towers",
+  "right": "Gloria Outlets building 4-5 storeys: beige/ochre stucco lower, grey panel and brown horizontal-louvre upper, white service doors with pink stripe, dark entrance canopy",
+  "signs": [],
+  "other": "speed hump; skybridge with ad wrap ~200 m ahead"
+ },
+ {
+  "n": 50,
+  "road": "華泰名品城大道",
+  "xz": "(-262,31)",
+  "heading": 189,
+  "date": "2026-04",
+  "median": "narrow raised concrete strip ~1 m with double-arm lamp posts and yellow/red banners",
+  "slow_sep": "none",
+  "lanes": "2 lanes each way (left lane coned off)",
+  "sidewalk": "none on left (retaining wall); right (across) lawn with steps",
+  "left": "grey concrete retaining wall ~2 m with black railing, grass bank and beige mall wall above",
+  "right": "across: grassy mound with trees, steps, parked motorcycles",
+  "signs": [
+   {
+    "text": "billboards at the 青埔路 junction ahead (unclear)",
+    "side": "ahead",
+    "dist_m": 150,
+    "mount": "freestanding",
+    "colors": "multi"
+   }
+  ],
+  "other": "road curves and descends toward 青埔路; beige residential towers ~25 storeys ~300 m ahead"
+ },
+ {
+  "n": 51,
+  "road": "新生路三段",
+  "xz": "(30,1170)",
+  "heading": 331,
+  "date": "2026-04",
+  "pano_label": "860 新生路三段",
+  "median": "grass island ~2.5 m, kerbed, no trees; convex mirror and striped poles",
+  "slow_sep": "none (white edge line, narrow shoulder)",
+  "lanes": "2 lanes each way",
+  "sidewalk": "right: narrow concrete, red kerb",
+  "left": "across: fenced grass lot with banner, dark-grey modern 4-storey building, low 2-storey buildings; towers ~20 storeys behind",
+  "right": "low grey stone/brick wall; driveway to a red-brick-tile 2-storey building set back ~40 m (temple annex) and beige 2-storey house; palms; pink-beige residential towers 20+ storeys",
+  "signs": [
+   {
+    "text": "廣天寺",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "freestanding pole sign, vertical ~4 m",
+    "colors": "red on white"
+   },
+   {
+    "text": "tall vertical banner with phone 0927-337-5… on tower",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "wall banner ~10 storeys tall",
+    "colors": "black on white"
+   }
+  ],
+  "other": "overhead power lines; green direction sign ~200 m ahead"
+ },
+ {
+  "n": 52,
+  "road": "新生路三段",
+  "xz": "(132,1283)",
+  "heading": 314,
+  "date": "2026-04",
+  "pano_label": "808 新生路三段",
+  "median": "grass island ~2 m, kerbed, no trees",
+  "slow_sep": "none (white edge line + shoulder used by scooters/pedestrians)",
+  "lanes": "2 lanes each way",
+  "sidewalk": "none on right; left side has shophouse frontage only",
+  "left": "across: row of old 3-storey shophouses (grey concrete, brown-tile spandrels, arched window heads), roller shutters, no arcade",
+  "right": "banded red/grey brick wall with gate piers, orange corrugated-metal 1-storey shop with awning, driveway to an old brown-tile 3-storey house set back ~30 m; big billboard above",
+  "signs": [
+   {
+    "text": "大清 松玥 … 7777 (large billboard)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "rooftop/wall billboard ~8x5 m",
+    "colors": "black on yellow"
+   },
+   {
+    "text": "廣吉司漢(?)… 週一~週六 (small sign)",
+    "side": "right",
+    "dist_m": 8,
+    "mount": "on brick wall",
+    "colors": "black/red on yellow"
+   },
+   {
+    "text": "清心福全",
+    "side": "left",
+    "dist_m": 20,
+    "mount": "fascia above shopfront",
+    "colors": "white on dark green"
+   },
+   {
+    "text": "虎翠貓舍",
+    "side": "left",
+    "dist_m": 25,
+    "mount": "fascia above shopfront",
+    "colors": "brown on cream"
+   },
+   {
+    "text": "…和汽車 (vertical)",
+    "side": "left",
+    "dist_m": 35,
+    "mount": "vertical blade sign",
+    "colors": "white on red"
+   }
+  ],
+  "other": "towers ~20 storeys visible ahead ~400 m; dense overhead cables"
+ },
+ {
+  "n": 53,
+  "road": "新生路三段",
+  "xz": "(279,1447)",
+  "heading": 137,
+  "date": "2026-04",
+  "pano_label": "113丙縣道",
+  "median": "grass island ~2 m, kerbed, no trees",
+  "slow_sep": "none (white edge line, ~1.5 m shoulder, red kerb)",
+  "lanes": "2 lanes each way",
+  "sidewalk": "none",
+  "left": "across: 1-2 storey white garage/vehicle service shop, then a petrol station with blue/white canopy (brand unclear)",
+  "right": "tall untrimmed hedge ~2.5 m, then open farmland / grass fields; no buildings",
+  "signs": [
+   {
+    "text": "…保養廠 (red sign on garage)",
+    "side": "left",
+    "dist_m": 25,
+    "mount": "fascia",
+    "colors": "white on red"
+   },
+   {
+    "text": "petrol station canopy (blue/white, brand unclear)",
+    "side": "left",
+    "dist_m": 70,
+    "mount": "canopy",
+    "colors": "blue/white"
+   }
+  ],
+  "other": "rural edge; utility poles both sides. Side views not taken for this point."
+ },
+ {
+  "n": 54,
+  "road": "新生路三段",
+  "xz": "(396,1558)",
+  "heading": 318,
+  "date": "2026-04",
+  "pano_label": "650 113丙縣道",
+  "median": "grass island ~2 m, kerbed, with small shrubs; lamp posts",
+  "slow_sep": "none (white edge line + shoulder)",
+  "lanes": "2 lanes each way",
+  "sidewalk": "none; cars parked on shoulder",
+  "left": "across: tall hedge and open fields; skyline of towers ~500 m away",
+  "right": "3-storey beige-tile factory/office building with steel roof canopy, wall AC units; sheds beyond",
+  "signs": [
+   {
+    "text": "…高科技 … CO., LTD. (company sign with arrow, first characters unclear)",
+    "side": "right",
+    "dist_m": 12,
+    "mount": "wall-mounted board at 1F",
+    "colors": "white on blue"
+   }
+  ],
+  "other": "dense overhead power lines on right. Side views not taken."
+ },
+ {
+  "n": 55,
+  "road": "新生路三段",
+  "xz": "(490,1760)",
+  "heading": 341,
+  "date": "2024-08",
+  "pano_label": "516 新生路三段",
+  "median": "grass island ~2 m, kerbed, no trees",
+  "slow_sep": "none (white edge line + ~2 m shoulder)",
+  "lanes": "2 lanes each way",
+  "sidewalk": "none; bus stop with wooden bench on the verge",
+  "left": "across: large pale-green corrugated-metal factory sheds ~8 m high with brown roller doors; white 3-storey building further on",
+  "right": "low concrete wall, yard with trees, red-brown 2-storey building (red tile/paint) set back",
+  "signs": [
+   {
+    "text": "bus stop flag (中壢客運-style, unclear)",
+    "side": "right",
+    "dist_m": 8,
+    "mount": "pole",
+    "colors": "red/yellow"
+   }
+  ],
+  "other": "overhead power lines; rural-industrial character. Side views not taken."
+ }
+]

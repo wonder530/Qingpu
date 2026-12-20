@@ -1,0 +1,1106 @@
+[
+ {
+  "n": 1,
+  "road": "民權路四段",
+  "xz": "(-1117,230)",
+  "heading": 21,
+  "date": "2026-04",
+  "median": "none; painted double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction (wide, ~5 m each incl. shoulder), red no-parking kerb lines",
+  "sidewalk": "left: grey pavers ~3 m with street trees + landscaped setback/hedges; right: narrow grey sidewalk ~2 m with grass verge and clipped round shrubs",
+  "left": "residential towers ~15-20F, dark grey/brown tile with glass balconies, set back behind landscaped garden and low wall",
+  "right": "row of 3-4F detached/town-house villas, beige stone/tile, pitched dark roofs, pergola roof terrace, stone boundary walls ~2 m with gates",
+  "signs": [],
+  "other": "road name painted on carriageway; quiet residential street"
+ },
+ {
+  "n": 2,
+  "road": "民權路四段",
+  "xz": "(-1227,526)",
+  "heading": 19,
+  "date": "2026-04",
+  "median": "none; single yellow line, yellow box junction ahead",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: red-brick paved pocket plaza/sidewalk ~4 m with a tree and planter; right: no real sidewalk, concrete forecourt with parked cars",
+  "left": "small plaza then older 3-4F shop-houses (grey concrete/tile) with signs; further 12-15F towers",
+  "right": "3F beige house with green awning at ground floor (shop), then 12-15F grey residential towers with shop fronts at base",
+  "signs": [
+   {
+    "text": "unclear (small vertical signs on old shop-houses, red/white)",
+    "side": "left",
+    "ahead_m": 40,
+    "mount": "vertical blade",
+    "colors": "white/red"
+   },
+   {
+    "text": "unclear blue square sign",
+    "side": "right",
+    "ahead_m": 50,
+    "mount": "freestanding pole",
+    "colors": "blue/white"
+   }
+  ],
+  "other": "Google labels this stretch 桃45鄉道; old-village character mixed with new towers; scooter and cars parked on right apron"
+ },
+ {
+  "n": 3,
+  "road": "民權路四段",
+  "xz": "(-1154,909)",
+  "heading": 347,
+  "date": "2019-08 (user photosphere, old)",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "right: brown/red paver sidewalk ~3 m with street trees and red kerb; left: grass verge",
+  "left": "empty grass lot with wire fence, cars parked along kerb; ~20F brown residential towers 80-150 m ahead-left",
+  "right": "4-5F beige stone-clad classical-style building (pilasters, large windows) directly beside; trees beyond",
+  "signs": [],
+  "other": "imagery is 2019 user-contributed; lot on left may be built by now"
+ },
+ {
+  "n": 4,
+  "road": "民權路四段",
+  "xz": "(-1139,977)",
+  "heading": 348,
+  "date": "2019-08 (user photosphere, old)",
+  "median": "none; single yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "right: narrow concrete kerb strip with young street trees, grass behind; left: grass verge, no sidewalk",
+  "left": "empty grass lot with fence posts and palm trees; 20F+ dark grey towers ~150 m ahead-left",
+  "right": "empty lot with overgrown grass/shrubs, concrete posts; a 5F beige building ~100 m ahead",
+  "signs": [],
+  "other": "2019 imagery; both lots vacant then"
+ },
+ {
+  "n": 5,
+  "road": "民權路四段",
+  "xz": "(-944,1307)",
+  "heading": 271,
+  "date": "2026-04",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction, red kerb lines",
+  "sidewalk": "left: grey sidewalk ~2.5 m with hedge and trees; right: grey concrete sidewalk ~2 m",
+  "left": "3-4F red-brick building with round arches at ground level (school/church-like), hedge and trees in front",
+  "right": "chain-link fence ~2.5 m around empty grass lot; beyond it an elevated concrete viaduct/structure and blue-canopied building ~120 m ahead; 20F+ towers behind",
+  "signs": [],
+  "other": "Google labels 桃45鄉道; elevated structure crossing ahead-right (likely rail/MRT viaduct) - unclear which"
+ },
+ {
+  "n": 6,
+  "road": "中山南路二段",
+  "xz": "(-107,-1580)",
+  "heading": 351,
+  "date": "2026-03",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction, no shoulder to speak of",
+  "sidewalk": "none; asphalt edge straight to hoarding",
+  "left": "continuous white metal construction hoarding ~2.5 m; trees/fields behind; concrete utility poles with overhead wires",
+  "right": "continuous white metal construction hoarding ~2.5-3 m; large trees behind",
+  "signs": [],
+  "other": "County road 113; rural/under-development corridor fenced both sides; overhead power lines"
+ },
+ {
+  "n": 7,
+  "road": "中山南路二段",
+  "xz": "(-74,-1379)",
+  "heading": 353,
+  "date": "2026-03",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "none",
+  "left": "white hoarding ~2.5 m with printed mural/graphics panels; open land behind",
+  "right": "white hoarding then chain-link fence panels, a side road/cleared land behind; trees; utility poles",
+  "signs": [],
+  "other": "overhead power lines on both sides; no buildings within 60 m"
+ },
+ {
+  "n": 8,
+  "road": "中山南路二段",
+  "xz": "(-30,-1132)",
+  "heading": 343,
+  "date": "2026-03",
+  "median": "unclear (view blocked)",
+  "slow_sep": "none visible",
+  "lanes": "unclear; main road visible at left with yellow hatching",
+  "sidewalk": "none",
+  "left": "road with hoarding on far side",
+  "right": "old single-storey red-brick farmhouse with rusty corrugated metal roof right at road edge (fills the view); behind it 3F white/cream concrete house and red painted single-storey shed with barred window",
+  "signs": [],
+  "other": "panorama sits at the edge beside the old brick house; classic pre-development village remnant"
+ },
+ {
+  "n": 9,
+  "road": "中山南路二段",
+  "xz": "(-15,-905)",
+  "heading": 9,
+  "date": "2024-08",
+  "median": "grass island with low clipped hedge on the camera's left, ~1.5-2 m wide (separates road from a frontage/parking area or opposite carriageway - unclear)",
+  "slow_sep": "unclear; the island at left may be a frontage separator",
+  "lanes": "2 on camera side",
+  "sidewalk": "none on right (white edge line then hoarding)",
+  "left": "large 2-3F grey industrial/warehouse building with dark facade and forecourt parking (cars, many scooters)",
+  "right": "grey metal hoarding ~2.5 m, behind it cleared/construction land with green overgrowth; blue-clad construction building far right",
+  "signs": [
+   {
+    "text": "unclear red/white sign on pole",
+    "side": "left",
+    "ahead_m": 80,
+    "mount": "freestanding pole",
+    "colors": "red/white"
+   }
+  ],
+  "other": "street lamps on left island; open sky, low-rise"
+ },
+ {
+  "n": 10,
+  "road": "中山南路二段",
+  "xz": "(-38,-717)",
+  "heading": 6,
+  "date": "2024-08",
+  "median": "left edge has a decorative concrete balustrade/railing (arched pattern, ~1 m high) - reads as a bridge parapet or median fence; unclear which",
+  "slow_sep": "none",
+  "lanes": "2 on camera side (1 marked dashed)",
+  "sidewalk": "right: plain concrete apron ~3 m, red kerb line, one large street tree",
+  "left": "beyond railing: palms, parked cars, 2-3F buildings",
+  "right": "3-4F grey concrete/tile walk-ups and a corrugated metal fence ~2 m with green banner; pegboard wall with potted items",
+  "signs": [
+   {
+    "text": "unclear green banner (white text)",
+    "side": "right",
+    "ahead_m": 10,
+    "mount": "banner on fence",
+    "colors": "green/white"
+   },
+   {
+    "text": "unclear white poster on building",
+    "side": "right",
+    "ahead_m": 40,
+    "mount": "wall",
+    "colors": "white/pink"
+   }
+  ],
+  "other": "county road 113 marking on road; older townscape"
+ },
+ {
+  "n": 11,
+  "road": "文發路",
+  "xz": "(-473,775)",
+  "heading": 14,
+  "date": "2024-08",
+  "median": "none; double yellow line (road curves right)",
+  "slow_sep": "none",
+  "lanes": "1 wide lane per direction (~5 m)",
+  "sidewalk": "left: grey pavers ~3 m plus grass verge, mature trees; right: grass bank with trees",
+  "left": "park-like landscaped ground with trees, glimpse of a dark building far left",
+  "right": "park/green belt with dense trees; one tower visible far ahead",
+  "signs": [],
+  "other": "yellow/black chevron curve sign on right; near 桃園市兒童美術館; no buildings fronting"
+ },
+ {
+  "n": 12,
+  "road": "文發路",
+  "xz": "(-534,950)",
+  "heading": 17,
+  "date": "2024-08",
+  "median": "none visible ahead (painted)",
+  "slow_sep": "none",
+  "lanes": "1-2 per direction; camera in a wide signalised junction with zebra crossings on all arms",
+  "sidewalk": "grey pavers at corners, grass lawns",
+  "left": "corner lawn/park; ~14F white-grey residential tower with stacked balconies ~80 m ahead-left; more towers far left",
+  "right": "low 1F white colonnade/pavilion structure with flat roof under trees at corner; ~10F blue glass office building ~200 m; cluster of 20F+ towers far right",
+  "signs": [],
+  "other": "big open junction; traffic signal masts with green street-name plates"
+ },
+ {
+  "n": 13,
+  "road": "文發路",
+  "xz": "(-518,1153)",
+  "heading": 334,
+  "date": "2024-08",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + marked parallel parking bays on the right side",
+  "sidewalk": "left: red/grey brick pavers ~4 m with street trees and hedge planters; right: trees in grass verge",
+  "left": "large building with dark vertical-louvre/grille ground floor and grey stone cladding (tower podium), set back",
+  "right": "parked cars and scooters in bays, then open lawn/park with a row of mature trees",
+  "signs": [],
+  "other": "green road sign on signal mast ~120 m ahead"
+ },
+ {
+  "n": 14,
+  "road": "文發路",
+  "xz": "(-418,1287)",
+  "heading": 324,
+  "date": "unclear (image stayed low-res)",
+  "median": "none (painted)",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: grey paved forecourt/sidewalk ~4 m; right: grass verge with trees",
+  "left": "residential tower 20F+ dark brown/grey with 2F beige stone podium and dark glazed lobby; second tower ~15F further",
+  "right": "open grass lot/park with trees, street lamp",
+  "signs": [],
+  "other": "zebra crossing ~40 m ahead; low-resolution view only"
+ },
+ {
+  "n": 15,
+  "road": "文發路",
+  "xz": "(-345,1439)",
+  "heading": 343,
+  "date": "2026-04",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + roadside parking on right",
+  "sidewalk": "left: grey concrete ~2 m; right: grass verge with low stone edging and mature trees",
+  "left": "surface car park with barrier gate and pay machine, cones; behind it a white/grey ~25F residential tower with glass balconies",
+  "right": "trees and low stone wall; 20F+ grey towers ~150 m ahead-right",
+  "signs": [
+   {
+    "text": "unclear green direction sign",
+    "side": "right/overhead",
+    "ahead_m": 70,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": "signalised junction ~70 m ahead; scooters parked right"
+ },
+ {
+  "n": 16,
+  "road": "致善路一段",
+  "xz": "(-359,660)",
+  "heading": 138,
+  "date": "2024-08",
+  "median": "none; white dashed centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + kerb parking both sides",
+  "sidewalk": "left: grass verge with large mature trees, path behind; right: hedge and trees",
+  "left": "park lawn with mature trees; small blue/red notice boards ~15 m",
+  "right": "dense tree/hedge belt (park)",
+  "signs": [
+   {
+    "text": "unclear blue notice board",
+    "side": "left",
+    "ahead_m": 15,
+    "mount": "freestanding",
+    "colors": "blue/red"
+   }
+  ],
+  "other": "~12F glass office tower visible ~250 m ahead; 20F towers beyond; parked trucks/cars"
+ },
+ {
+  "n": 17,
+  "road": "致善路一段",
+  "xz": "(-362,812)",
+  "heading": 204,
+  "date": "2024-08",
+  "median": "none; white dashed centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: narrow grass strip in front of hoarding; right: grass verge with young street trees, footpath ~2 m further in",
+  "left": "white construction hoarding ~3 m high running 60 m+, printed with real-estate advert text (… 坪 2-3房); ~20F brown/grey towers behind",
+  "right": "park lawn with trees",
+  "signs": [
+   {
+    "text": "…坪 2-3房 (real-estate hoarding advert, partially legible)",
+    "side": "left",
+    "ahead_m": 5,
+    "mount": "printed on hoarding",
+    "colors": "white with grey text"
+   }
+  ],
+  "other": "construction site on left in 2024 - probably a new tower by now"
+ },
+ {
+  "n": 18,
+  "road": "致善路一段",
+  "xz": "(-419,962)",
+  "heading": 192,
+  "date": "2024-08",
+  "median": "none on 致善路; crossing road 公園路 has painted markings only at this point",
+  "slow_sep": "none",
+  "lanes": "junction; 1-2 per direction",
+  "sidewalk": "grey pavers, planted corner islands with small trees",
+  "left": "~22F brown-tile residential tower with stacked balconies, landscaped base",
+  "right": "green belt with trees and shrubs; traffic signal mast with green name plates",
+  "signs": [],
+  "other": "wide signalised junction with zebra crossings; skyline of 20-25F dark glass/grey towers ~250 m ahead"
+ },
+ {
+  "n": 19,
+  "road": "致善路一段",
+  "xz": "(-398,1117)",
+  "heading": 154,
+  "date": "2026-04",
+  "median": "none; yellow dashed centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + marked scooter/car parking bays on left",
+  "sidewalk": "left: grey pavers ~3 m, grass strip, young trees with stakes, landscaped setback; right: grass verge with tree row",
+  "left": "grey stone + dark glass tower with dark grid/louvre facade (~15F+) and a taller one behind",
+  "right": "wide lawn/park with mature trees; towers far right",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 20,
+  "road": "致善路一段",
+  "xz": "(-295,1241)",
+  "heading": 146,
+  "date": "2026-04",
+  "median": "none; yellow dashed centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + parallel parking both sides",
+  "sidewalk": "left: hedge + young staked trees, pavers ~3 m; right: grass verge, trees, low stone wall",
+  "left": "park/landscaped ground with trees",
+  "right": "lawn then low wall; ~20F grey residential towers 100 m to the right",
+  "signs": [
+   {
+    "text": "unclear green direction sign",
+    "side": "overhead",
+    "ahead_m": 90,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": "orange cones at left kerb"
+ },
+ {
+  "n": 21,
+  "road": "青商路",
+  "xz": "(845,241)",
+  "heading": 194,
+  "date": "2026-04",
+  "median": "none; single yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + parking both sides (scooter bays left)",
+  "sidewalk": "both sides grey pavers ~3 m with dense mature street trees and planted verge",
+  "left": "surface car park, grey concrete pillar/wall; tall blue totem sign ~25 m",
+  "right": "~20F beige/grey residential tower with shop podium (arcade-less shopfronts set back behind trees)",
+  "signs": [
+   {
+    "text": "unclear blue totem (parking-type sign)",
+    "side": "left",
+    "ahead_m": 25,
+    "mount": "totem",
+    "colors": "blue/white"
+   },
+   {
+    "text": "unclear shop fascia",
+    "side": "right",
+    "ahead_m": 40,
+    "mount": "fascia above shopfront",
+    "colors": "red/orange"
+   }
+  ],
+  "other": "tree canopy almost closes over the road"
+ },
+ {
+  "n": 22,
+  "road": "青商路",
+  "xz": "(694,459)",
+  "heading": 224,
+  "date": "2026-04",
+  "median": "none on 青商路 (painted); camera in junction with a wider cross road",
+  "slow_sep": "none",
+  "lanes": "2 approach lanes each way at junction",
+  "sidewalk": "grey pavers, grass verges, street trees",
+  "left": "open lawn/empty lot at corner; 15-20F grey towers 80-150 m",
+  "right": "~25F dark grey/black grid-facade residential tower on 2F light stone podium at corner; trees along kerb",
+  "signs": [
+   {
+    "text": "unclear vertical banner on signal pole",
+    "side": "right",
+    "ahead_m": 25,
+    "mount": "pole banner",
+    "colors": "green/white"
+   }
+  ],
+  "other": "signalised junction, zebra crossings, orange cones at right corner"
+ },
+ {
+  "n": 23,
+  "road": "青商路",
+  "xz": "(512,657)",
+  "heading": 226,
+  "date": "2026-04",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + parking on left",
+  "sidewalk": "left: grass verge, concrete kerb; right: red-brown paver corner plaza with shrubs and trees",
+  "left": "empty grass lot, then red/orange site hoarding ~2 m at ~40 m; towers far",
+  "right": "landscaped corner then ~28F dark grey slender residential tower; further 25F+ beige/brown towers",
+  "signs": [],
+  "other": "camera at junction with 高鐵站前西路二段; zebra crossing in foreground"
+ },
+ {
+  "n": 24,
+  "road": "青商路",
+  "xz": "(329,853)",
+  "heading": 223,
+  "date": "2026-04",
+  "median": "grass + shrub island ~3 m wide starting just beyond the stop line, carries traffic light and green direction sign",
+  "slow_sep": "none",
+  "lanes": "1-2 per direction either side of island",
+  "sidewalk": "right: grey stone pavers ~4 m with street trees and hedge planters; left: grey pavers",
+  "left": "2-3F glass curtain-wall commercial/sales pavilion at corner with A-frame advertising board; 20F+ grey towers behind",
+  "right": "~25F beige stone tower with dark balconies and shop podium (dark fascia with small white lettering)",
+  "signs": [
+   {
+    "text": "unclear (white text on dark fascia)",
+    "side": "right",
+    "ahead_m": 30,
+    "mount": "fascia above shopfront",
+    "colors": "dark grey/white"
+   },
+   {
+    "text": "unclear A-frame billboard",
+    "side": "left",
+    "ahead_m": 20,
+    "mount": "freestanding A-frame",
+    "colors": "blue/white"
+   },
+   {
+    "text": "unclear low monument sign",
+    "side": "right",
+    "ahead_m": 10,
+    "mount": "freestanding low sign",
+    "colors": "white"
+   }
+  ],
+  "other": "camera at junction with 青埔路二段; zebra crossing; red traffic light on median"
+ },
+ {
+  "n": 25,
+  "road": "青商路",
+  "xz": "(211,983)",
+  "heading": 222,
+  "date": "2026-04",
+  "median": "none; no centre marking",
+  "slow_sep": "none",
+  "lanes": "1 per direction (road ends at T-junction ~40 m ahead)",
+  "sidewalk": "none; concrete apron with cones on left",
+  "left": "3F curved red-brick building with grey concrete bands and roller-shutter ground floor (older shop/factory type)",
+  "right": "trees, white 1-2F house; small shrine/temple-like building with orange tiled roof ahead-right at junction",
+  "signs": [],
+  "other": "old-village end of the road; 15-20F towers visible ~300 m ahead"
+ },
+ {
+  "n": 26,
+  "road": "青心路",
+  "xz": "(370,11)",
+  "heading": 132,
+  "date": "2024-08",
+  "median": "grass island with low clipped hedge and double-arm street lamps, ~2.5 m wide, concrete kerb",
+  "slow_sep": "none",
+  "lanes": "2 per direction + scooter parking strip at right kerb",
+  "sidewalk": "right: grey pavers ~4 m with street trees and low planters; left side beyond median: verge + low fence",
+  "left": "across median: low printed hoarding/fence with greenery; 20F grey residential towers ~200 m ahead-left",
+  "right": "large ~8-10F blue glass curtain-wall commercial building (mall/office) with yellow accent panel at base",
+  "signs": [
+   {
+    "text": "unclear white panel signs (parking/direction boards)",
+    "side": "right",
+    "ahead_m": 25,
+    "mount": "freestanding pole",
+    "colors": "white/black"
+   },
+   {
+    "text": "unclear low monument sign",
+    "side": "right",
+    "ahead_m": 15,
+    "mount": "low freestanding",
+    "colors": "grey/white"
+   }
+  ],
+  "other": "scooters parked on right; road name painted on lane"
+ },
+ {
+  "n": 27,
+  "road": "青心路",
+  "xz": "(472,103)",
+  "heading": 132,
+  "date": "2024-08",
+  "median": "narrow raised grass island ~1.5 m, concrete kerb, no trees",
+  "slow_sep": "none",
+  "lanes": "2 on camera side (left-turn + through) ",
+  "sidewalk": "right: long marked scooter-parking strip then grey sidewalk ~3 m, big trees, low wall; left: landscaped corner",
+  "left": "20F+ grey residential towers with balconies behind landscaped corner",
+  "right": "mature trees over scooter parking (dozens of scooters), utility cabinet; park-like plot",
+  "signs": [
+   {
+    "text": "unclear green direction signs",
+    "side": "overhead",
+    "ahead_m": 50,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": "signalised junction ~50 m ahead; skyline of 20-25F towers beyond"
+ },
+ {
+  "n": 28,
+  "road": "青心路",
+  "xz": "(401,23)",
+  "heading": 311,
+  "date": "2026-03",
+  "median": "grass island ~2 m with double-arm street lamps, concrete kerb",
+  "slow_sep": "none",
+  "lanes": "3 on camera side approaching junction (arrows)",
+  "sidewalk": "right: grey pavers ~4 m, clipped hedge blocks, street trees (bare, yellow blossom), bench",
+  "left": "across median: low hoarding, trees; blue glass building far left",
+  "right": "big blank white/light-grey box building ~4F tall (mall/retail shed), lawn in front",
+  "signs": [
+   {
+    "text": "UNIQLO",
+    "side": "right",
+    "ahead_m": 30,
+    "mount": "tall freestanding pylon (white pole, sign ~10 m up)",
+    "colors": "red square, white letters"
+   }
+  ],
+  "other": "junction ~120 m ahead"
+ },
+ {
+  "n": 29,
+  "road": "青心路",
+  "xz": "(640,261)",
+  "heading": 133,
+  "date": "2024-08",
+  "median": "grass island ~2 m on left ending at junction",
+  "slow_sep": "none",
+  "lanes": "2 on camera side (left/straight + straight/right arrows)",
+  "sidewalk": "right: grass verge and grey sidewalk ~3 m in front of site hoarding",
+  "left": "across: low glass building and 20F towers",
+  "right": "white construction hoarding ~3 m with repeated advert panels; ahead across junction 25-30F dark grey/glass residential towers; a tower under construction with blue netting ~150 m",
+  "signs": [
+   {
+    "text": "大清… (calligraphy, repeated panel with red circular arrow logo; rest illegible)",
+    "side": "right",
+    "ahead_m": 10,
+    "mount": "printed on site hoarding",
+    "colors": "white with black calligraphy, red logo"
+   },
+   {
+    "text": "unclear green direction sign",
+    "side": "overhead left",
+    "ahead_m": 40,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": "signalised junction with zebra crossings ~25 m ahead"
+ },
+ {
+  "n": 30,
+  "road": "青心路",
+  "xz": "(554,161)",
+  "heading": 313,
+  "date": "2024-08",
+  "median": "grass island ~2 m with double-arm street lamps, concrete kerb, no trees",
+  "slow_sep": "none",
+  "lanes": "2 per direction + kerb parking lane on right (cars parked)",
+  "sidewalk": "right: hedge + street trees, sidewalk ~3 m; left side: tree row along far kerb",
+  "left": "across median: parked vans/cars along kerb, dense tree row (park/open lot behind); ~10F blue glass building ~250 m ahead-left",
+  "right": "~25F residential tower in terracotta/orange-brown tile with grey frames and balconies, landscaped base",
+  "signs": [],
+  "other": "orange construction vehicles parked ahead on right"
+ },
+ {
+  "n": 31,
+  "road": "公園路二段",
+  "xz": "(-1025,488)",
+  "heading": 313,
+  "date": "2019-08 (user photosphere, old)",
+  "median": "decorative fence on left: stone-look posts with grey metal arched railing ~1.2 m on a narrow (~1 m) raised strip",
+  "slow_sep": "none",
+  "lanes": "2 on camera side (one used for kerb parking)",
+  "sidewalk": "right: grey sidewalk ~3 m with large street trees, dark metal fence behind",
+  "left": "across fence: trees/park, a 20F tower far left",
+  "right": "trees and fenced plot; three ~25F towers under construction (dark netting) ~150 m ahead - probably finished now",
+  "signs": [],
+  "other": "2019 imagery"
+ },
+ {
+  "n": 32,
+  "road": "公園路二段",
+  "xz": "(-857,654)",
+  "heading": 132,
+  "date": "2024-08",
+  "median": "same decorative median fence: stone posts + grey arched metal railing ~1.2 m on ~1 m concrete strip",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "right: hedge strip + street trees + grey sidewalk ~3 m, red kerb line; left: hedge and trees",
+  "left": "across: tree-lined verge, low-rise building and lawn",
+  "right": "~20F grey stone residential tower with landscaped base",
+  "signs": [],
+  "other": "road name painted; skyline of 20F+ towers ~400 m ahead"
+ },
+ {
+  "n": 33,
+  "road": "公園路二段",
+  "xz": "(-796,708)",
+  "heading": 132,
+  "date": "2026-04",
+  "median": "planted island ~2 m with low shrubs/grass, concrete kerb, no trees",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "right: wide concrete path ~3.5 m (shared ped/bike) with brown timber-look post-and-rail fence ~1.1 m on park side",
+  "left": "across: big open paved lot / surface car park with light masts and parked cars",
+  "right": "park with tall conifers (Norfolk-pine type) and lawn",
+  "signs": [],
+  "other": "something crossing the road ~250 m ahead (bridge/gantry) - unclear"
+ },
+ {
+  "n": 34,
+  "road": "公園路二段",
+  "xz": "(-655,827)",
+  "heading": 312,
+  "date": "2019-08 (user photosphere, old)",
+  "median": "hedge-planted island ~2 m visible on the far side of the junction",
+  "slow_sep": "none",
+  "lanes": "2 per direction; camera inside signalised junction",
+  "sidewalk": "right corner: paved plaza with low walls/planters",
+  "left": "park trees",
+  "right": "corner plaza; 3-4F beige building ~80 m right; 20F+ towers on skyline ahead",
+  "signs": [
+   {
+    "text": "unclear green street-name/direction signs, speed-limit roundel",
+    "side": "overhead left",
+    "ahead_m": 25,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": "2019 imagery"
+ },
+ {
+  "n": 35,
+  "road": "公園路二段",
+  "xz": "(-559,926)",
+  "heading": 132,
+  "date": "2024-08",
+  "median": "grass island ~2 m with small marker posts and street lamps (Google labels this bit 公園路一段)",
+  "slow_sep": "none",
+  "lanes": "3 on camera side at junction approach (left / straight / right arrows)",
+  "sidewalk": "right: red kerb, verge with large mature trees, sidewalk ~3 m",
+  "left": "across: lawn/park, white low pavilion structure, parked car",
+  "right": "1F building with red-brown pitched roof behind hedge (kindergarten/community-type), big trees",
+  "signs": [
+   {
+    "text": "unclear green direction signs",
+    "side": "overhead",
+    "ahead_m": 50,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": "junction with 文發路/致善路 ahead; 25F+ towers beyond"
+ },
+ {
+  "n": 36,
+  "road": "青峰路二段",
+  "xz": "(1002,-700)",
+  "heading": 222,
+  "date": "2026-03",
+  "median": "narrow grass strip ~1.2 m with concrete kerb, no trees (on camera's right)",
+  "slow_sep": "none",
+  "lanes": "1 wide lane + scooter/car parking on camera side; 1-2 lanes other side",
+  "sidewalk": "left: grey pavers ~4 m with street trees; right far side: grass verge with trees",
+  "left": "15-20F grey residential towers, ground floor with roller-shutter shop units and fascia sign",
+  "right": "across: grass lot with trees and parked vans; 12-14F beige/pink-brick residential slab blocks with balconies ~80 m",
+  "signs": [
+   {
+    "text": "unclear shop fascia (grey/white)",
+    "side": "left",
+    "ahead_m": 10,
+    "mount": "fascia above shopfront",
+    "colors": "grey/white"
+   }
+  ],
+  "other": "scooters parked along left kerb"
+ },
+ {
+  "n": 37,
+  "road": "青峰路二段",
+  "xz": "(958,-641)",
+  "heading": 42,
+  "date": "2026-03",
+  "median": "grass strip ~1.5 m with concrete kerb (on left)",
+  "slow_sep": "none",
+  "lanes": "1 wide lane + kerb parking on camera side",
+  "sidewalk": "right: grass verge with bare street trees, sidewalk ~2.5 m in front of hoarding; left: landscaped corner with clipped round shrubs",
+  "left": "across: 4-5F grey tile building with garden; ~14F brown tower ~200 m ahead",
+  "right": "dark navy/purple construction hoarding ~3 m with developer advert; behind and beyond it 14F beige residential slab block with balconies",
+  "signs": [
+   {
+    "text": "御禾院 (plus phone 03-45… and '…39…', partly legible)",
+    "side": "right",
+    "ahead_m": 15,
+    "mount": "printed on site hoarding",
+    "colors": "navy/purple with white text"
+   }
+  ],
+  "other": "small truck parked on right"
+ },
+ {
+  "n": 38,
+  "road": "青峰路二段",
+  "xz": "(760,-439)",
+  "heading": 223,
+  "date": "2026-04",
+  "median": "dense clipped hedge island ~1.5-2 m wide, hedge ~1 m high, concrete kerb",
+  "slow_sep": "none",
+  "lanes": "2 on camera side (straight + straight/right arrows)",
+  "sidewalk": "right: red kerb, grey sidewalk ~3 m, grass verge, garden gate/wall",
+  "left": "across: white low wall, 4-5F cream classical-style villas/town-houses",
+  "right": "walled garden with brown stone gate and dense trees; ~14F plain beige slab block (regular small windows) ~100 m ahead; dark 12F block behind",
+  "signs": [
+   {
+    "text": "unclear green direction sign",
+    "side": "overhead",
+    "ahead_m": 70,
+    "mount": "signal mast",
+    "colors": "green/white"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 39,
+  "road": "青峰路二段",
+  "xz": "(701,-375)",
+  "heading": 223,
+  "date": "2026-04",
+  "median": "dense clipped hedge island ~1.5-2 m, ~1 m high",
+  "slow_sep": "none",
+  "lanes": "2 per direction",
+  "sidewalk": "right: wide sidewalk ~4 m with hedge planters, lawn strips and street trees",
+  "left": "across: 3-4F beige town-houses/shop-houses, blue skip, small shop signs",
+  "right": "row of 12-14F brown/beige brick residential blocks with balconies, landscaped frontage",
+  "signs": [
+   {
+    "text": "unclear vertical totem (dark red with gold characters, building/complex name)",
+    "side": "right",
+    "ahead_m": 8,
+    "mount": "totem",
+    "colors": "dark red/gold"
+   },
+   {
+    "text": "unclear small shop signs",
+    "side": "left",
+    "ahead_m": 30,
+    "mount": "fascia",
+    "colors": "red/white"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 40,
+  "road": "青峰路二段",
+  "xz": "(722,-387)",
+  "heading": 43,
+  "date": "2026-03",
+  "median": "hedge island ends before junction; painted at the stop line",
+  "slow_sep": "none",
+  "lanes": "2 on camera side, scooter waiting box at stop line",
+  "sidewalk": "right: grey concrete ~3 m, red kerb",
+  "left": "across: low advert hoarding with greenery, ~8F glass building further, towers",
+  "right": "4F beige tile town-houses with balconies at the corner, one with green awning; taller red-brown block behind",
+  "signs": [
+   {
+    "text": "unclear advert hoarding (white/pink)",
+    "side": "left",
+    "ahead_m": 40,
+    "mount": "hoarding",
+    "colors": "white/pink"
+   }
+  ],
+  "other": "signalised junction ~20 m ahead with zebra crossing; cone at right kerb"
+ },
+ {
+  "n": 41,
+  "road": "春德路",
+  "xz": "(-272,-466)",
+  "heading": 309,
+  "date": "2024-08",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction; scooter parking bays on left",
+  "sidewalk": "left: small park edge; right: narrow, occupied by potted plants",
+  "left": "pocket park with green-roofed gazebo, shrubs, scooter parking; 3F beige building far left",
+  "right": "1-2F old house with many potted plants and big shade tree",
+  "signs": [],
+  "other": "signalised junction ~40 m ahead; beyond it a complex of ~14F white/grey residential blocks ~150 m and 3F grey houses; white industrial shed right-ahead"
+ },
+ {
+  "n": 42,
+  "road": "春德路",
+  "xz": "(-157,-372)",
+  "heading": 318,
+  "date": "2026-04",
+  "median": "none on 春德路; camera in large junction with 113縣道 (中山南路)",
+  "slow_sep": "none",
+  "lanes": "wide junction, dashed turning guide lines",
+  "sidewalk": "unclear",
+  "left": "trees/park edge, street-name signs",
+  "right": "traffic island with yellow/black striped kerb, blue keep-right arrow sign and orange water barriers; 5F pink/beige building with empty rooftop billboard frame",
+  "signs": [
+   {
+    "text": "unclear dark pylon sign (petrol-station/shop type) with blue canopy building behind",
+    "side": "ahead",
+    "ahead_m": 60,
+    "mount": "freestanding pylon",
+    "colors": "dark/blue/white"
+   },
+   {
+    "text": "blank rooftop billboard frame",
+    "side": "right",
+    "ahead_m": 60,
+    "mount": "rooftop",
+    "colors": "white"
+   }
+  ],
+  "other": "ahead: 1F canopy building, 4-5F red-brick/pink walk-ups, 12-14F towers behind"
+ },
+ {
+  "n": 43,
+  "road": "春德路",
+  "xz": "(-135,-337)",
+  "heading": 333,
+  "date": "2024-08",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + angled/parallel car parking bays on both sides",
+  "sidewalk": "left: grey sidewalk with trees; right: paved plaza",
+  "left": "3-4F building with green awning at ground floor, orange barriers",
+  "right": "landscaped plaza with flagpoles and trees (public building forecourt)",
+  "signs": [],
+  "other": "junction ~40 m ahead; 4-5F walk-ups and 12-14F blocks on skyline; delivery truck in lane"
+ },
+ {
+  "n": 44,
+  "road": "春德路",
+  "xz": "(-338,-118)",
+  "heading": 131,
+  "date": "2024-08",
+  "median": "none; single yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + parking lane on left",
+  "sidewalk": "left: grass verge with tree row in front of low red-brick wall ~1.2 m; right: grass verge, trees, red kerb",
+  "left": "3F white/beige building with red-brick parts behind brick wall",
+  "right": "~22F dark grey residential tower set back; low grey wall; yellow/green kiosk booth with sign at kerb",
+  "signs": [
+   {
+    "text": "unclear kiosk sign (yellow/green booth)",
+    "side": "right",
+    "ahead_m": 20,
+    "mount": "kiosk fascia",
+    "colors": "yellow/green"
+   }
+  ],
+  "other": "high-voltage pylon visible far right"
+ },
+ {
+  "n": 45,
+  "road": "春德路",
+  "xz": "(-263,-52)",
+  "heading": 131,
+  "date": "2024-08",
+  "median": "none; double yellow line through a sharp left bend",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: grass corner with red kerb; right: planted island/verge with shrubs",
+  "left": "grass verge",
+  "right": "landscaped verge with yellow/black chevron boards; 25F towers far right",
+  "signs": [],
+  "other": "road bends ~90 degrees left; straight ahead is a continuous green hedge/embankment wall with dense trees (edge of a large fenced site)"
+ },
+ {
+  "n": 46,
+  "road": "青溪路一段",
+  "xz": "(851,49)",
+  "heading": 346,
+  "date": "2024-08",
+  "median": "none; white dashed centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + parallel parking on right",
+  "sidewalk": "left: grey stone paving ~4 m with lawn strip and street trees; right: tree row and verge",
+  "left": "20F+ brown residential tower with dark stone podium; dark totem sign at entrance",
+  "right": "dense row of mature trees, parked cars; river-side green belt behind",
+  "signs": [
+   {
+    "text": "unclear building-name totem",
+    "side": "left",
+    "ahead_m": 20,
+    "mount": "totem",
+    "colors": "dark brown/gold"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 47,
+  "road": "青溪路一段",
+  "xz": "(908,261)",
+  "heading": 358,
+  "date": "2026-04",
+  "median": "none; yellow dashed centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + long scooter parking strip on right",
+  "sidewalk": "left: red-brick paver driveway/sidewalk ~4 m, planter with shrubs, large tree",
+  "left": "tower podium in dark glass/bronze metal with landscaped planter",
+  "right": "scooter parking row, then open grass field/levee with tree line ~80 m away",
+  "signs": [],
+  "other": "east side is undeveloped river-side land"
+ },
+ {
+  "n": 48,
+  "road": "青溪路一段",
+  "xz": "(863,512)",
+  "heading": 6,
+  "date": "2026-04",
+  "median": "none; yellow centre line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: grass verge + tree row in front of wire fence; right: concrete sidewalk ~2 m with low black fence",
+  "left": "green wire-mesh fence ~2 m around open grass field (sports field / vacant lot); 20F towers ~200 m",
+  "right": "grass embankment (levee) with tree line on top",
+  "signs": [],
+  "other": "box truck parked ahead on left"
+ },
+ {
+  "n": 49,
+  "road": "青溪路一段",
+  "xz": "(889,802)",
+  "heading": 355,
+  "date": "2026-04",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction + kerb parking on right",
+  "sidewalk": "left: grass verge, red kerb, sidewalk hidden by hoarding; right: railing along river park",
+  "left": "orange construction hoarding ~3 m with large white calligraphy; behind it 4F brown buildings and 25F towers",
+  "right": "parked cars, metal railing, dense tree belt (river)",
+  "signs": [
+   {
+    "text": "昭揚 來青埔… (developer hoarding, large characters)",
+    "side": "left",
+    "ahead_m": 5,
+    "mount": "printed on site hoarding",
+    "colors": "orange with white characters"
+   }
+  ],
+  "other": "'慢' painted on road"
+ },
+ {
+  "n": 50,
+  "road": "青溪路一段",
+  "xz": "(935,971)",
+  "heading": 335,
+  "date": "2024-08",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction with shoulder",
+  "sidewalk": "left: grey pavers ~3 m between two hedge strips, young staked trees; right: grass verge, trees, timber rail",
+  "left": "~22F beige stone residential tower with landscaped base; more 20F brown towers ~150 m ahead",
+  "right": "river-side park with trees and railing",
+  "signs": [],
+  "other": "road rises gently ahead"
+ },
+ {
+  "n": 51,
+  "road": "永園路一段",
+  "xz": "(-1278,266)",
+  "heading": 49,
+  "date": "2026-04",
+  "median": "none; single yellow dashed line",
+  "slow_sep": "none",
+  "lanes": "1 per direction, red kerb lines",
+  "sidewalk": "right: sidewalk ~3 m with mature trees and under-planting; left: none (retaining wall at road edge)",
+  "left": "old mossy concrete/stone retaining wall ~1.5 m with overgrown vegetation, grey shed",
+  "right": "4-5F modern grey building with horizontal bands and large windows (institutional/office type), set back behind trees",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 52,
+  "road": "永園路一段",
+  "xz": "(-1131,139)",
+  "heading": 49,
+  "date": "2026-04",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "right: grey sidewalk ~3 m with grass strip and young trees; left: narrow concrete edge",
+  "left": "old 1-2F grey concrete house then 2-3F red-brick building (old factory/house), utility poles",
+  "right": "~12F new building in dark brown/grey with orange-brown horizontal bands; 15F tower ~120 m ahead",
+  "signs": [
+   {
+    "text": "現買現住 … (red real-estate banner, more small text illegible)",
+    "side": "right",
+    "ahead_m": 10,
+    "mount": "freestanding vertical banner frame",
+    "colors": "red with yellow/white text"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 53,
+  "road": "永園路一段",
+  "xz": "(-984,11)",
+  "heading": 50,
+  "date": "2019-08 (user photosphere, old)",
+  "median": "none; double yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction (left-turn arrow marking)",
+  "sidewalk": "none",
+  "left": "grey metal hoarding ~2 m with farmland behind; 3F red-brick and white buildings ~100 m ahead",
+  "right": "large trees, potted plants, low house behind",
+  "signs": [],
+  "other": "2019 imagery; rural edge then"
+ },
+ {
+  "n": 54,
+  "road": "永園路一段",
+  "xz": "(-837,-115)",
+  "heading": 49,
+  "date": "2026-04",
+  "median": "none; yellow dashed line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: concrete sidewalk ~2 m, red kerb; right: grass verge with path",
+  "left": "overgrown vacant land (tall grass, banana/shrubs)",
+  "right": "park/green belt with dense trees; three ~20F white-grey residential towers ~250 m ahead",
+  "signs": [],
+  "other": "utility pole with yellow/black bands on right"
+ },
+ {
+  "n": 55,
+  "road": "永園路一段",
+  "xz": "(-688,-241)",
+  "heading": 49,
+  "date": "2026-04",
+  "median": "none; single yellow line",
+  "slow_sep": "none",
+  "lanes": "1 per direction",
+  "sidewalk": "left: narrow concrete ~1.5 m, red kerb; right: wide paved forecourt/driveway ~6 m with street trees and planters",
+  "left": "overgrown vacant land with dense shrubs",
+  "right": "~20F grey stone + blue-grey glass residential towers (2-3 blocks) with landscaped setback",
+  "signs": [
+   {
+    "text": "unclear small white totem at entrance",
+    "side": "right",
+    "ahead_m": 40,
+    "mount": "low totem",
+    "colors": "white"
+   }
+  ],
+  "other": "orange cones at driveway"
+ }
+]

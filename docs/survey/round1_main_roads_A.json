@@ -1,0 +1,1248 @@
+[
+ {
+  "n": 1,
+  "road": "領航北路二段",
+  "xz": "(-1159,628)",
+  "heading": 238,
+  "date": "2024-08",
+  "view_quality": "sharp but small",
+  "camera_lane": "fast lanes (inner)",
+  "median": "left of camera: brick/pebble-clad parapet wall ~2.5 m high with blue-green trim standing in the median (looks like an underpass-ramp / utility structure, same style as at 領航南路一段 (-409,1425)); beyond it trees. Width unclear, est 4-6 m",
+  "slow_sep": "yes, right side: grass island ~3 m with a row of street trees, slow lane beyond",
+  "lanes": "2 fast lanes on camera side + 1 slow lane",
+  "sidewalk": "right: not clearly visible; hedge + trees",
+  "left": "median wall then opposite carriageway, trees; mid-rise behind (unclear)",
+  "right": "residential tower 20F+ (grey/beige) close on the right; cluster of 20-25F residential towers ~300 m ahead",
+  "signs": [],
+  "other": "black truck parked on slow lane ahead"
+ },
+ {
+  "n": 2,
+  "road": "領航北路二段",
+  "xz": "(-1152,615)",
+  "heading": 238,
+  "date": "unclear (pano never fully sharpened)",
+  "view_quality": "blurry",
+  "camera_lane": "slow lane",
+  "median": "not visible from slow lane",
+  "slow_sep": "yes: grass island ~3-4 m with trees on camera's left, separating slow lane from fast lanes",
+  "lanes": "slow lane = 1 lane + kerbside scooter parking bay",
+  "sidewalk": "right: red kerb, clipped hedge ~1 m wide then paved forecourt, orange cones",
+  "left": "grass island, fast lanes, dark low building/trees far left; 15-20F dark-grey residential towers ahead-left",
+  "right": "residential tower 20F+, beige/white stone cladding, deep recessed balconies with dark railings, 2-storey podium with shops",
+  "signs": [
+   {
+    "text": "unreadable green fascia sign (bank/shop) on tower podium 2F",
+    "side": "right",
+    "dist_m": 30,
+    "mount": "fascia above shopfront",
+    "colors": "green/white"
+   },
+   {
+    "text": "green overhead road direction sign on gantry arm",
+    "side": "centre",
+    "dist_m": 40,
+    "mount": "pole arm",
+    "colors": "green/white"
+   }
+  ],
+  "other": "row of parked scooters at kerb on right"
+ },
+ {
+  "n": 3,
+  "road": "領航北路二段",
+  "xz": "(-969,494)",
+  "heading": 222,
+  "date": "2024-08",
+  "view_quality": "sharp",
+  "camera_lane": "fast lanes",
+  "median": "grass island, ~3 m, low grass only near junction, no fence",
+  "slow_sep": "yes both sides: grass island ~3 m (right one grass, few trees) with slow lane outside",
+  "lanes": "2 fast + left-turn lane at junction; 1 slow lane",
+  "sidewalk": "wide grey paved, street trees",
+  "left": "tower under construction wrapped in blue safety net (~25F); beyond junction a row of brown/dark residential towers 22-25F; low shop row with large billboards at the far-left junction corner",
+  "right": "tower under construction with blue net ~25F right at the corner; large trees + sidewalk in foreground",
+  "signs": [
+   {
+    "text": "several large yellow/white advertising billboards (unreadable) at junction corner",
+    "side": "left",
+    "dist_m": 80,
+    "mount": "freestanding frame / wall",
+    "colors": "yellow, white, red"
+   }
+  ],
+  "other": "signalised junction ~60 m ahead with zebra crossings; YouBike/bus stop icon on left"
+ },
+ {
+  "n": 4,
+  "road": "領航北路二段",
+  "xz": "(-828,325)",
+  "heading": 221,
+  "date": "2024-08",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "central median with trees visible beyond fast lanes, grass, ~3 m",
+  "slow_sep": "yes: grass island ~4 m on camera's left with clipped hedge blocks and trees",
+  "lanes": "slow lane 1 lane (~4.5 m); fast 2 lanes",
+  "sidewalk": "right: pink/red kerb line, grey concrete pavers ~5 m, tree pits, YouBike dock with bikes, benches; plaza/park behind",
+  "left": "across road: 5-8F mid-rise shop/office buildings with signboards, residential towers 15-20F behind",
+  "right": "open plaza / park with trees (no building within 60 m)",
+  "signs": [
+   {
+    "text": "shop signs across the road, unreadable",
+    "side": "left",
+    "dist_m": 70,
+    "mount": "fascia",
+    "colors": "mixed"
+   }
+  ],
+  "other": "YouBike station on right sidewalk; minimap label 藍水輕旅"
+ },
+ {
+  "n": 5,
+  "road": "領航北路二段",
+  "xz": "(-739,227)",
+  "heading": 223,
+  "date": "2024-08",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "central median with trees (seen far left), grass ~3 m",
+  "slow_sep": "yes: island ~4 m on camera's left, continuous clipped hedge + grass + trees",
+  "lanes": "slow 1 lane; fast 2 lanes",
+  "sidewalk": "right: red kerb, grey pavers, raised planter beds with large trees; green painted bike-crossing at side road",
+  "left": "across road: residential towers 15-22F, dark grey + beige, with lawn frontage",
+  "right": "school campus: 3-4F orange-brick/terracotta tile buildings with white bands, green chain-link fence, sports courts with green surface",
+  "signs": [],
+  "other": "side road entry on right ~30 m ahead; minimap shows 台灣高鐵探索館 nearby"
+ },
+ {
+  "n": 6,
+  "road": "領航北路一段",
+  "xz": "(-1253,715)",
+  "heading": 45,
+  "date": "2024-08",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "not clearly visible (beyond fast lanes)",
+  "slow_sep": "yes: island ~3 m on camera's left planted with flowering shrubs (pink) + low hedge + trees",
+  "lanes": "slow 1 lane; fast 2 lanes",
+  "sidewalk": "right: red kerb, narrow grass verge with tree, then wide red/brown brick-paver forecourt ~8 m",
+  "left": "across road: wide green open land / park with trees; one residential tower ~25F dark grey with horizontal balcony bands",
+  "right": "2F white shop building with full-height glass shopfronts; green lattice facade panel with big vertical white characters '超有肉' (butcher/hotpot shop); behind it 12-15F grey residential mid-rise",
+  "signs": [
+   {
+    "text": "超有肉 (vertical, white on green lattice panel)",
+    "side": "right",
+    "dist_m": 25,
+    "mount": "vertical facade sign 2 storeys high",
+    "colors": "green/white"
+   },
+   {
+    "text": "red horizontal fascia sign, unreadable",
+    "side": "right",
+    "dist_m": 15,
+    "mount": "fascia above shopfront",
+    "colors": "red/white"
+   }
+  ],
+  "other": "red-white striped utility pole at kerb; junction ~80 m ahead"
+ },
+ {
+  "n": 7,
+  "road": "領航北路一段",
+  "xz": "(-1306,938)",
+  "heading": 170,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "in middle of large junction, on zebra crossing",
+  "median": "narrow grass median ahead (~2-3 m) with small trees; small concrete refuge island with orange bollards + blue keep-right sign at junction on left",
+  "slow_sep": "unclear at junction; grass islands visible ahead on both sides",
+  "lanes": "3 lanes per direction at junction",
+  "sidewalk": "not visible",
+  "left": "park / open land with trees; far: twin residential towers ~25F grey, mid-rise blocks",
+  "right": "large windowless grey box building (exhibition hall / arena type, ~25 m high, light-grey panels with pink dotted band) and beyond it a magenta/red-clad big-box building (~20 m); striped construction barrier along right kerb",
+  "signs": [],
+  "other": "very wide signalised crossroads; overhead power line across right"
+ },
+ {
+  "n": 8,
+  "road": "領航北路一段",
+  "xz": "(-1288,991)",
+  "heading": 353,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "grass island ~4 m, low grass, few small trees, no fence",
+  "slow_sep": "yes right: grass island ~3 m with round shrubs; slow lane beyond (dedicated lanes diagram sign)",
+  "lanes": "2 fast lanes + 1 slow lane",
+  "sidewalk": "right: trees, not clearly visible",
+  "left": "open land with trees; red/white striped construction barriers; residential towers 20-25F in distance",
+  "right": "residential tower ~28F, dark grey with white wavy/rounded balcony bands (distinctive curved balconies), second brown tower behind; large trees at ground level",
+  "signs": [
+   {
+    "text": "green lane-guide diagram sign (junction lane layout)",
+    "side": "right island",
+    "dist_m": 15,
+    "mount": "freestanding on 2 striped poles",
+    "colors": "green/white"
+   },
+   {
+    "text": "large blue advertising billboard, unreadable",
+    "side": "right",
+    "dist_m": 150,
+    "mount": "freestanding billboard",
+    "colors": "blue"
+   }
+  ],
+  "other": "junction ~120 m ahead"
+ },
+ {
+  "n": 9,
+  "road": "領航北路一段",
+  "xz": "(-1264,1195)",
+  "heading": 354,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "grass island ~5 m with trees every ~10 m and low hedge clumps",
+  "slow_sep": "yes right: grass island ~3 m with round clipped shrubs; slow lane + parking beyond",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: grass verge + pavers, young trees",
+  "left": "very large light-grey/white box building (arena / convention hall, ~25-30 m high, blank panel facade) behind tree row",
+  "right": "modern 4-5F commercial building, dark-grey metal + full glass curtain wall, flat roof with terrace railing; next to it a light-grey metal-clad box volume",
+  "signs": [],
+  "other": "residential towers 20-30F at ~400 m ahead; minimap labels 樂天桃園棒球場 / 桃園體育園區"
+ },
+ {
+  "n": 10,
+  "road": "領航北路一段",
+  "xz": "(-1225,1364)",
+  "heading": 323,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane (no separate slow lane here)",
+  "median": "wide lawn median ~8-10 m, grass with low hedge on far edge, striped pole",
+  "slow_sep": "none on right side",
+  "lanes": "2 lanes",
+  "sidewalk": "right: red kerb, grey concrete pavers ~4 m, double row of young trees with stakes, grass strip",
+  "left": "baseball stadium (樂天桃園棒球場): grey concrete triangular grandstand + tall floodlight masts, ~150 m away across median",
+  "right": "tower base with colourful sales hoardings/banners at ground floor behind trees (residential tower 20F+)",
+  "signs": [
+   {
+    "text": "blue round mandatory signs on lamp post",
+    "side": "right",
+    "dist_m": 40,
+    "mount": "pole",
+    "colors": "blue"
+   }
+  ],
+  "other": "ahead ~250 m: magenta-red box building and a white building with perforated circle-pattern facade"
+ },
+ {
+  "n": 11,
+  "road": "領航北路四段",
+  "xz": "(91,-766)",
+  "heading": 5,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "central median with clipped hedge visible beyond fast lanes, ~3 m",
+  "slow_sep": "yes: grass island ~3 m on camera's left with trees (bare/pink-leaf), yellow kerb markers",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: orange kerb line, wide grey paver plaza ~10 m (two-tone grey pattern), few trees",
+  "left": "across road: park / low green (橫山書法藝術館 park), no tall buildings",
+  "right": "residential complex 10-12F, beige stone-look cladding, neo-classical style with cornices, balustrade balconies, 2-storey grand entrance portico with columns; second similar block behind",
+  "signs": [
+   {
+    "text": "small colourful notice board on striped pole",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "pole",
+    "colors": "green/yellow"
+   }
+  ],
+  "other": "minimap: 橫山書法藝術館"
+ },
+ {
+  "n": 12,
+  "road": "領航北路四段",
+  "xz": "(259,-1097)",
+  "heading": 41,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane, approaching junction",
+  "median": "grass, ~3 m, refuge with bollards at junction",
+  "slow_sep": "yes: grass island ~4 m on camera's left, bare grass",
+  "lanes": "slow 1; fast 2 + turn lane",
+  "sidewalk": "right: red kerb, grey pavers ~4 m, trees, utility cabinets",
+  "left": "across road: white metal construction hoarding along empty lots / construction, low trees",
+  "right": "modern 5F office/commercial building, dark-grey panels with orange accent frames, large glazing; orange hoarding wall at its base; parked white car",
+  "signs": [],
+  "other": "signalised junction 30 m ahead with mast-arm lights; minimap: 桃園陽光劇場, 領航站 (Airport MRT A17)"
+ },
+ {
+  "n": 13,
+  "road": "領航北路四段",
+  "xz": "(338,-1211)",
+  "heading": 222,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "grass island ~3 m with trees (trunks, sparse crowns)",
+  "slow_sep": "yes right: island ~3 m with shrubs, partly dug-up soil; slow lane beyond",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: narrow, against hoarding",
+  "left": "across road: low dark building with perforated dark metal screen facade (~3F, cultural venue style) behind lawn",
+  "right": "white corrugated metal hoarding ~2.5 m (empty lot / site), older 2-3F houses behind, power line",
+  "signs": [
+   {
+    "text": "green overhead road direction sign",
+    "side": "centre",
+    "dist_m": 120,
+    "mount": "gantry",
+    "colors": "green"
+   }
+  ],
+  "other": "orange traffic cones on right slow lane; minimap: 桃園陽光劇場"
+ },
+ {
+  "n": 14,
+  "road": "領航北路四段",
+  "xz": "(859,-933)",
+  "heading": 132,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "grass median with striped pole, ~3 m",
+  "slow_sep": "yes: grass island ~3 m on camera's left with young staked trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: red kerb, grey pavers, planter boxes, trees",
+  "left": "across: low buildings, trees, parked truck",
+  "right": "small roadside shrine/stall structures and old low houses under big trees; yellow notice boards",
+  "signs": [
+   {
+    "text": "yellow board with black/red text (unreadable)",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "freestanding A-board",
+    "colors": "yellow/black"
+   }
+  ],
+  "other": "Airport MRT elevated viaduct crosses the road ~100 m ahead: steel/concrete girder ~10-12 m high with continuous transparent/grey noise barriers and teal-green girder face"
+ },
+ {
+  "n": 15,
+  "road": "領航北路四段",
+  "xz": "(870,-960)",
+  "heading": 313,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "with trees, beyond fast lanes",
+  "slow_sep": "yes: island ~2.5-3 m on camera's left, continuous clipped hedge ~0.8 m high",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: stone-edged raised planters with large mature trees, hedge, grey pavers ~4 m",
+  "left": "across road: residential blocks 12-14F, beige/brown, classical style with balconies",
+  "right": "school grounds (大園國際高中) behind hedge and trees; no building close to road",
+  "signs": [],
+  "other": "manhole pattern in fast lane"
+ },
+ {
+  "n": 16,
+  "road": "領航南路一段",
+  "xz": "(-1072,1449)",
+  "heading": 90,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane",
+  "median": "grass island with trees + hedge (seen left), ~4 m",
+  "slow_sep": "here only painted hatching with orange flexible bollards on camera's left (start of slow-lane separator)",
+  "lanes": "2 fast + 1 outer",
+  "sidewalk": "right: red kerb, narrow pavers, large mature trees",
+  "left": "across: residential towers 20-25F grey/dark, podium with trees",
+  "right": "empty lot overgrown with grass and shrubs; white 4-5F buildings ~150 m away",
+  "signs": [
+   {
+    "text": "green road direction sign",
+    "side": "left",
+    "dist_m": 60,
+    "mount": "pole arm",
+    "colors": "green"
+   }
+  ],
+  "other": "minimap: 樂天桃園棒球場 to the north-west"
+ },
+ {
+  "n": 17,
+  "road": "領航南路一段",
+  "xz": "(-714,1450)",
+  "heading": 90,
+  "date": "2019-08 (user-contributed photo sphere, OLD imagery)",
+  "view_quality": "sharp but outdated",
+  "camera_lane": "slow lane (motorcycle)",
+  "median": "n/a",
+  "slow_sep": "yes: grass island ~3 m on camera's left with trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: pavers with pink stone benches, trees",
+  "left": "across: white residential tower ~15F",
+  "right": "(2019) empty lot with large yellow billboards on steel frames, text approx '阿甘…薑母鴨/羊肉爐' (red on yellow); low shops with blue sign and pole signs further on",
+  "signs": [
+   {
+    "text": "阿甘… (restaurant billboard, partly legible)",
+    "side": "right",
+    "dist_m": 20,
+    "mount": "billboard on steel scaffold frame, ~6 m high",
+    "colors": "yellow/red"
+   }
+  ],
+  "other": "imagery is 2019, likely changed since"
+ },
+ {
+  "n": 18,
+  "road": "領航南路一段",
+  "xz": "(-851,1432)",
+  "heading": 270,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "grass island ~4 m with trees and hedge blocks",
+  "slow_sep": "yes right: island ~3 m with continuous clipped hedge + large trees; slow lane with kerbside parked cars",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: trees, pavers",
+  "left": "across: trees, low buildings",
+  "right": "tower podium (grey/white) behind trees; beige residential tower ~20F ahead",
+  "signs": [
+   {
+    "text": "green overhead direction signs",
+    "side": "centre",
+    "dist_m": 120,
+    "mount": "gantry",
+    "colors": "green"
+   }
+  ],
+  "other": "road is Provincial Highway 台31"
+ },
+ {
+  "n": 19,
+  "road": "領航南路一段",
+  "xz": "(-510,1450)",
+  "heading": 90,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "n/a",
+  "slow_sep": "yes: island ~3 m on camera's left with hedge + big canopy trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: red kerb, pavers, big trees forming closed canopy over slow lane",
+  "left": "across: trees, white wall",
+  "right": "white corrugated metal construction hoarding ~3 m high, long; beige mid-rise ~10F behind",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 20,
+  "road": "領航南路一段",
+  "xz": "(-409,1425)",
+  "heading": 69,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "median contains a brick/pebble-clad parapet wall ~3 m high with blue-green trim and a grey steel cabinet labelled 'MP 3' (underpass ramp / utility structure in the median), then tapering to grass with trees",
+  "slow_sep": "yes right: island ~3 m with clipped hedge and trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: trees",
+  "left": "opposite carriageway, metal fence, white low building",
+  "right": "surface car park full of cars behind hedge and trees",
+  "signs": [
+   {
+    "text": "MP 3 (stencil on cabinet)",
+    "side": "left median",
+    "dist_m": 8,
+    "mount": "cabinet",
+    "colors": "grey"
+   }
+  ],
+  "other": "junction ~120 m ahead"
+ },
+ {
+  "n": 21,
+  "road": "領航南路二段",
+  "xz": "(170,825)",
+  "heading": 223,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "raised concrete kerb with decorative grey metal railing (repeating arch/fan pattern, ~1 m high) + grass strip ~2-3 m; trees further along",
+  "slow_sep": "yes right: island ~3 m, continuous clipped hedge ~0.8 m + trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: beyond slow lane, trees",
+  "left": "across: open lawn/plaza, grey office/hotel tower ~15F far left",
+  "right": "surface car park, low 1-2F commercial building with red fascia sign, white delivery truck; white/beige residential tower ~22F with brown vertical stripes behind",
+  "signs": [
+   {
+    "text": "red fascia sign beginning 'MO…' (unreadable)",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "fascia on low building",
+    "colors": "red/white"
+   }
+  ],
+  "other": "near 高鐵桃園站 / 青埔 area; road is 台31"
+ },
+ {
+  "n": 22,
+  "road": "領航南路二段",
+  "xz": "(166,842)",
+  "heading": 43,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "same decorative grey arch-pattern metal railing on concrete base, with hedge behind, ~3 m",
+  "slow_sep": "yes right: hedge island ~3 m with trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: trees",
+  "left": "across: cluster of 25-30F residential towers, light grey/white with vertical fins; yellow billboard at ground; white low wall",
+  "right": "residential tower ~20F beige/brown with shop podium (pink/magenta shop signs at ground floor)",
+  "signs": [
+   {
+    "text": "yellow billboard, unreadable",
+    "side": "left",
+    "dist_m": 80,
+    "mount": "freestanding",
+    "colors": "yellow"
+   },
+   {
+    "text": "pink/magenta shop fascia, unreadable",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "fascia",
+    "colors": "pink"
+   }
+  ],
+  "other": "green garbage truck on slow lane"
+ },
+ {
+  "n": 23,
+  "road": "領航南路二段",
+  "xz": "(28,992)",
+  "heading": 43,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "decorative grey arch-pattern railing on concrete base + grass, ~3 m, trees",
+  "slow_sep": "yes right: island ~3 m grass + low shrubs + trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: red/yellow striped barrier, pavers",
+  "left": "across: residential tower ~22F brown/grey; more towers 25F ahead",
+  "right": "empty lot with grass enclosed by low post fence; towers beyond",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 24,
+  "road": "領航南路二段",
+  "xz": "(-81,1112)",
+  "heading": 42,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "grass ~4 m with round hedge clumps; railing section starts further ahead",
+  "slow_sep": "yes right: grass island ~4 m with round clipped shrubs and trees",
+  "lanes": "2 fast + left-turn lane; 1 slow",
+  "sidewalk": "right: stone benches, pavers",
+  "left": "across: blue construction hoarding, low 2-4F shop row with signboards, towers 20-25F behind",
+  "right": "empty grass lot; large empty steel billboard frame ~12 m high; dark-grey residential tower ~15F at far right",
+  "signs": [
+   {
+    "text": "shop-row signs incl. red/yellow boards, unreadable",
+    "side": "left",
+    "dist_m": 120,
+    "mount": "fascia / rooftop",
+    "colors": "red/yellow"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 25,
+  "road": "領航南路二段",
+  "xz": "(-223,1266)",
+  "heading": 43,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "grass ~3 m with clipped hedge and trees",
+  "slow_sep": "yes right: island ~3 m continuous clipped hedge + trees",
+  "lanes": "2 fast + left-turn; 1 slow",
+  "sidewalk": "right: trees",
+  "left": "across: residential tower ~18F brown/beige with balconies, tree-lined",
+  "right": "park with lawn and mature trees (no buildings)",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 26,
+  "road": "領航南路三段",
+  "xz": "(729,44)",
+  "heading": 188,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane at junction",
+  "median": "grass ~3 m, low, yellow-black kerb nose at junction",
+  "slow_sep": "yes right: grass island ~3 m; slow lane beyond",
+  "lanes": "2 fast + left-turn; 1 slow",
+  "sidewalk": "right: wide plaza paving",
+  "left": "across: continuous row of residential towers 20-25F, beige/brown stone with dark balconies; ground-floor convenience store (FamilyMart-style blue/green fascia) at near-left corner",
+  "right": "blue glass curtain-wall office tower ~20F; next to it white/grey residential tower ~25F with rounded balcony slabs; 2-storey glazed podium",
+  "signs": [
+   {
+    "text": "FamilyMart-style fascia (blue/green/white)",
+    "side": "left",
+    "dist_m": 35,
+    "mount": "fascia above shopfront",
+    "colors": "blue/green/white"
+   },
+   {
+    "text": "dark-blue wall banner starting 'A…' with numbers '90…' (sales ad)",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "wall banner on tower 3-5F",
+    "colors": "navy/white"
+   },
+   {
+    "text": "blue totem sign at tower forecourt",
+    "side": "right",
+    "dist_m": 70,
+    "mount": "totem",
+    "colors": "blue"
+   }
+  ],
+  "other": "signalised junction 40 m ahead"
+ },
+ {
+  "n": 27,
+  "road": "領航南路三段",
+  "xz": "(734,186)",
+  "heading": 15,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "n/a",
+  "slow_sep": "yes: island ~3-4 m on camera's left with dense clipped hedge ~1 m and big trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: red kerb, grey pavers ~5 m, planting beds, benches, large trees",
+  "left": "across: white low/mid-rise building",
+  "right": "residential towers 20F+, beige stone base with 2-storey lobby, landscaped forecourt",
+  "signs": [],
+  "other": "#356"
+ },
+ {
+  "n": 28,
+  "road": "領航南路三段",
+  "xz": "(567,378)",
+  "heading": 222,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "contains a teal/blue-green steel hoarding enclosure (works compound) in the median area",
+  "slow_sep": "yes: grass island ~3 m on camera's left with trees",
+  "lanes": "slow 1; fast 2-3 with yellow painted bus/stop boxes",
+  "sidewalk": "right: red kerb, pavers, pink granite benches, trees",
+  "left": "across: trees, towers 20F+ in distance",
+  "right": "long construction hoarding ~3 m high printed with grey-teal mural (whale, city skyline, aircraft); site behind",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 29,
+  "road": "領航南路三段",
+  "xz": "(555,418)",
+  "heading": 42,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "clipped hedge ~3 m with trees; teal steel hoarding box (works) in median ~30 m ahead",
+  "slow_sep": "yes right: hedge island ~3 m with trees",
+  "lanes": "2 fast + left-turn; 1 slow",
+  "sidewalk": "right: trees, forecourt",
+  "left": "across: residential towers 20F+ brown",
+  "right": "residential towers ~25F dark grey/white with balconies; podium shop with teal fascia sign",
+  "signs": [
+   {
+    "text": "teal fascia sign, unreadable",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "fascia above shopfront",
+    "colors": "teal/white"
+   }
+  ],
+  "other": "junction ~100 m ahead"
+ },
+ {
+  "n": 30,
+  "road": "領航南路三段",
+  "xz": "(291,707)",
+  "heading": 43,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "clipped hedge ~3 m with trees",
+  "slow_sep": "yes right: hedge+grass island ~3 m with trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: wide, trees",
+  "left": "across: residential towers ~25F grey with parked cars at kerb",
+  "right": "residential blocks ~15F, pinkish-brown tile with white bands",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 31,
+  "road": "領航南路四段",
+  "xz": "(1016,-791)",
+  "heading": 145,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "n/a",
+  "slow_sep": "yes: island ~3 m on camera's left, hedge + grass + large trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: red kerb, grass verge, pavers, large trees and palms",
+  "left": "across: park / trees, dark low building far",
+  "right": "3-4F grey townhouses/villas with palms, then a tall blank light-grey wall (warehouse/factory-like box ~15 m)",
+  "signs": [],
+  "other": "#301; minimap 五塊厝"
+ },
+ {
+  "n": 32,
+  "road": "領航南路四段",
+  "xz": "(1097,-633)",
+  "heading": 8,
+  "date": "2024-08",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "n/a",
+  "slow_sep": "yes: island ~3 m on camera's left with yellow-green shrubs, hedge and trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: pink kerb, pavers, benches, lamp posts, double row of trees",
+  "left": "across: trees, mid-rise far",
+  "right": "park / open green land, no buildings",
+  "signs": [],
+  "other": ""
+ },
+ {
+  "n": 33,
+  "road": "領航南路四段",
+  "xz": "(930,-422)",
+  "heading": 223,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "hedge + shrubs ~4 m with big trees",
+  "slow_sep": "yes right: hedge island ~3 m with big trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: plaza with benches",
+  "left": "across: 3-4F brick-red townhouses with white frames",
+  "right": "mid-rise residential ~10F beige with ground-floor plaza",
+  "signs": [],
+  "other": "dense tree canopy"
+ },
+ {
+  "n": 34,
+  "road": "領航南路四段",
+  "xz": "(865,-329)",
+  "heading": 43,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "fast lane",
+  "median": "hedge ~4 m (two-tone green/yellow shrubs) with big trees",
+  "slow_sep": "yes right: hedge island ~3 m with trees",
+  "lanes": "2 fast + 1 slow",
+  "sidewalk": "right: trees",
+  "left": "across: 4-5F brick-red townhouse/low-rise row",
+  "right": "residential towers ~15F light grey/white; low stone entrance wall with lettering beginning 'AI…'",
+  "signs": [
+   {
+    "text": "community name lettering on low wall (starts 'AI…', unreadable)",
+    "side": "right",
+    "dist_m": 40,
+    "mount": "low wall",
+    "colors": "grey/dark"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 35,
+  "road": "領航南路四段",
+  "xz": "(794,-202)",
+  "heading": 9,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "slow lane",
+  "median": "n/a",
+  "slow_sep": "yes: island ~4 m on camera's left with hedge and large trees",
+  "lanes": "slow 1; fast 2",
+  "sidewalk": "right: red kerb, pavers, clipped hedge, large trees",
+  "left": "across: white low building, parked cars",
+  "right": "park-like plot behind hedge with a low red-tile-roof pavilion",
+  "signs": [],
+  "other": "#164; closed tree canopy"
+ },
+ {
+  "n": 36,
+  "road": "高鐵北路一段",
+  "xz": "(350,-275)",
+  "heading": 234,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "2-lane carriageway beside viaduct",
+  "median": "Airport MRT elevated viaduct runs along the road in the central strip (here to camera's right): concrete box girder ~10-12 m up on single rectangular concrete piers ~2.5 m wide, pier spacing ~30 m, in a hedge-planted island ~5 m",
+  "slow_sep": "none seen",
+  "lanes": "2",
+  "sidewalk": "left: no sidewalk, grass kerb directly",
+  "left": "wide open lawn with young staked conifers (park / undeveloped parcel); dark low-rise building ~200 m away",
+  "right": "under-viaduct island with hedge, then other carriageway, trees/park",
+  "signs": [],
+  "other": "minimap: Xpark, 華泰名品城"
+ },
+ {
+  "n": 37,
+  "road": "高鐵北路一段",
+  "xz": "(164,-180)",
+  "heading": 238,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "wide carriageway with hatched area",
+  "median": "viaduct overhead on camera's left on single piers standing in a low hedge island ~4 m",
+  "slow_sep": "none; grass traffic island on right with no-entry signs and scooter parking",
+  "lanes": "3",
+  "sidewalk": "right: beyond grass island",
+  "left": "beyond viaduct: grey low concrete building (station building) with trees and hedge",
+  "right": "lawn, scooter parking; white 8-10F building (hotel-like) and white low commercial building ~150 m",
+  "signs": [
+   {
+    "text": "no-entry / no-left-turn round signs on striped poles",
+    "side": "right island",
+    "dist_m": 15,
+    "mount": "pole",
+    "colors": "red/white"
+   }
+  ],
+  "other": "minimap: 華泰名品城"
+ },
+ {
+  "n": 38,
+  "road": "高鐵北路一段",
+  "xz": "(238,-107)",
+  "heading": 130,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "centre of wide road",
+  "median": "low concrete kerb island ~2 m on left with grass",
+  "slow_sep": "none",
+  "lanes": "3-4 per direction with turn arrows, yellow box junction",
+  "sidewalk": "right: red kerb, hedge",
+  "left": "long row of parked scooters under a tree row (scooter parking lot), park behind",
+  "right": "4F orange-brick building (station/school type) with hedge; side-road entry with white kiosk",
+  "signs": [],
+  "other": "blue bus ahead; towers 20F+ at 400 m"
+ },
+ {
+  "n": 39,
+  "road": "高鐵北路一段",
+  "xz": "(-18,3)",
+  "heading": 221,
+  "date": "2019-10",
+  "view_quality": "FAILED for street survey: Google snapped to an indoor panorama on the Airport MRT A18 高鐵桃園站 platform (3F)",
+  "camera_lane": "n/a",
+  "median": "unclear",
+  "slow_sep": "unclear",
+  "lanes": "unclear",
+  "sidewalk": "unclear",
+  "left": "n/a",
+  "right": "n/a",
+  "signs": [
+   {
+    "text": "往大廳 To Concourse (blue platform sign)",
+    "side": "centre",
+    "dist_m": 5,
+    "mount": "hanging",
+    "colors": "blue/white"
+   }
+  ],
+  "other": "confirms the elevated A18 station sits directly above this point: glass-walled platform with platform screen doors, purple columns, steel roof"
+ },
+ {
+  "n": 40,
+  "road": "高鐵北路一段",
+  "xz": "(-127,125)",
+  "heading": 222,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane",
+  "median": "Airport MRT viaduct overhead on camera's left: box girder on single piers in grass/hedge island ~6 m with striped poles",
+  "slow_sep": "none",
+  "lanes": "3",
+  "sidewalk": "right: red kerb with motorcycle parking bay, clipped hedge, pavers, very large trees",
+  "left": "beyond viaduct: blue-glass office/commercial buildings ~10-15F",
+  "right": "park lawn with staked trees; white residential towers ~25F at 200 m ahead",
+  "signs": [
+   {
+    "text": "grey vertical parking/info sign board",
+    "side": "right",
+    "dist_m": 15,
+    "mount": "pole",
+    "colors": "grey"
+   }
+  ],
+  "other": "#5; minimap: 台灣高鐵探索館"
+ },
+ {
+  "n": 41,
+  "road": "高鐵北路二段",
+  "xz": "(846,-823)",
+  "heading": 223,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "single wide lane beside viaduct",
+  "median": "Airport MRT viaduct on camera's left: box girder ~10 m up on single piers in hedge island ~4 m",
+  "slow_sep": "none",
+  "lanes": "1-2",
+  "sidewalk": "right: red kerb, forecourt parking",
+  "left": "under viaduct hedge, other carriageway, trees",
+  "right": "3-4F older shop-houses (beige/brown tile, pitched roof) completely covered by red billboards for pawn shop 成功當舖; car park in front; next building also red billboard '成功當舖'",
+  "signs": [
+   {
+    "text": "成功 / 成功當舖 (汽機車借款, tel [電話略], '250')",
+    "side": "right",
+    "dist_m": 35,
+    "mount": "full-facade wall billboard 2F-4F + roof-edge board + vertical blade",
+    "colors": "red background, white/yellow text"
+   },
+   {
+    "text": "成功當舖 long horizontal board",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "wall billboard on next building",
+    "colors": "red/white"
+   }
+  ],
+  "other": "side-street zebra crossing on right"
+ },
+ {
+  "n": 42,
+  "road": "高鐵北路二段",
+  "xz": "(669,-631)",
+  "heading": 223,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "lane beside viaduct",
+  "median": "viaduct on camera's left on single piers in hedge island ~4 m with clipped hedge",
+  "slow_sep": "none",
+  "lanes": "1-2",
+  "sidewalk": "right: red kerb, narrow",
+  "left": "beyond viaduct: long grey low wall/building, 10-14F beige residential blocks behind",
+  "right": "side street with angled parked cars, green chain-link fence with hedge (park/school ground), large trees",
+  "signs": [
+   {
+    "text": "blue round keep-direction sign, red no-entry signs",
+    "side": "both",
+    "dist_m": 20,
+    "mount": "pole",
+    "colors": "blue / red"
+   }
+  ],
+  "other": "minimap: 橫山書法藝術公園"
+ },
+ {
+  "n": 43,
+  "road": "高鐵北路二段",
+  "xz": "(921,-808)",
+  "heading": 43,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "2-lane carriageway",
+  "median": "on camera's left: lawn strip ~10 m with trees; the Airport MRT viaduct has diverged ~40 m to the left here (elevated, with catenary-like poles on top)",
+  "slow_sep": "none",
+  "lanes": "2",
+  "sidewalk": "right: red kerb, clipped hedge, pavers, very large rain trees shading the road",
+  "left": "lawn, viaduct, low buildings beyond",
+  "right": "surface car park behind grey metal panel fence; grey 2-3F building",
+  "signs": [],
+  "other": "#186; minimap 大園國際高中"
+ },
+ {
+  "n": 44,
+  "road": "高鐵北路二段",
+  "xz": "(561,-494)",
+  "heading": 223,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "2-lane carriageway",
+  "median": "Airport MRT viaduct on camera's right: concrete box girder ~12 m up on single flared piers standing in a hedge/tree island ~5 m",
+  "slow_sep": "none",
+  "lanes": "2 (+1 beyond)",
+  "sidewalk": "left: none, grass verge ~8 m with shrubs then chain-link fence",
+  "left": "fenced empty lot; grey 12-15F residential blocks ~150 m away",
+  "right": "beyond viaduct: trees, blue-clad buildings",
+  "signs": [],
+  "other": "#103; lamp posts on left verge"
+ },
+ {
+  "n": 45,
+  "road": "高鐵北路二段",
+  "xz": "(489,-342)",
+  "heading": 43,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "wide carriageway approaching junction",
+  "median": "left: grass verge + chain-link fence around empty land; viaduct ~50 m to the left",
+  "slow_sep": "none",
+  "lanes": "3 with turn arrows",
+  "sidewalk": "right: red kerb, clipped hedge blocks, grass, pavers, large trees",
+  "left": "fenced grass lot, viaduct, white mid-rise ~12F beyond",
+  "right": "5-6F dark-grey commercial/office building with glazed ground floor and a colourful mural/graphic band at 2F; delivery truck",
+  "signs": [
+   {
+    "text": "white totem with green round logo (unreadable)",
+    "side": "right",
+    "dist_m": 45,
+    "mount": "totem ~4 m",
+    "colors": "white/green"
+   },
+   {
+    "text": "LED variable message sign",
+    "side": "centre",
+    "dist_m": 70,
+    "mount": "overhead gantry arm",
+    "colors": "black/green"
+   }
+  ],
+  "other": "#2; minimap Xpark"
+ },
+ {
+  "n": 46,
+  "road": "高鐵北路三段",
+  "xz": "(1544,-1553)",
+  "heading": 221,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane (road labelled 高鐵桃園站聯絡道)",
+  "median": "elevated rail viaduct on camera's left (box girder ~10 m, big hammerhead piers, poles on deck); under it a low concrete barrier/kerb strip, no planting",
+  "slow_sep": "none",
+  "lanes": "2 + hatched chevron area",
+  "sidewalk": "none",
+  "left": "viaduct, low houses and trees beyond",
+  "right": "continuous white corrugated-metal hoarding ~3 m with red warning lamps on top; open farmland/trees behind",
+  "signs": [
+   {
+    "text": "green direction sign",
+    "side": "centre",
+    "dist_m": 120,
+    "mount": "pole arm",
+    "colors": "green"
+   }
+  ],
+  "other": "rural edge of district; overhead power lines"
+ },
+ {
+  "n": 47,
+  "road": "高鐵北路三段",
+  "xz": "(1397,-1394)",
+  "heading": 222,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane",
+  "median": "viaduct on left on massive hammerhead/portal piers; low concrete barrier strip",
+  "slow_sep": "none",
+  "lanes": "2 + hatched area",
+  "sidewalk": "none",
+  "left": "viaduct, opposite carriageway",
+  "right": "white metal hoarding ~2.5 m, orange excavator working behind, open land, trees",
+  "signs": [],
+  "other": "tall lamp mast on right"
+ },
+ {
+  "n": 48,
+  "road": "高鐵北路三段",
+  "xz": "(1388,-1330)",
+  "heading": 44,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane",
+  "median": "viaduct on left; low concrete barrier wall (pinkish) between carriageways",
+  "slow_sep": "none",
+  "lanes": "2 + hatched area",
+  "sidewalk": "none; white edge line then low concrete wall",
+  "left": "viaduct, white wall, trees",
+  "right": "low grey block wall decorated with colourful mosaic/tile panels, old 1-2F houses and big trees behind, steel lattice tower",
+  "signs": [
+   {
+    "text": "…桃園交流道 (vertical white characters on black/red banner)",
+    "side": "right",
+    "dist_m": 10,
+    "mount": "huge vertical banner on steel scaffold ~15 m high",
+    "colors": "black/red/white"
+   }
+  ],
+  "other": ""
+ },
+ {
+  "n": 49,
+  "road": "高鐵北路三段",
+  "xz": "(1048,-1013)",
+  "heading": 224,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "on a road bridge/overpass section (expansion joint visible), 台31",
+  "median": "left: concrete parapet with galvanised guardrail, shrubs; elevated rail viaduct higher up on the left",
+  "slow_sep": "none",
+  "lanes": "2",
+  "sidewalk": "none",
+  "left": "viaduct girder, vegetation",
+  "right": "concrete parapet with rail; white 2-3F factory buildings with sawtooth/vented roofs and a white water tower",
+  "signs": [],
+  "other": "#45; road rises here"
+ },
+ {
+  "n": 50,
+  "road": "高鐵北路三段",
+  "xz": "(955,-928)",
+  "heading": 229,
+  "date": "2026-03",
+  "view_quality": "sharp",
+  "camera_lane": "at junction stop line",
+  "median": "left: grass island ~5 m with yellow/black striped kerb nose and a very large tree; viaduct further left",
+  "slow_sep": "none",
+  "lanes": "3",
+  "sidewalk": "right: hedge, pavers, trees",
+  "left": "viaduct on piers, parking lot, low white buildings",
+  "right": "hedge and trees; blue bus-stop/parking signs",
+  "signs": [
+   {
+    "text": "green direction signs + blue info boards",
+    "side": "right",
+    "dist_m": 60,
+    "mount": "poles",
+    "colors": "green/blue"
+   }
+  ],
+  "other": "ahead ~80 m: curved elevated Airport MRT viaduct crossing the junction, fitted with a semi-enclosed transparent noise-barrier canopy on steel ribs; 12F beige residential blocks with red roofs behind it"
+ },
+ {
+  "n": 51,
+  "road": "高鐵南路一段",
+  "xz": "(-219,270)",
+  "heading": 183,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "2-lane carriageway",
+  "median": "Airport MRT viaduct on camera's left: box girder ~12 m on single rectangular piers in an island ~5 m with clipped hedge",
+  "slow_sep": "none",
+  "lanes": "2 + kerbside motorcycle parking bay on right",
+  "sidewalk": "right: pavers, big trees, scooters parked in a row",
+  "left": "beyond viaduct: park lawn with trees; blue glass office towers 20-25F behind",
+  "right": "neo-classical beige stone building (10F+) with columns at base; dark-grey tower ~15F further",
+  "signs": [],
+  "other": "#60; minimap 台灣高鐵探索館"
+ },
+ {
+  "n": 52,
+  "road": "高鐵南路一段",
+  "xz": "(-241,396)",
+  "heading": 202,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "2-lane carriageway between two islands",
+  "median": "viaduct on camera's right on twin-column portal piers, in island ~3 m with clipped hedge and yellow reflective kerb blocks",
+  "slow_sep": "yes on camera's left: grass island ~5 m with hedge clumps and yellow/black chevron sign at its nose; service/slow lane with parked cars beyond",
+  "lanes": "2 + slow lane",
+  "sidewalk": "left side beyond slow lane: trees",
+  "left": "dark-grey residential/hotel towers 18-22F with strong horizontal balcony slabs and dark glass podium; more towers behind",
+  "right": "viaduct, trees",
+  "signs": [
+   {
+    "text": "chevron hazard board",
+    "side": "left",
+    "dist_m": 8,
+    "mount": "striped pole",
+    "colors": "yellow/black"
+   }
+  ],
+  "other": "#56; minimap 藍水輕旅"
+ },
+ {
+  "n": 53,
+  "road": "高鐵南路一段",
+  "xz": "(-195,415)",
+  "heading": 66,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "2-lane road",
+  "median": "left: grass verge/median ~4 m with yellow kerb reflectors and shrubs; wide open lawn (station-front green) beyond",
+  "slow_sep": "none",
+  "lanes": "2 + kerbside motorcycle parking on right",
+  "sidewalk": "right: pavers, large trees, long row of parked scooters",
+  "left": "open lawn, HSR/MRT station structures low in the distance",
+  "right": "construction hoarding ~3 m printed with landmark mural (London-style) + developer lettering/phone; blue-glass building under construction behind",
+  "signs": [
+   {
+    "text": "developer name + phone on hoarding (unreadable, '…[電話略]'-like)",
+    "side": "right",
+    "dist_m": 30,
+    "mount": "printed hoarding",
+    "colors": "white/navy"
+   }
+  ],
+  "other": "#53"
+ },
+ {
+  "n": 54,
+  "road": "高鐵南路一段",
+  "xz": "(-318,490)",
+  "heading": 223,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "centre lane",
+  "median": "viaduct on camera's right on single piers, hedge island ~3 m",
+  "slow_sep": "yes on camera's left: grass island ~5 m with clipped hedge; slow/parking lane with cars beyond",
+  "lanes": "3 + slow lane",
+  "sidewalk": "left beyond slow lane: trees",
+  "left": "residential towers ~20F dark grey/black with glass 2-storey podium",
+  "right": "viaduct, tree row, towers beyond",
+  "signs": [],
+  "other": "#96"
+ },
+ {
+  "n": 55,
+  "road": "高鐵南路一段",
+  "xz": "(-350,556)",
+  "heading": 42,
+  "date": "2026-04",
+  "view_quality": "sharp",
+  "camera_lane": "outer lane",
+  "median": "left: grass island ~5 m with shrubs; Airport MRT viaduct on twin-column portal piers beyond it",
+  "slow_sep": "none on right",
+  "lanes": "3",
+  "sidewalk": "right: very wide grey paved forecourt with planters, trees, scooter parking",
+  "left": "viaduct, towers 20F beyond",
+  "right": "7-8F brown brick-tile building with white horizontal bands, balconies, shop podium; real-estate office signs at upper corners; tower under construction with blue safety net + crane behind; palms",
+  "signs": [
+   {
+    "text": "…不動產 (white text on dark board, x2)",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "rooftop-edge boards at 7F corners",
+    "colors": "dark green/white"
+   },
+   {
+    "text": "shop fascias at ground floor, unreadable",
+    "side": "right",
+    "dist_m": 50,
+    "mount": "fascia above shopfront",
+    "colors": "white"
+   }
+  ],
+  "other": "#137"
+ }
+]

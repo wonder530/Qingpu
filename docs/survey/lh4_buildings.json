@@ -1,0 +1,2074 @@
+[
+ {
+  "line": 1,
+  "xz": "(912,-895)",
+  "heading": 221,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "note": "junction under the curving airport-MRT viaduct; no building on this side within 90 m",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "centre to right edge, curving overhead",
+    "distance": "8-15",
+    "frontage": "whole view",
+    "depth": "~10 (deck width)",
+    "storeys": "deck soffit ~9-10 m above road, noise barrier on top to ~14 m",
+    "height_note": "pale green/teal concrete box girder on wide pale-green piers, glass/purple-striped noise barrier",
+    "count": 1,
+    "wall": "pale green concrete",
+    "facade": "n/a",
+    "podium": "hedge strip at pier base",
+    "signs": "P parking sign and 40 speed sign on pole under viaduct"
+   },
+   {
+    "kind": "park",
+    "bearing": "10-50° left",
+    "distance": "25",
+    "frontage": ">80",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "mature trees ~8 m, lawn",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "factory or depot",
+    "bearing": "20-40° right, behind viaduct",
+    "distance": "~70",
+    "frontage": "~40",
+    "depth": "unclear",
+    "storeys": "2 (approx 8-9 m)",
+    "height_note": "low beige/grey box sheds behind hoarding with advertising boards",
+    "count": 1,
+    "wall": "beige metal/concrete panel",
+    "facade": "blank",
+    "podium": "hoarding with billboards",
+    "signs": "illegible billboards"
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "xz": "(912,-895)",
+  "heading": 41,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "note": "view is across a wide junction; the OSM building is the big depot/factory building well back",
+  "things": [
+   {
+    "kind": "factory or depot",
+    "bearing": "10-35° left",
+    "distance": "~90-100",
+    "frontage": "~90 visible",
+    "depth": "unclear (large)",
+    "storeys": "4 (approx 16-18 m)",
+    "height_note": "long horizontal block, flat roof",
+    "count": 1,
+    "wall": "light grey-blue metal panel / white",
+    "facade": "regular vertical strip windows in bands, horizontal ribbing",
+    "podium": "perimeter wall with hedge and trees",
+    "signs": "none legible"
+   },
+   {
+    "kind": "MRT viaduct",
+    "bearing": "left edge (40-50° left)",
+    "distance": "10",
+    "frontage": "continues",
+    "depth": "~10",
+    "storeys": "deck ~10 m",
+    "height_note": "same teal viaduct",
+    "count": 1,
+    "wall": "pale green concrete",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "MRT viaduct",
+    "bearing": "25-50° right (HSR/rail viaduct with overhead catenary masts)",
+    "distance": "~60",
+    "frontage": "continues",
+    "depth": "~12",
+    "storeys": "deck ~8 m, masts to ~16 m",
+    "height_note": "grey concrete viaduct - this is the high-speed-rail line",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "trees",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "xz": "(969,-860)",
+  "heading": 41,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "note": "pano snapped to 領航南路四段 at the HSR-viaduct junction; no building",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "20-50° left (HSR viaduct, grey)",
+    "distance": "~35",
+    "frontage": "continues",
+    "depth": "~12",
+    "storeys": "deck ~8-9 m",
+    "height_note": "grey concrete, plain parapet",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "grass and small trees",
+    "signs": "green road direction sign at junction"
+   },
+   {
+    "kind": "park",
+    "bearing": "10-50° right",
+    "distance": "25",
+    "frontage": ">70",
+    "depth": ">60",
+    "storeys": 0,
+    "height_note": "lawn with row of palms ~8 m",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "factory or depot",
+    "bearing": "40-50° right, behind palms",
+    "distance": "~110",
+    "frontage": "unclear",
+    "depth": "unclear",
+    "storeys": "2-3",
+    "height_note": "low grey building glimpsed, outside 90 m",
+    "count": 1,
+    "wall": "grey",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "xz": "(969,-860)",
+  "heading": 221,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "note": "looking across a very wide junction; nearest buildings are 70-110 m away",
+  "things": [
+   {
+    "kind": "temple",
+    "bearing": "30-45° left",
+    "distance": "~70",
+    "frontage": "~35",
+    "depth": "unclear",
+    "storeys": "3 (approx 12 m)",
+    "height_note": "white box building with dark recessed bay; large yellow signboard with black characters on roof at far left - could be a temple/religious hall or funeral-type business, type unclear",
+    "count": 1,
+    "wall": "white painted concrete",
+    "facade": "mostly blank, dark vertical recess",
+    "podium": "car park in front",
+    "signs": "yellow roof sign, first character 天, rest illegible"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "10-20° left",
+    "distance": "~110",
+    "frontage": "~25 each",
+    "depth": "~20",
+    "storeys": "10-11",
+    "height_note": "two brown blocks side by side, flat roof with small roof structures",
+    "count": "2, side by side with ~8 m gap",
+    "wall": "dark brown tile with lighter bands",
+    "facade": "window bands, small balconies",
+    "podium": "shop floor",
+    "signs": "blue shop sign at ground, illegible"
+   },
+   {
+    "kind": "MRT viaduct",
+    "bearing": "15-50° right (HSR viaduct)",
+    "distance": "~40",
+    "frontage": "continues",
+    "depth": "~12",
+    "storeys": "deck ~8 m, catenary masts",
+    "height_note": "grey concrete",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "grass",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "xz": "(88,-657)",
+  "heading": 94,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-04",
+  "note": "big junction at the south-west end of the road; nothing within ~80 m",
+  "things": [
+   {
+    "kind": "temple",
+    "bearing": "30-45° left",
+    "distance": "~90",
+    "frontage": "~40",
+    "depth": "unclear",
+    "storeys": "2 (approx 10-12 m to ridge)",
+    "height_note": "traditional swallow-tail roofs with ornate ridge decoration, two roof masses",
+    "count": 1,
+    "wall": "red columns/walls, orange glazed tile roofs",
+    "facade": "traditional",
+    "podium": "hedge and trees around",
+    "signs": "none legible"
+   },
+   {
+    "kind": "park",
+    "bearing": "15° left to 20° right",
+    "distance": "~80",
+    "frontage": ">100",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "dense trees ~10 m (橫山書法藝術公園 side)",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "construction site",
+    "bearing": "35-50° right",
+    "distance": "~50",
+    "frontage": "unclear",
+    "depth": "unclear",
+    "storeys": "0 visible (crawler crane boom only, blue fence)",
+    "height_note": "crane boom ~40 m; early stage",
+    "count": 1,
+    "wall": "blue site fence",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "xz": "(88,-657)",
+  "heading": 274,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "office",
+    "bearing": "5-20° right",
+    "distance": "~50",
+    "frontage": "~25",
+    "depth": "~15",
+    "storeys": "2 (approx 8 m)",
+    "height_note": "real-estate sales pavilion (接待中心), flat overhanging roof",
+    "count": 1,
+    "wall": "white/light grey panel with dark glazing",
+    "facade": "full-height glass ground floor, strip window above, deep flat eaves",
+    "podium": "paved forecourt with parking",
+    "signs": "white sign with dark characters on left of facade (illegible); blue banner tower on right"
+   },
+   {
+    "kind": "residential tower",
+    "bearing": "0-8° left",
+    "distance": "~120",
+    "frontage": "~20",
+    "depth": "~20",
+    "storeys": "13",
+    "height_note": "outside 90 m; slim dark tower",
+    "count": 1,
+    "wall": "dark grey/charcoal tile",
+    "facade": "recessed balconies, vertical piers",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "15-35° left",
+    "distance": "~110",
+    "frontage": "~60 total",
+    "depth": "unclear",
+    "storeys": "5-6",
+    "height_note": "row of brown/red-brick 5-6 storey apartment blocks with roof towers",
+    "count": "3 in a row",
+    "wall": "red-brown brick tile",
+    "facade": "balconies, pitched roof pavilions",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "residential tower",
+    "bearing": "40-50° right (cut by right edge)",
+    "distance": "~70",
+    "frontage": ">25",
+    "depth": "unclear",
+    "storeys": "14+ (top cut off)",
+    "height_note": "new tower, light grey",
+    "count": 1,
+    "wall": "light grey/beige stone-look tile",
+    "facade": "deep balconies with dark railings, strong vertical piers",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "20-30° right, behind pavilion",
+    "distance": "~110",
+    "frontage": "~30",
+    "depth": "unclear",
+    "storeys": "5",
+    "height_note": "dark grey block",
+    "count": 1,
+    "wall": "dark grey",
+    "facade": "window bands",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "empty lot",
+    "bearing": "25-45° right",
+    "distance": "25",
+    "frontage": "~50",
+    "depth": "~40",
+    "storeys": 0,
+    "height_note": "grass lot between pavilion and tower",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "xz": "(876,-943)",
+  "heading": 43,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view, running parallel to road",
+    "distance": "18",
+    "frontage": "whole view (>120)",
+    "depth": "~10",
+    "storeys": "deck soffit ~9 m, top of noise barrier ~15 m",
+    "height_note": "curving airport-MRT viaduct, glazed arched noise barrier with purple stripe; solid abutment/retaining wall with ivy at ground under it",
+    "count": 1,
+    "wall": "pale green/grey concrete",
+    "facade": "n/a",
+    "podium": "planting strip with trees and hedge, wide pavement",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "xz": "(876,-943)",
+  "heading": 223,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "5° left to right edge (continues)",
+    "distance": "32",
+    "frontage": ">70 visible (east end of a ~200 m community)",
+    "depth": "~20 per wing",
+    "storeys": "12 (2-storey podium + 10)",
+    "height_note": "approx 42 m incl. roof dormers",
+    "count": "one long community seen as stepped wings",
+    "wall": "beige/tan stone-look tile, darker brown mansard at top",
+    "facade": "classical: projecting bays, small balconies with dark iron railings, cornice bands, arched dormer crowns with round-headed windows on roof",
+    "podium": "2-storey stone base with columned portico and balustrade terrace at far right; planted setback",
+    "signs": "none legible"
+   },
+   {
+    "kind": "shop row",
+    "bearing": "15-30° left",
+    "distance": "~45",
+    "frontage": "~30",
+    "depth": "unclear",
+    "storeys": "2 (approx 8 m)",
+    "height_note": "white metal-clad box / temporary sales or storage building with billboards on top",
+    "count": 1,
+    "wall": "white corrugated metal",
+    "facade": "blank",
+    "podium": "n/a",
+    "signs": "blue-yellow billboard on roof left (illegible)"
+   },
+   {
+    "kind": "MRT viaduct",
+    "bearing": "35-50° left",
+    "distance": "~40",
+    "frontage": "continues",
+    "depth": "~10",
+    "storeys": "deck ~9 m",
+    "height_note": "viaduct crossing road",
+    "count": 1,
+    "wall": "pale green concrete",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "green overhead road sign"
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "xz": "(832,-984)",
+  "heading": 42,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "note": "OSM building here is the MRT viaduct / station approach structure, not a normal building",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view",
+    "distance": "22",
+    "frontage": "whole view",
+    "depth": "~12",
+    "storeys": "solid wall to ~9 m, noise barrier to ~15 m",
+    "height_note": "solid grey concrete wall under deck (enclosed), arched glazed noise barrier above centre",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "blank wall",
+    "podium": "tree row and planting strip",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "xz": "(832,-984)",
+  "heading": 222,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "whole view (left edge to right edge)",
+    "distance": "30",
+    "frontage": ">110 (continuous)",
+    "depth": "~20, U-shaped with projecting wings toward road at left and right",
+    "storeys": "12 (2-storey podium + 10)",
+    "height_note": "approx 42 m; central wing recessed ~10 m",
+    "count": "1 continuous block, 3 wings visible",
+    "wall": "beige/tan stone-look tile",
+    "facade": "classical: bay windows, small balconies with dark railings, cornices, arched dormer crown in the centre",
+    "podium": "2-storey base with columned entrance portico (4 pairs of columns) and balustrade at 25° left; shop units along base",
+    "signs": "green shop sign far left; red shop sign centre (illegible)"
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "xz": "(787,-1024)",
+  "heading": 42,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "car park",
+    "bearing": "whole view",
+    "distance": "25",
+    "frontage": ">100",
+    "depth": "~25 (extends under viaduct)",
+    "storeys": 0,
+    "height_note": "surface car and motorbike park with barrier gate, partly under the viaduct",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "low hedge",
+    "signs": "parking entrance equipment at centre"
+   },
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view behind car park",
+    "distance": "45",
+    "frontage": "whole view",
+    "depth": "~12",
+    "storeys": "deck ~9 m, parapet top ~12 m",
+    "height_note": "plain grey deck, open beneath",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 12,
+  "xz": "(787,-1024)",
+  "heading": 222,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "left edge to 45° right (west end wall at 30-45° right)",
+    "distance": "32",
+    "frontage": "~95 visible",
+    "depth": "~20-25 (end wing seen side-on ~25 m)",
+    "storeys": "12 (2-storey podium + 10)",
+    "height_note": "approx 42 m",
+    "count": "same continuous community as lines 8/10",
+    "wall": "beige/tan stone-look tile, brown roof band",
+    "facade": "classical with two arched dormer crowns, bay windows, iron-railing balconies",
+    "podium": "2-storey base, columned portico entrance at centre with balustrade; shops with red/orange signs at left",
+    "signs": "orange/red shop sign at 15° left (illegible)"
+   }
+  ]
+ },
+ {
+  "line": 13,
+  "xz": "(742,-1064)",
+  "heading": 42,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view; station building (領航站 A17) begins at left 20-50° left",
+    "distance": "25",
+    "frontage": "whole view",
+    "depth": "~20 at station",
+    "storeys": "station part 3 levels (approx 18 m); plain viaduct right ~12 m",
+    "height_note": "enclosed dark-grey ground level under station at left with steps up; open motorbike park under viaduct at right",
+    "count": 1,
+    "wall": "grey concrete, dark grey lower walls",
+    "facade": "horizontal deck edge, station canopy at far left",
+    "podium": "steps/plaza left, motorbike park right",
+    "signs": "none legible"
+   }
+  ]
+ },
+ {
+  "line": 14,
+  "xz": "(742,-1064)",
+  "heading": 222,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "left edge to 5° left (west end of the beige community)",
+    "distance": "32",
+    "frontage": "~35 visible",
+    "depth": "~25",
+    "storeys": "12",
+    "height_note": "approx 42 m",
+    "count": 1,
+    "wall": "beige/tan stone-look tile",
+    "facade": "classical, as lines 8-12",
+    "podium": "2-storey shop base",
+    "signs": "small shop signs"
+   },
+   {
+    "kind": "car park",
+    "bearing": "0-25° right, across side street",
+    "distance": "~45",
+    "frontage": "~45",
+    "depth": "~40",
+    "storeys": 0,
+    "height_note": "open surface car park",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "office",
+    "bearing": "5-10° right, behind car park",
+    "distance": "~110",
+    "frontage": "~20",
+    "depth": "unclear",
+    "storeys": "5",
+    "height_note": "outside 90 m; modern grey-glass building with sloped roof",
+    "count": 1,
+    "wall": "grey panel and glass",
+    "facade": "glass bands",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "25-50° right",
+    "distance": "~60",
+    "frontage": ">40",
+    "depth": "~20",
+    "storeys": "7-8",
+    "height_note": "approx 26 m; end wall beige, long side with balconies",
+    "count": 1,
+    "wall": "beige stone-look tile",
+    "facade": "balconies with railings on every floor, flat roof",
+    "podium": "shop floor",
+    "signs": "none legible"
+   }
+  ]
+ },
+ {
+  "line": 15,
+  "xz": "(698,-1105)",
+  "heading": 43,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view: 領航站 (A17) elevated station",
+    "distance": "18",
+    "frontage": ">110 (station ~120 m long)",
+    "depth": "~22",
+    "storeys": "3 levels: ground concourse/entrance, mezzanine, platform; roof at approx 20 m",
+    "height_note": "purple-striped airport-MRT train standing at platform level ~11 m; flat dark roof canopy over platform",
+    "count": 1,
+    "wall": "grey concrete piers, dark metal roof",
+    "facade": "open platform level, steel-and-glass entrance canopy (louvred pergola ~6 m high) along the pavement, colourful mosaic steps at right",
+    "podium": "open plaza under station",
+    "signs": "station sign pole at left"
+   }
+  ]
+ },
+ {
+  "line": 16,
+  "xz": "(698,-1105)",
+  "heading": 223,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "5° right to right edge",
+    "distance": "32",
+    "frontage": ">55 visible",
+    "depth": "~20",
+    "storeys": "7-8",
+    "height_note": "approx 26 m (top hidden by trees)",
+    "count": 1,
+    "wall": "beige/cream stone-look tile",
+    "facade": "balconies with railings, classical trim",
+    "podium": "shop floor with arcade, red and blue shop signs",
+    "signs": "red sign and blue sign at ground (illegible)"
+   },
+   {
+    "kind": "car park",
+    "bearing": "35° left to 5° right",
+    "distance": "35",
+    "frontage": "~45",
+    "depth": "~45",
+    "storeys": 0,
+    "height_note": "surface car park on corner lot",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "hedge",
+    "signs": "none"
+   },
+   {
+    "kind": "office",
+    "bearing": "5-12° left, behind car park",
+    "distance": "~95",
+    "frontage": "~20",
+    "depth": "unclear",
+    "storeys": "5",
+    "height_note": "grey-glass modern building, sloping roof line",
+    "count": 1,
+    "wall": "grey panel/glass",
+    "facade": "glass bands",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "0-5° right, far behind",
+    "distance": "~120",
+    "frontage": "~15",
+    "depth": "unclear",
+    "storeys": "5-6",
+    "height_note": "white block, outside 90 m",
+    "count": 1,
+    "wall": "white",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "residential slab block",
+    "bearing": "35-50° left",
+    "distance": "~60",
+    "frontage": "partial",
+    "depth": "unclear",
+    "storeys": "12",
+    "height_note": "west end of the beige classical community",
+    "count": 1,
+    "wall": "beige",
+    "facade": "classical",
+    "podium": "shops with red signs",
+    "signs": "red/yellow shop signs"
+   }
+  ]
+ },
+ {
+  "line": 17,
+  "xz": "(654,-1146)",
+  "heading": 43,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view (north-west end of 領航站 at right, plain viaduct at left)",
+    "distance": "20",
+    "frontage": "whole view",
+    "depth": "~12-20",
+    "storeys": "deck ~9-10 m; station roof at right approx 20 m",
+    "height_note": "train visible on deck; enclosed dark-grey rooms at ground level between piers at left",
+    "count": 1,
+    "wall": "grey concrete, dark grey infill walls",
+    "facade": "n/a",
+    "podium": "tree row, pavement",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 18,
+  "xz": "(654,-1146)",
+  "heading": 223,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "left edge to 25° right",
+    "distance": "32",
+    "frontage": "~80",
+    "depth": "~20",
+    "storeys": "8 (2-storey podium + 6)",
+    "height_note": "approx 28 m; flat roof with small pavilions",
+    "count": "1 long block with 3 slightly projecting bays",
+    "wall": "beige/cream stone-look tile",
+    "facade": "continuous balconies with dark iron railings, classical cornices and pilasters, arched 2-storey entrance in the centre",
+    "podium": "2-storey shop base with arcade, red shop signs",
+    "signs": "red shop signs at left and right of entrance (illegible)"
+   },
+   {
+    "kind": "hoarding only",
+    "bearing": "30-50° right",
+    "distance": "~40",
+    "frontage": ">30",
+    "depth": "unclear",
+    "storeys": "hoarding ~8 m",
+    "height_note": "yellow hoarding/sales office of a coming project; grey 3-storey sales building behind it at 28-33° right",
+    "count": 1,
+    "wall": "yellow printed hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "\"ART 17 together\" in black on yellow, top of hoarding"
+   }
+  ]
+ },
+ {
+  "line": 19,
+  "xz": "(610,-1186)",
+  "heading": 43,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "note": "OSM building here is the viaduct/ancillary structure",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view",
+    "distance": "25",
+    "frontage": "whole view",
+    "depth": "~12",
+    "storeys": "deck ~9 m, parapet top ~12 m",
+    "height_note": "plain grey box girder; under it a fenced compound with a gate house at 25° left and dark-grey enclosed rooms at 15-40° right (approx 5 m high)",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "paved corner, pedestrian crossing",
+    "signs": "small white sign on fence at left (illegible)"
+   }
+  ]
+ },
+ {
+  "line": 20,
+  "xz": "(610,-1186)",
+  "heading": 223,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "hoarding only",
+    "bearing": "10-45° left (corner lot)",
+    "distance": "30",
+    "frontage": "~45",
+    "depth": "~35",
+    "storeys": "hoarding ~8 m; nothing built above it",
+    "height_note": "yellow printed hoarding wrapping the corner, lot behind empty/pre-construction",
+    "count": 1,
+    "wall": "yellow hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "\"ART 17 together\" / \"A17 Coming Soon\" / \"CONSTRUCTION\" on yellow"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "40-50° left",
+    "distance": "~45",
+    "frontage": "partial",
+    "depth": "~20",
+    "storeys": "8",
+    "height_note": "north-west end of the beige block in line 18",
+    "count": 1,
+    "wall": "beige stone-look tile",
+    "facade": "balconies with iron railings, classical crown",
+    "podium": "shops",
+    "signs": "none"
+   },
+   {
+    "kind": "office",
+    "bearing": "3-12° right, across side street",
+    "distance": "~85",
+    "frontage": "~30",
+    "depth": "~25",
+    "storeys": "3-4 (approx 14 m)",
+    "height_note": "modern grey box with large dark glazed opening",
+    "count": 1,
+    "wall": "grey stone/metal panel, dark glass",
+    "facade": "large framed glass wall, flat roof",
+    "podium": "low glazed/white fence in front",
+    "signs": "none legible"
+   },
+   {
+    "kind": "park",
+    "bearing": "15-50° right",
+    "distance": "~50",
+    "frontage": ">80",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "open plaza/park with white sculptural canopies (~10 m) and lawn",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "green sign far right"
+   }
+  ]
+ },
+ {
+  "line": 21,
+  "xz": "(83,-739)",
+  "heading": 88,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "townhouses 透天",
+    "bearing": "15° left to 15° right",
+    "distance": "25",
+    "frontage": "~28 (3 units)",
+    "depth": "~15",
+    "storeys": "5",
+    "height_note": "approx 18 m, flat projecting roof canopies",
+    "count": "3 attached units",
+    "wall": "beige/tan tile with grey frames",
+    "facade": "timber-slat screens and balconies with glass/metal railings, teal window accents, steel roof pergolas",
+    "podium": "shop/garage ground floor, paved forecourt car park ~20 m deep",
+    "signs": "blue-white logo sign on 4th floor left unit (illegible); dark shop sign at ground centre"
+   },
+   {
+    "kind": "townhouses 透天",
+    "bearing": "20-45° left",
+    "distance": "28",
+    "frontage": "~25",
+    "depth": "~15",
+    "storeys": "5",
+    "height_note": "approx 18 m; white side wall facing camera with banner",
+    "count": "row continuing left",
+    "wall": "white/cream",
+    "facade": "classical balconies on front, blank side wall",
+    "podium": "shop floor",
+    "signs": "blue sign \"聖恆科技\" at left on pole; black banner on side wall (illegible)"
+   },
+   {
+    "kind": "park",
+    "bearing": "25-50° right",
+    "distance": "~40",
+    "frontage": ">50",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "road corner then trees; red-roofed temple glimpsed ~120 m at 40° right",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "green sign board at corner"
+   }
+  ]
+ },
+ {
+  "line": 22,
+  "xz": "(83,-739)",
+  "heading": 268,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "construction site",
+    "bearing": "5° left to right edge",
+    "distance": "35",
+    "frontage": ">65 visible",
+    "depth": "~25",
+    "storeys": "15 reached (structure topped out or nearly); not netted - bare concrete frame, scaffolding only on lowest 3 floors",
+    "height_note": "approx 50 m; two stepped wings, the right one slightly taller",
+    "count": "1 building with 2 wings (L or slab)",
+    "wall": "bare grey concrete (unfinished), will be residential",
+    "facade": "deep balconies/recesses, strong vertical piers",
+    "podium": "red-and-white printed site hoarding ~3 m with developer logos",
+    "signs": "red hoarding with white logo panels (illegible)"
+   },
+   {
+    "kind": "hoarding only",
+    "bearing": "10-45° left",
+    "distance": "35",
+    "frontage": "~40",
+    "depth": "unclear",
+    "storeys": "hoarding ~3 m, car park behind",
+    "height_note": "white hoarding with a phone number, cars parked behind",
+    "count": 1,
+    "wall": "white hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "\"...花園\" and phone \"03 2875...\" on white hoarding"
+   },
+   {
+    "kind": "residential tower",
+    "bearing": "25-40° left, behind",
+    "distance": "~100",
+    "frontage": "~25",
+    "depth": "unclear",
+    "storeys": "13",
+    "height_note": "dark charcoal tower (same as seen in line 6)",
+    "count": 1,
+    "wall": "dark grey tile",
+    "facade": "recessed balconies",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "5-15° left, behind",
+    "distance": "~110",
+    "frontage": "~20",
+    "depth": "unclear",
+    "storeys": "6",
+    "height_note": "dark grey block",
+    "count": 1,
+    "wall": "dark grey",
+    "facade": "window grid",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 23,
+  "xz": "(86,-798)",
+  "heading": 95,
+  "osm_flag": "has_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "25-50° left",
+    "distance": "25",
+    "frontage": ">30 visible",
+    "depth": "~18",
+    "storeys": "10+ (top cut off; about 11 by comparison with line 25)",
+    "height_note": "approx 36 m",
+    "count": "part of the multi-block community of lines 25/27",
+    "wall": "grey-brown tile",
+    "facade": "deep balconies with dark iron railings, vertical piers",
+    "podium": "hedge and trees, set back ~8 m",
+    "signs": "none"
+   },
+   {
+    "kind": "townhouses 透天",
+    "bearing": "15-50° right",
+    "distance": "30",
+    "frontage": "~35",
+    "depth": "~15",
+    "storeys": "5",
+    "height_note": "approx 18-19 m; glass roof pergola/penthouse on top",
+    "count": "row of 3-4 units (north end of the row in line 21)",
+    "wall": "beige stone-look tile",
+    "facade": "classical: balustrade balconies, cornices, stepped upper terraces",
+    "podium": "garage/shop ground floor, forecourt car park",
+    "signs": "small blue shop sign at 1st floor right (illegible)"
+   },
+   {
+    "kind": "empty lot",
+    "bearing": "10° left to 10° right",
+    "distance": "20",
+    "frontage": "~15",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "narrow gap/lane with dense trees between the two",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 24,
+  "xz": "(86,-798)",
+  "heading": 275,
+  "osm_flag": "NO_osm_building",
+  "date": "2024-08",
+  "note": "imagery is 2024-08 and shows only hoarding; the 2026-04 view from line 22 shows a 15-storey concrete frame now standing on this lot",
+  "things": [
+   {
+    "kind": "construction site",
+    "bearing": "40° left to 30° right",
+    "distance": "35",
+    "frontage": "~90",
+    "depth": "unclear",
+    "storeys": "0 in 2024-08 (hoarding only); 15-storey frame by 2026-04 per line 22",
+    "height_note": "dark-red printed hoarding ~3 m",
+    "count": 1,
+    "wall": "dark red hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "white text on red hoarding (illegible, includes 'EDUCATION')"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "30-45° left, behind",
+    "distance": "~100",
+    "frontage": "~30",
+    "depth": "unclear",
+    "storeys": "6",
+    "height_note": "dark grey block",
+    "count": 1,
+    "wall": "dark grey",
+    "facade": "window grid",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "school",
+    "bearing": "30-50° right",
+    "distance": "~60",
+    "frontage": "partial",
+    "depth": "unclear",
+    "storeys": "3-4",
+    "height_note": "beige building behind trees - the hall seen in line 26",
+    "count": 1,
+    "wall": "beige",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 25,
+  "xz": "(98,-857)",
+  "heading": 106,
+  "osm_flag": "has_osm_building",
+  "date": "unclear (only low-resolution preview loaded, no date shown)",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "30° left to right edge",
+    "distance": "25",
+    "frontage": "~28 per block",
+    "depth": "~18",
+    "storeys": "11-12",
+    "height_note": "approx 38 m",
+    "count": "2 blocks fully visible side by side with ~4 m gap at 8° right, a third at far left",
+    "wall": "grey-brown/beige tile",
+    "facade": "deep recessed balconies on every floor, vertical piers, flat roof with frame crown",
+    "podium": "1-storey lobby/shop base behind tree row and hedge",
+    "signs": "none legible (image blurred)"
+   }
+  ]
+ },
+ {
+  "line": 26,
+  "xz": "(98,-857)",
+  "heading": 286,
+  "osm_flag": "NO_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "school",
+    "bearing": "45° left to 5° right",
+    "distance": "45",
+    "frontage": "~55",
+    "depth": "unclear (~35)",
+    "storeys": "4 equivalent (approx 17 m) - large hall",
+    "height_note": "gymnasium/assembly-hall type building with a curved (oval) flat roof slab rimmed in yellow and a rooftop railing",
+    "count": 1,
+    "wall": "beige/tan tile with vertical concrete fins",
+    "facade": "tall blank bays between fins, few windows, curved overhanging yellow-edged roof",
+    "podium": "fence wall with hedge and trees; gated vehicle entrance at 10° right",
+    "signs": "none legible"
+   },
+   {
+    "kind": "park",
+    "bearing": "10-50° right",
+    "distance": "30",
+    "frontage": ">60",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "school grounds / tree belt, low wall",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 27,
+  "xz": "(117,-914)",
+  "heading": 115,
+  "osm_flag": "has_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "residential slab block",
+    "bearing": "30° left to 35° right",
+    "distance": "22",
+    "frontage": "~25 per block",
+    "depth": "~18",
+    "storeys": "10 (1 shop floor + 9)",
+    "height_note": "approx 34 m; lattice/grille parapet crown on roof",
+    "count": "2 blocks visible (left one beige with balconies, right one lighter beige set back ~5 m), part of a row",
+    "wall": "beige/grey stone-look tile",
+    "facade": "balconies with black iron railings stacked in centre bay, window bands with dark frames, lattice crown",
+    "podium": "1-storey shop/lobby base with glazing, hedge and tree row",
+    "signs": "none legible"
+   },
+   {
+    "kind": "office",
+    "bearing": "40-50° left",
+    "distance": "~35",
+    "frontage": "~20",
+    "depth": "unclear",
+    "storeys": "5-6",
+    "height_note": "white/light grey modern building with horizontal louvre bands",
+    "count": 1,
+    "wall": "white panel",
+    "facade": "horizontal bands, dark glazing",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 28,
+  "xz": "(117,-914)",
+  "heading": 295,
+  "osm_flag": "NO_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "park",
+    "bearing": "whole view",
+    "distance": "25",
+    "frontage": ">120",
+    "depth": ">50",
+    "storeys": 0,
+    "height_note": "regular grove of trees ~8-10 m on lawn, benches; no building",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 29,
+  "xz": "(144,-968)",
+  "heading": 119,
+  "osm_flag": "has_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "left edge to 40° right",
+    "distance": "22",
+    "frontage": "~60",
+    "depth": "~20",
+    "storeys": "8-9 (double-height lobby + 7 residential + roof garden)",
+    "height_note": "approx 30 m; roof-garden trees visible on top right",
+    "count": 1,
+    "wall": "white/light-grey horizontal slab bands with dark charcoal infill; dark grey stone end wall at right",
+    "facade": "modern: staggered projecting balconies with glass balustrades forming long white horizontal bands, dark recessed glazing, flat roof",
+    "podium": "double-height glazed lobby with a screen of white vertical fins at centre, open paved forecourt with young trees",
+    "signs": "none legible"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "45-50° right",
+    "distance": "~40",
+    "frontage": "partial",
+    "depth": "unclear",
+    "storeys": "8",
+    "height_note": "neighbouring grey block (see line 31)",
+    "count": 1,
+    "wall": "grey",
+    "facade": "balconies",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 30,
+  "xz": "(144,-968)",
+  "heading": 299,
+  "osm_flag": "NO_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "empty lot",
+    "bearing": "40° left to 10° right",
+    "distance": "30",
+    "frontage": "~70",
+    "depth": ">80",
+    "storeys": 0,
+    "height_note": "cleared lot with earth mounds, shrubs",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "hedge strip",
+    "signs": "none"
+   },
+   {
+    "kind": "hoarding only",
+    "bearing": "10-50° right",
+    "distance": "35",
+    "frontage": ">50",
+    "depth": "unclear",
+    "storeys": "white hoarding ~2.5 m",
+    "height_note": "nothing built behind in 2024-08",
+    "count": 1,
+    "wall": "white sheet hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "15-20° right, far behind",
+    "distance": "~150",
+    "frontage": "~15",
+    "depth": "unclear",
+    "storeys": "4",
+    "height_note": "old white apartment, far outside 90 m",
+    "count": 1,
+    "wall": "white",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 31,
+  "xz": "(178,-1017)",
+  "heading": 128,
+  "osm_flag": "has_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "40° left to 20° right",
+    "distance": "28",
+    "frontage": "~55",
+    "depth": "~18",
+    "storeys": "8 (1 tall ground floor + 7)",
+    "height_note": "approx 28 m, flat roof",
+    "count": "1 block in 3 bays",
+    "wall": "dark grey brick/tile with white (light stone) frame grid",
+    "facade": "three projecting balcony stacks with glass balustrades framed in white, tall vertical windows, flat parapet",
+    "podium": "1.5-storey stone-clad base with a square drive-through portal to a courtyard at centre-left; paved forecourt 15 m deep",
+    "signs": "small name plate over lobby at 10° right (illegible)"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "25-50° right",
+    "distance": "30",
+    "frontage": "partial ~30 visible",
+    "depth": "~20",
+    "storeys": "8",
+    "height_note": "the white-band block of line 29",
+    "count": 1,
+    "wall": "white bands with dark infill",
+    "facade": "long glass-fronted balconies",
+    "podium": "glazed lobby",
+    "signs": "none"
+   },
+   {
+    "kind": "construction site",
+    "bearing": "40-50° left",
+    "distance": "30",
+    "frontage": "partial",
+    "depth": "unclear",
+    "storeys": "8+ reached, fully wrapped in blue netting (2024-08)",
+    "height_note": "finished by 2026-04 - see line 33",
+    "count": 1,
+    "wall": "blue safety netting",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "orange vertical site banner at left"
+   }
+  ]
+ },
+ {
+  "line": 32,
+  "xz": "(178,-1017)",
+  "heading": 308,
+  "osm_flag": "NO_osm_building",
+  "date": "2024-08",
+  "things": [
+   {
+    "kind": "hoarding only",
+    "bearing": "whole view",
+    "distance": "30",
+    "frontage": ">110",
+    "depth": "unclear",
+    "storeys": "hoarding ~2.5-3 m, nothing above",
+    "height_note": "white sheet hoarding at left half, red-brown hoarding at right half; cleared earth behind",
+    "count": 1,
+    "wall": "white / red-brown hoarding",
+    "facade": "n/a",
+    "podium": "hedge strip",
+    "signs": "none"
+   },
+   {
+    "kind": "factory or depot",
+    "bearing": "45-50° left, far",
+    "distance": "~150",
+    "frontage": "unclear",
+    "depth": "unclear",
+    "storeys": "2",
+    "height_note": "white industrial shed with lettering, outside 90 m",
+    "count": 1,
+    "wall": "white",
+    "facade": "blank",
+    "podium": "n/a",
+    "signs": "partial lettering '...AERBK' (unclear)"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "0-5° right, far",
+    "distance": "~150",
+    "frontage": "~20",
+    "depth": "unclear",
+    "storeys": "4",
+    "height_note": "old apartments beyond the lot, outside 90 m",
+    "count": 1,
+    "wall": "beige",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 33,
+  "xz": "(217,-1063)",
+  "heading": 131,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "40° left to 2° left",
+    "distance": "25",
+    "frontage": "~40",
+    "depth": "~20",
+    "storeys": "7 (2-storey base + 5)",
+    "height_note": "approx 25 m plus rooftop billboard ~3 m",
+    "count": 1,
+    "wall": "dark brown-grey tile with white frame on the right bay",
+    "facade": "balconies with timber-coloured slatted fronts, dark vertical louvre panel, flat roof",
+    "podium": "double-height glazed lobby under a white angular canopy at the right end; paved forecourt",
+    "signs": "rooftop billboard, yellow-green with red block, text about '95' (sales banner); no building name legible"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "2° right to 25° right",
+    "distance": "25",
+    "frontage": "~25",
+    "depth": "~25",
+    "storeys": "8 (double-height portal + 6-7)",
+    "height_note": "approx 28 m, flat roof",
+    "count": 1,
+    "wall": "light grey stone-look frame with dark grey infill and orange/timber accent bands",
+    "facade": "glass-balustrade balconies inside a tall grey frame, vertical copper-coloured fins on the right side",
+    "podium": "double-height framed entrance portal with dark name fascia; vehicle entry",
+    "signs": "name on dark fascia above portal, last characters look like '時尚' or similar (unclear)"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "45-50° left",
+    "distance": "~40",
+    "frontage": "partial",
+    "depth": "unclear",
+    "storeys": "5-6",
+    "height_note": "lower block further along",
+    "count": 1,
+    "wall": "white/grey",
+    "facade": "balconies",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 34,
+  "xz": "(217,-1063)",
+  "heading": 311,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "hoarding only",
+    "bearing": "left edge to 45° right",
+    "distance": "28",
+    "frontage": ">90",
+    "depth": "unclear",
+    "storeys": "grey-white hoarding ~3 m",
+    "height_note": "lot behind is empty; cars parked on verge",
+    "count": 1,
+    "wall": "grey-white sheet hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "20-50° right, behind hoarding",
+    "distance": "~55",
+    "frontage": "~45 visible",
+    "depth": "~15",
+    "storeys": "4 + attic",
+    "height_note": "approx 16 m; older walk-up apartments",
+    "count": "1 long block (part of the L-shaped complex in line 36)",
+    "wall": "beige/tan tile",
+    "facade": "regular windows, small balconies, brown hipped/mansard roof",
+    "podium": "none visible (behind hoarding)",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "20-25° left, far",
+    "distance": "~130",
+    "frontage": "~15",
+    "depth": "unclear",
+    "storeys": "5",
+    "height_note": "outside 90 m",
+    "count": 1,
+    "wall": "beige",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 35,
+  "xz": "(256,-1108)",
+  "heading": 131,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "8° left to 22° right (street corner)",
+    "distance": "25",
+    "frontage": "~32",
+    "depth": "~20",
+    "storeys": "7",
+    "height_note": "approx 25 m, flat roof with parapet sign",
+    "count": 1,
+    "wall": "light grey tile with white frames",
+    "facade": "small balconies with dark metal railings, paired windows with dark frames, white vertical piers",
+    "podium": "shop floor at corner (orange shopfront) with planting",
+    "signs": "grey lettering on roof parapet at left corner (illegible, 4-5 characters)"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "30-50° right",
+    "distance": "~40",
+    "frontage": "~25",
+    "depth": "unclear",
+    "storeys": "5",
+    "height_note": "approx 18 m",
+    "count": 1,
+    "wall": "grey-beige",
+    "facade": "terraced upper floors with planting",
+    "podium": "unclear",
+    "signs": "white sign on dark fascia at top: 'AIC ...企業' (partly legible)"
+   },
+   {
+    "kind": "shop row",
+    "bearing": "20-50° left, across the side street",
+    "distance": "~50",
+    "frontage": ">70 along the side street",
+    "depth": "unclear",
+    "storeys": "3-4 (approx 14-16 m)",
+    "height_note": "long commercial/cultural complex stepping along the side street",
+    "count": "1 complex of several linked boxes",
+    "wall": "dark grey with orange box volumes and green/blue accent strips",
+    "facade": "cantilevered orange boxes with strip windows, triangular grey portal at ground left",
+    "podium": "lawn and trees",
+    "signs": "none legible"
+   }
+  ]
+ },
+ {
+  "line": 36,
+  "xz": "(256,-1108)",
+  "heading": 311,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "mid-rise",
+    "bearing": "15-50° left",
+    "distance": "40",
+    "frontage": "~40",
+    "depth": "~15",
+    "storeys": "4 + attic",
+    "height_note": "approx 16 m to eaves, turret with pointed cap ~20 m at the right corner",
+    "count": "L-shaped complex: this wing plus a second wing at 2° left-12° right about 70 m away",
+    "wall": "beige/tan tile",
+    "facade": "European style: brown mansard roof with dormers, corner turret, small balconies",
+    "podium": "walled forecourt with gate pavilion; grey hoarding in front",
+    "signs": "none legible"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "2° left to 12° right",
+    "distance": "~70",
+    "frontage": "~35",
+    "depth": "~15",
+    "storeys": "4 + attic",
+    "height_note": "second wing of the same complex",
+    "count": "see above",
+    "wall": "beige",
+    "facade": "mansard roof with dormers",
+    "podium": "behind hoarding",
+    "signs": "none"
+   },
+   {
+    "kind": "hoarding only",
+    "bearing": "20° left to 50° right",
+    "distance": "35",
+    "frontage": ">80",
+    "depth": "unclear",
+    "storeys": "grey hoarding ~3 m",
+    "height_note": "empty lot behind at right of the side street",
+    "count": 1,
+    "wall": "grey sheet hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "white notice board on hoarding at 8° right"
+   }
+  ]
+ },
+ {
+  "line": 37,
+  "xz": "(454,-1332)",
+  "heading": 329,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "note": "north-west end of the road (address shown 領航北路四段239); view looks along the road, not across it",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "10-50° right, descending toward the distance",
+    "distance": "30",
+    "frontage": "continues >150",
+    "depth": "~10",
+    "storeys": "deck ~8 m near camera, lower further away",
+    "height_note": "plain grey viaduct with low retaining wall and chain-link fence, weeds in front",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "grass verge",
+    "signs": "none"
+   },
+   {
+    "kind": "hoarding only",
+    "bearing": "30-50° left, across junction",
+    "distance": "~70",
+    "frontage": ">60",
+    "depth": "unclear",
+    "storeys": "white hoarding ~3 m",
+    "height_note": "empty land behind",
+    "count": 1,
+    "wall": "white hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 38,
+  "xz": "(454,-1332)",
+  "heading": 149,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "note": "view looks back along the road; no building within 90 m",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "30-50° left",
+    "distance": "25",
+    "frontage": "continues",
+    "depth": "~10",
+    "storeys": "deck ~8 m",
+    "height_note": "grey viaduct, shrubs in front",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "grass",
+    "signs": "none"
+   },
+   {
+    "kind": "park",
+    "bearing": "10-50° right",
+    "distance": "~60",
+    "frontage": ">100",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "plaza park with white ring-on-mast sculptures ~15 m and young trees",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "office",
+    "bearing": "25-45° right, behind park",
+    "distance": "~130",
+    "frontage": "~70",
+    "depth": "unclear",
+    "storeys": "3",
+    "height_note": "long low dark building with an orange accent, outside 90 m",
+    "count": 1,
+    "wall": "dark grey/brown",
+    "facade": "horizontal",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 39,
+  "xz": "(411,-1291)",
+  "heading": 312,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "hoarding only",
+    "bearing": "whole view",
+    "distance": "22",
+    "frontage": ">100",
+    "depth": "unclear",
+    "storeys": "white sheet hoarding ~3 m, nothing built",
+    "height_note": "row of palms behind the hoarding; green construction-permit notice board at 35° right suggests a project is planned",
+    "count": 1,
+    "wall": "white sheet hoarding",
+    "facade": "n/a",
+    "podium": "yellow-black concrete barriers in front",
+    "signs": "green site notice board (illegible)"
+   }
+  ]
+ },
+ {
+  "line": 40,
+  "xz": "(411,-1291)",
+  "heading": 132,
+  "osm_flag": "has_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "park",
+    "bearing": "whole view",
+    "distance": "25",
+    "frontage": ">120",
+    "depth": ">80",
+    "storeys": 0,
+    "height_note": "plaza/park with white ring-on-mast sculptures ~15 m, grassed mound with steps at centre ~5-6 m high, trees",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "office",
+    "bearing": "40-50° right, behind trees",
+    "distance": "~110",
+    "frontage": "unclear",
+    "depth": "unclear",
+    "storeys": "2-3",
+    "height_note": "low dark-grey building (the long building of line 42), outside 90 m",
+    "count": 1,
+    "wall": "dark grey",
+    "facade": "unclear",
+    "podium": "unclear",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 41,
+  "xz": "(371,-1246)",
+  "heading": 312,
+  "osm_flag": "NO_osm_building",
+  "date": "unclear (only low-resolution preview loaded; adjacent panos are 2026-03)",
+  "things": [
+   {
+    "kind": "hoarding only",
+    "bearing": "whole view",
+    "distance": "22",
+    "frontage": ">100",
+    "depth": "unclear",
+    "storeys": "white sheet hoarding ~3 m, nothing built",
+    "height_note": "palms behind at 5-25° right",
+    "count": 1,
+    "wall": "white sheet hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 42,
+  "xz": "(371,-1246)",
+  "heading": 132,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "office",
+    "bearing": "8° left to right edge",
+    "distance": "45",
+    "frontage": ">75 visible (long)",
+    "depth": "unclear (~25)",
+    "storeys": "2-3 (approx 11-12 m)",
+    "height_note": "long low cultural/commercial building; an open steel-and-glass frame box (~6 m more) rises above the roof at the left end",
+    "count": 1,
+    "wall": "dark charcoal grey panel",
+    "facade": "long blank dark wall with a row of round porthole windows, V-shaped/raking columns along an open ground floor, flat roof",
+    "podium": "open colonnade at ground, paved forecourt and car park with tree row",
+    "signs": "none legible"
+   },
+   {
+    "kind": "park",
+    "bearing": "10-50° left",
+    "distance": "35",
+    "frontage": "~50",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "grassed slope/mound with green railings and steps",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 43,
+  "xz": "(330,-1202)",
+  "heading": 312,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "empty lot",
+    "bearing": "whole view",
+    "distance": "22",
+    "frontage": ">100",
+    "depth": ">100",
+    "storeys": 0,
+    "height_note": "cleared earth lot behind hoarding: grey sheet hoarding at left (~3 m), wire-mesh fence at centre, red hoarding at right; unpaved site entrance at 30-50° right",
+    "count": 1,
+    "wall": "grey sheet / red hoarding",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "white text on red hoarding (illegible)"
+   }
+  ]
+ },
+ {
+  "line": 44,
+  "xz": "(330,-1202)",
+  "heading": 132,
+  "osm_flag": "has_osm_building",
+  "date": "unclear (only low-resolution preview loaded; adjacent panos are 2026-03)",
+  "things": [
+   {
+    "kind": "office",
+    "bearing": "45° left to 5° right",
+    "distance": "45",
+    "frontage": "~75",
+    "depth": "unclear (~25)",
+    "storeys": "2-3 (approx 11-12 m); taller boxy end block (~14 m) at 25-35° left",
+    "height_note": "same long dark building as line 42, seen across a wide paved forecourt",
+    "count": 1,
+    "wall": "dark charcoal grey",
+    "facade": "dark blank upper wall, open/recessed ground floor colonnade",
+    "podium": "paved plaza ~30 m deep",
+    "signs": "none legible (blurred)"
+   },
+   {
+    "kind": "shop row",
+    "bearing": "8-40° right",
+    "distance": "~45",
+    "frontage": "~45",
+    "depth": "unclear",
+    "storeys": "3-4 (approx 15 m), roof line sloping up to the right",
+    "height_note": "multi-colour stacked-box building",
+    "count": 1,
+    "wall": "dark grey with orange and teal box volumes",
+    "facade": "stacked offset boxes, sloping roof edge",
+    "podium": "lawn",
+    "signs": "none legible"
+   }
+  ]
+ },
+ {
+  "line": 45,
+  "xz": "(290,-1158)",
+  "heading": 312,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "hoarding only",
+    "bearing": "whole view",
+    "distance": "22",
+    "frontage": ">100",
+    "depth": "unclear",
+    "storeys": "grey-white sheet hoarding ~3.5 m, nothing built",
+    "height_note": "tree row in front; tops of the old beige 4-storey apartments visible over the hoarding at 30-50° left about 70 m away",
+    "count": 1,
+    "wall": "grey-white sheet hoarding",
+    "facade": "n/a",
+    "podium": "hedge and bench",
+    "signs": "blue banner on lamp post"
+   }
+  ]
+ },
+ {
+  "line": 46,
+  "xz": "(290,-1158)",
+  "heading": 132,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-03",
+  "things": [
+   {
+    "kind": "office",
+    "bearing": "20° left to 15° right",
+    "distance": "45",
+    "frontage": "~40",
+    "depth": "~30",
+    "storeys": "4 (approx 18 m)",
+    "height_note": "free-standing box set back behind a lawn; map label here is 桃園陽光劇場",
+    "count": 1,
+    "wall": "dark charcoal metal/stone panel with orange side panels",
+    "facade": "lower two floors wrapped in a diagonal (diamond) lattice screen, upper two floors dark with a band of square windows, orange fins/panels projecting at both sides, flat roof",
+    "podium": "recessed glazed entrance at centre with steps; lawn and young trees in front",
+    "signs": "none legible"
+   },
+   {
+    "kind": "office",
+    "bearing": "25-40° left",
+    "distance": "~90",
+    "frontage": "~40 visible",
+    "depth": "unclear",
+    "storeys": "2-3",
+    "height_note": "end of the long dark low building of lines 42/44",
+    "count": 1,
+    "wall": "dark grey",
+    "facade": "blank",
+    "podium": "unclear",
+    "signs": "none"
+   },
+   {
+    "kind": "mid-rise",
+    "bearing": "35-50° right, across the side street",
+    "distance": "~70",
+    "frontage": "~35",
+    "depth": "~20",
+    "storeys": "7-8",
+    "height_note": "the light-grey corner block of line 35 and its neighbour",
+    "count": "2 blocks",
+    "wall": "light grey/white tile",
+    "facade": "balconies with dark railings",
+    "podium": "shops with red signs",
+    "signs": "none legible"
+   }
+  ]
+ },
+ {
+  "line": 47,
+  "xz": "(495,-1279)",
+  "heading": 223,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "note": "no conventional building; the OSM footprint is probably the grassed mound/pavilion of the park",
+  "things": [
+   {
+    "kind": "park",
+    "bearing": "whole view",
+    "distance": "8",
+    "frontage": ">120",
+    "depth": ">80",
+    "storeys": 0,
+    "height_note": "paved plaza with timber benches and young trees; two white ring-on-mast sculptures ~15 m at centre and one at far left",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   },
+   {
+    "kind": "park",
+    "bearing": "25-45° left (grass-covered mound structure)",
+    "distance": "~50",
+    "frontage": "~40",
+    "depth": "unclear",
+    "storeys": "1 (approx 5-6 m)",
+    "height_note": "earth-bermed/green-roofed low structure with a white stair running up its side",
+    "count": 1,
+    "wall": "grass slope, green metal fascia",
+    "facade": "n/a",
+    "podium": "n/a",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 48,
+  "xz": "(495,-1279)",
+  "heading": 43,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "note": "OSM building here is the viaduct; nothing else on this side",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view",
+    "distance": "45 (across both carriageways)",
+    "frontage": "whole view",
+    "depth": "~10-12",
+    "storeys": "deck ~7-8 m, parapet top ~10 m",
+    "height_note": "plain grey box-girder viaduct, shrubs along its base",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "hedge, young trees in planters on the median",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 49,
+  "xz": "(539,-1238)",
+  "heading": 223,
+  "osm_flag": "has_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "office",
+    "bearing": "15-30° left, behind trees",
+    "distance": "~75",
+    "frontage": "~30",
+    "depth": "~25",
+    "storeys": "3-4 (approx 14-15 m)",
+    "height_note": "modern dark box, flat roof (same building as line 20's grey office)",
+    "count": 1,
+    "wall": "dark grey panel",
+    "facade": "horizontal strip windows, flat roof",
+    "podium": "hidden by trees",
+    "signs": "none"
+   },
+   {
+    "kind": "park",
+    "bearing": "10° left to right edge",
+    "distance": "20",
+    "frontage": ">90",
+    "depth": "unclear",
+    "storeys": 0,
+    "height_note": "park edge with dense trees; two white ring-on-mast sculptures ~15 m at centre",
+    "count": 1,
+    "wall": "n/a",
+    "facade": "n/a",
+    "podium": "roadside bus/coach parking bays",
+    "signs": "none"
+   }
+  ]
+ },
+ {
+  "line": 50,
+  "xz": "(539,-1238)",
+  "heading": 43,
+  "osm_flag": "NO_osm_building",
+  "date": "2026-04",
+  "things": [
+   {
+    "kind": "MRT viaduct",
+    "bearing": "whole view",
+    "distance": "38",
+    "frontage": "whole view",
+    "depth": "~10-12",
+    "storeys": "deck ~8 m, parapet top ~11 m",
+    "height_note": "plain grey viaduct on piers, open beneath; small utility kiosks and low walls under it at 20-30° right",
+    "count": 1,
+    "wall": "grey concrete",
+    "facade": "n/a",
+    "podium": "tree row and hedge",
+    "signs": "none"
+   }
+  ]
+ }
+]
