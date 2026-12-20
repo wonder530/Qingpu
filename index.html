@@ -25,7 +25,7 @@
   #spd{position:fixed;bottom:112px;left:50%;transform:translateX(-50%);color:#fff;font-weight:800;font-size:30px;text-shadow:0 1px 6px rgba(0,0,0,.7);z-index:6;text-align:center;pointer-events:none}
   #spd small{display:block;font-size:11px;font-weight:600;opacity:.9}
   #mini{position:fixed;top:96px;right:8px;width:150px;height:108px;border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.4);z-index:5}
-  #attr{position:fixed;right:6px;bottom:3px;font-size:10px;color:rgba(255,255,255,.85);text-shadow:0 0 3px #000;z-index:4;pointer-events:none}
+  #attr{position:fixed;right:6px;bottom:3px;font-size:10px;color:rgba(255,255,255,.85);text-shadow:0 0 3px #000;z-index:4;pointer-events:none}#attr a{color:inherit;pointer-events:auto}
   #err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#14202e;color:#fff;padding:24px;text-align:center;z-index:20}
 </style>
 </head>
@@ -51,7 +51,7 @@
   <div class="pad v" id="padV"><button id="upB">▲ 上升</button><button id="dnB">▼ 下降</button></div>
   <div class="pad r"><button id="gas">油門</button><button id="brk">煞車/倒車</button></div>
 </div>
-<div id="attr">地圖資料 © OpenStreetMap contributors</div>
+<div id="attr">地圖資料 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>（ODbL）・程式 MIT 授權</div>
 <div id="err">3D 元件或地圖資料載入失敗，請重新整理頁面再試一次。</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="data/qingpu_local.js"></script>
